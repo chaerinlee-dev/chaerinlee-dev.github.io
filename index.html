@@ -4,46 +4,41 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Selected research and experience of Chaerin Lee in applied economics, financial markets, and technology policy.">
-<meta name="theme-color" content="#102523">
+<meta name="theme-color" content="#f7f4ed">
 <title>Chaerin Lee | Research Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead"><div class="wrap top">
-  <a class="brand" href="#main"><span class="monogram" aria-hidden="true">CL</span> Chaerin Lee</a>
+  <a class="brand" href="#main">Chaerin Lee</a>
   <nav aria-label="Main navigation"><a href="#research">Research</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
 </div></header>
 <main id="main">
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <p class="eyebrow">Research portfolio</p>
-        <h1>Chaerin Lee</h1>
-        <p class="lead">I study how policy decisions shape firm investment and financial markets.</p>
-        <p class="intro">Economics student at Seoul National University, with a minor in Statistics and research experience in technology policy and quantitative finance.</p>
-        <div class="actions"><a class="button primary" href="#research">Explore my research</a><a class="button secondary" href="https://www.linkedin.com/in/chaerin-lee-1632ba397">LinkedIn</a></div>
-      </div>
-      <aside class="focus" aria-labelledby="focus-title">
-        <p class="eyebrow" id="focus-title">Research interests</p>
-        <ul>
-          <li><span class="focus-mark" aria-hidden="true"></span><div><strong>Firm investment</strong><p>Innovation policy and public R&amp;D</p></div></li>
-          <li><span class="focus-mark" aria-hidden="true"></span><div><strong>Financial markets</strong><p>Exchange rates and institutional hedging</p></div></li>
-          <li><span class="focus-mark" aria-hidden="true"></span><div><strong>Technology diffusion</strong><p>AI capabilities and adoption across firms</p></div></li>
-        </ul>
-      </aside>
+  <section class="wrap hero" aria-labelledby="name">
+    <div class="hero-copy">
+      <p class="eyebrow">Economics &middot; Seoul National University</p>
+      <h1 id="name">Chaerin Lee</h1>
+      <p class="lead">I study how policy shapes firms&rsquo; investment decisions and financial markets.</p>
+      <p class="intro">I&rsquo;m an economics student at Seoul National University, minoring in statistics. My current research looks at public R&amp;D funding and how currency markets respond to news about pension fund hedging.</p>
     </div>
+    <figure class="portrait">
+      <img src="portrait.jpg" width="1024" height="1536" alt="Chaerin Lee outdoors holding a bouquet" fetchpriority="high">
+    </figure>
   </section>
 
   <section class="wrap section" id="research" aria-labelledby="research-title">
     <h2 id="research-title">Selected research</h2>
-    <div class="research-grid">
+    <div class="research-list">
       <article class="project">
         <p class="eyebrow">Innovation policy <span>Working paper</span></p>
         <h3>When Public R&amp;D Stops</h3>
         <p>What happens to ongoing R&amp;D projects when the government withdraws matching grants? I use South Korea’s 2024 R&amp;D budget cut to study how public funding and firms’ co-financing move together.</p>
         <details>
-          <summary>Research summary</summary>
+          <summary>Research summary<span class="sr-only"> for When Public R&amp;D Stops</span></summary>
           <p>I use cuts proposed in the August 2023 government budget to identify changes in funding across continuing SME projects. My estimates suggest that each won of withdrawn support reduced recorded project budgets by about 1.4 won, with grant cost-sharing rules accounting for most of the decline in firms’ contributions.</p>
         </details>
       </article>
@@ -52,16 +47,14 @@
         <h3>Pension Fund Hedging News and the Korean Won</h3>
         <p>How do FX markets respond when a large public pension fund changes its hedging policy? I study announcements about Korea’s National Pension Service and the response of the offshore won forward market.</p>
         <details>
-          <summary>Research summary</summary>
+          <summary>Research summary<span class="sr-only"> for Pension Fund Hedging News and the Korean Won</span></summary>
           <p>I align trade timestamps with the earliest verifiable news reports and compare offshore won moves with the Taiwanese dollar and Indian rupee. In the December 2025 episode, using a follow-up story published 17 minutes later changes whether much of the move appears before or after the news.</p>
         </details>
       </article>
-      <article class="project wider">
-        <div>
-          <p class="eyebrow">Technology policy <span>OECD research</span></p>
-          <h3>Mapping Korea’s AI Value Chain</h3>
-        </div>
-        <div><p>At the OECD, I helped develop indicators and draft analysis on where Korea supplies AI inputs, develops AI systems, and adopts AI across firms. The project combines evidence on semiconductors, compute access, skills, investment, and business adoption.</p></div>
+      <article class="project">
+        <p class="eyebrow">Technology policy <span>OECD research</span></p>
+        <h3>Mapping Korea&rsquo;s AI Value Chain</h3>
+        <p>At the OECD, I helped develop indicators and draft analysis on where Korea supplies AI inputs, develops AI systems, and adopts AI across firms. The project combines evidence on semiconductors, compute access, skills, investment, and business adoption.</p>
       </article>
     </div>
   </section>
@@ -71,6 +64,7 @@
       <div>
         <h2 id="experience-title">Experience</h2>
         <p class="education"><strong>Seoul National University</strong><br>B.A. in Economics · Minor in Statistics<br>Expected February 2027</p>
+        <p class="education">Alongside economics, I&rsquo;ve taken courses in aesthetics.</p>
       </div>
       <div class="roles">
         <article><h3>WorldQuant</h3><p class="role">Research Consultant</p><p>Develop quantitative signals and use Python to automate backtesting and compare research experiments.</p></article>
@@ -82,7 +76,7 @@
   </section>
 </main>
 <footer class="footer" id="contact">
-  <div class="wrap footer-grid"><div><h2>Contact</h2><p>Chaerin Lee · Seoul, South Korea</p></div><a class="button secondary" href="https://www.linkedin.com/in/chaerin-lee-1632ba397">Connect on LinkedIn</a></div>
+  <div class="wrap footer-grid"><div><h2>Contact</h2><p>Chaerin Lee · Seoul, South Korea</p></div><a class="contact-link" href="https://www.linkedin.com/in/chaerin-lee-1632ba397">Connect on LinkedIn</a></div>
 </footer>
 </body>
 </html>
