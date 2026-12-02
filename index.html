@@ -40,15 +40,15 @@ nav a { text-decoration: none; }
 nav a:hover { text-decoration: underline; }
 
 .hero { display: grid; align-items: center; min-height: 29rem; padding-block: clamp(3.4rem, 7vw, 6.8rem); }
-.hero:has(.portrait) { grid-template-columns: minmax(0, 1fr) minmax(13rem, 27%); gap: clamp(2.3rem, 7vw, 6rem); }
+.hero:has(.portrait) { grid-template-columns: minmax(13rem, 27%) minmax(0, 1fr); gap: clamp(2.3rem, 7vw, 6rem); }
 .hero-copy { max-width: 49rem; }
 .eyebrow { color: var(--red); font-size: .875rem; line-height: 1.4; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; }
 h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 h1 { font-size: clamp(4.5rem, 11vw, 9.8rem); line-height: .82; letter-spacing: -.04em; margin: .23em 0 .22em; color: var(--red); }
 .lead { font: 400 clamp(1.75rem, 3.5vw, 2.7rem)/1.06 var(--serif); max-width: 24ch; }
 .intro { max-width: 52ch; color: var(--muted); margin-top: 1.1rem; }
-.portrait { width: 100%; align-self: center; }
-.portrait img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 42%; }
+.portrait { width: 100%; align-self: center; aspect-ratio: 4 / 5; overflow: hidden; }
+.portrait img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 34%; transform: scale(1.25); transform-origin: left 18%; }
 
 .section { padding-block: clamp(2.2rem, 5vw, 4.2rem); border-top: 1px solid var(--ink); }
 h2 { font-size: clamp(2.65rem, 6vw, 4.65rem); line-height: .98; letter-spacing: -.025em; }
@@ -102,15 +102,15 @@ details p { margin-top: .4rem; }
 </div></header>
 <main id="main">
   <section class="wrap hero" aria-labelledby="name">
+    <figure class="portrait">
+      <img src="portrait.jpg" width="1024" height="1536" alt="Chaerin Lee outdoors holding a bouquet" fetchpriority="high">
+    </figure>
     <div class="hero-copy">
       <p class="eyebrow">Economics &middot; Seoul National University</p>
       <h1 id="name">Chaerin Lee</h1>
       <p class="lead">I study how policy shapes firms&rsquo; investment decisions and financial markets.</p>
       <p class="intro">I&rsquo;m an economics student at Seoul National University, minoring in statistics. My current research looks at public R&amp;D funding and how currency markets respond to news about pension fund hedging.</p>
     </div>
-    <figure class="portrait">
-      <img src="portrait.jpg" width="1024" height="1536" alt="Chaerin Lee outdoors holding a bouquet" fetchpriority="high">
-    </figure>
   </section>
 
   <section class="wrap section" id="research" aria-labelledby="research-title">
