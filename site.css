@@ -201,3 +201,4 @@ html{scroll-behavior:smooth}
 .credit details p{margin:.5rem 0 0}
 .pagehead p a{color:var(--accent)}
 section.first{border-top:0;padding-top:2.5rem}
+.intro .text p.aside{color:var(--grey);font-size:.92em}
