@@ -12,179 +12,29 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/400-italic.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/600.css">
-<style>
-:root{
-  --paper:#F3F2EE;      /* uncoated stock, slightly cool */
-  --ink:#16171B;
-  --accent:#6B1F2E;     /* burgundy */
-  --rose:#E7D6D1;       /* photo mat */
-  --grey:#6E7078;
-  --rule:#C9C8C2;
-  --serif:"Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
-  --text:"Source Serif 4", Georgia, "Times New Roman", serif;
-  --sans:var(--text);
-}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--text);font-size:19px;line-height:1.55;font-optical-sizing:auto}
-a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.18em}
-a:hover{color:var(--accent)}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.skip{position:absolute;left:-999px}
-.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.4rem .7rem;z-index:10}
-
-/* ---------- running head ---------- */
-.runhead{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.1rem clamp(1.2rem,4vw,3rem);font-family:var(--sans);font-size:.8rem;letter-spacing:.02em;color:var(--grey)}
-.runhead nav a{margin-left:1.4rem;text-decoration:none}
-.runhead nav a:hover{text-decoration:underline}
-
-/* ---------- cover ---------- */
-.cover{position:relative;max-width:1240px;margin:0 auto;padding:2.5rem clamp(1.2rem,4vw,3rem) 4.5rem;display:grid;grid-template-columns:repeat(12,1fr);column-gap:1.5rem}
-.masthead{margin:0 0 1.6rem;font-weight:400;color:var(--accent);font-size:clamp(3.2rem,7vw,6.2rem);line-height:.95;letter-spacing:-.02em;position:relative;z-index:2;white-space:nowrap}
-.masthead i{font-style:italic;letter-spacing:-.05em}
-.photo{grid-column:8/13;grid-row:1;margin:0;background:var(--rose);padding:clamp(.8rem,1.6vw,1.4rem);position:relative;z-index:1}
-.photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;filter:saturate(.92)}
-.photo figcaption{font-family:var(--sans);font-size:.74rem;color:var(--grey);margin-top:.6rem}
-.coverline{grid-column:1/8;grid-row:1;align-self:center;margin:0}
-.coverline p.big{font-size:clamp(1.45rem,2.3vw,1.9rem);line-height:1.25;margin:0 0 1.2rem;max-width:26ch}
-.coverline p.dek{font-size:1.05rem;max-width:46ch;margin:0;color:var(--ink)}
-.issue{margin-top:2.2rem;font-family:var(--sans);font-size:.82rem;color:var(--grey);line-height:1.7}
-.issue a{color:var(--ink)}
-
-/* ---------- article chrome ---------- */
-main{max-width:1240px;margin:0 auto;padding:0 clamp(1.2rem,4vw,3rem)}
-section{padding:4.5rem 0;border-top:1px solid var(--rule)}
-.sechead{display:grid;grid-template-columns:repeat(12,1fr);column-gap:1.5rem;margin-bottom:2.6rem}
-.sechead h2{grid-column:1/8;margin:0;font-weight:400;font-size:clamp(2rem,3.6vw,2.9rem);line-height:1;letter-spacing:-.02em}
-.sechead p{grid-column:8/13;align-self:end;margin:0;font-family:var(--sans);font-size:.88rem;color:var(--grey);max-width:34ch}
-
-/* intro with the one drop cap */
-.intro{display:grid;grid-template-columns:repeat(12,1fr);column-gap:1.5rem}
-.intro .text{grid-column:3/10}
-.intro .text p{margin:0 0 1rem;max-width:62ch}
-.intro .text p:first-child::first-letter{float:left;font-size:5.1em;line-height:.8;padding:.06em .08em 0 0;color:var(--accent)}
-
-/* features (papers) */
-.feature{display:grid;grid-template-columns:repeat(12,1fr);column-gap:1.5rem;padding:2.4rem 0;border-top:1px solid var(--rule)}
-.feature:first-of-type{border-top:0;padding-top:0}
-.feature .kind{grid-column:1/4;font-family:var(--sans);font-size:.85rem;color:var(--grey);padding-top:.5rem}
-.feature .kind b{display:block;font-weight:500;color:var(--ink)}
-.feature .body{grid-column:4/12}
-.feature h3{margin:0 0 .6rem;font-weight:400;font-style:italic;font-size:clamp(1.7rem,3vw,2.35rem);line-height:1.1;letter-spacing:-.01em}
-.feature h3 span{display:block;font-style:normal;font-size:.55em;letter-spacing:0;margin-top:.35rem;color:var(--grey)}
-.feature p{margin:0 0 .8rem;max-width:64ch}
-.feature .link{font-family:var(--sans);font-size:.88rem}
-
-.pull{margin:3.2rem 0 1rem;display:grid;grid-template-columns:repeat(12,1fr);column-gap:1.5rem}
-.pull blockquote{grid-column:3/11;margin:0;font-size:clamp(1.6rem,3vw,2.4rem);line-height:1.2;font-style:italic;color:var(--accent);text-indent:-.4em}
-
-/* masthead-style credits for experience */
-.credits{columns:2 20rem;column-gap:3.5rem}
-.credit{break-inside:avoid;margin:0 0 2rem}
-.credit h3{margin:0;font-family:var(--sans);font-weight:500;font-size:.95rem;letter-spacing:.01em}
-.credit .role{font-style:italic;font-size:1.15rem;line-height:1.3;margin:.15rem 0 .2rem}
-.credit .when{font-family:var(--sans);font-size:.8rem;color:var(--grey);margin:0 0 .5rem}
-.credit p{margin:0;font-size:.95rem;line-height:1.55}
-.credit p+p{margin-top:.5rem}
-
-/* correspondence */
-.corr{display:grid;grid-template-columns:repeat(12,1fr);column-gap:1.5rem}
-.corr .lede{grid-column:1/7;font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.2;margin:0}
-.corr ul{grid-column:8/13;list-style:none;margin:0;padding:0;font-family:var(--sans);font-size:.95rem;line-height:2}
-.corr li span{color:var(--grey);display:inline-block;min-width:6.5rem}
-
-footer{max-width:1240px;margin:0 auto;padding:2rem clamp(1.2rem,4vw,3rem) 3rem;font-family:var(--sans);font-size:.78rem;color:var(--grey);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-
-/* paper figures and expandable detail */
-.feature .thumb{display:block;margin-top:1.2rem;width:min(100%,9.5rem);border:1px solid var(--rule);background:#fff;box-shadow:0 1px 0 var(--rule)}
-.feature .thumb img{display:block;width:100%;height:auto}
-.feature .thumb:hover{border-color:var(--accent)}
-.feature figure{margin:1.4rem 0 1.2rem;max-width:64ch}
-.feature figure img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--rule)}
-.feature figcaption{font-family:var(--sans);font-size:.8rem;line-height:1.45;color:var(--grey);margin-top:.55rem}
-.feature .stat{display:flex;flex-wrap:wrap;gap:.4rem 2rem;margin:.2rem 0 1rem;font-family:var(--sans);font-size:.85rem;color:var(--grey)}
-.feature .stat b{display:block;font-family:var(--serif);font-weight:400;font-size:1.7rem;line-height:1.1;color:var(--accent)}
-.feature details{max-width:64ch;margin:.2rem 0 .9rem}
-.feature summary{cursor:pointer;width:fit-content;font-family:var(--sans);font-size:.88rem;color:var(--accent)}
-.feature summary:hover{text-decoration:underline}
-.feature details h4{margin:1.3rem 0 .3rem;font-family:var(--sans);font-weight:500;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
-.feature details p{margin:0 0 .7rem}
-@media (max-width:820px){.feature .thumb{display:none}}
-
-/* quick links, themes, uniform paper links */
-.quicklinks{margin-top:.9rem;font-family:var(--sans);font-size:.85rem}
-.quicklinks a{margin-right:1.1rem;color:var(--accent)}
-.themes{list-style:none;margin:1.4rem 0 0;padding:0;font-family:var(--sans);font-size:.92rem;line-height:1.9}
-.themes li::before{content:"\2192\00a0";color:var(--accent)}
-.themes a{text-decoration:none;border-bottom:1px solid var(--rule)}
-.themes a:hover{border-color:var(--accent)}
-.feature .links{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3rem 1rem;margin:0 0 1rem;font-family:var(--sans);font-size:.85rem;color:var(--grey)}
-.feature .links a{color:var(--accent);border:1px solid var(--accent);padding:.08rem .6rem;text-decoration:none}
-.feature .links a:hover{background:var(--accent);color:var(--paper)}
-html{scroll-behavior:smooth}
-
-/* forthcoming note and data & methods groups */
-.feature .pending{font-family:var(--sans);font-size:.85rem;color:var(--grey)}
-.methods{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.6rem 2.4rem;margin:1.4rem 0 .4rem;max-width:none}
-.method h4{margin:0 0 .35rem;font-family:var(--sans);font-weight:500;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
-.method p{font-size:.95rem;line-height:1.55;margin:0 0 .55rem}
-.method .go{font-family:var(--sans);font-size:.82rem;color:var(--accent)}
-.chips{list-style:none;margin:.2rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.35rem}
-.chips li{font-family:var(--sans);font-size:.76rem;color:var(--grey);border:1px solid var(--rule);padding:.05rem .5rem;border-radius:999px}
-
-
-/* titles keep the display serif, reading text uses --text */
-.masthead,.sechead h2,.feature h3,.feature .stat b,.coverline p.big,.corr .lede,.pull blockquote{font-family:var(--serif)}
-.feature h3 span,.credit .role{font-family:var(--text)}
-
-/* load moment: the masthead settles once */
-@media (prefers-reduced-motion:no-preference){
-  .masthead{animation:settle 1.1s cubic-bezier(.2,.7,.1,1) both}
-  .photo{animation:lift 1.1s .15s cubic-bezier(.2,.7,.1,1) both}
-  @keyframes settle{from{opacity:0;letter-spacing:.02em}to{opacity:1;letter-spacing:-.02em}}
-  @keyframes lift{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-}
-
-/* ---------- small screens ---------- */
-@media (max-width:820px){
-  body{font-size:18px}
-  .runhead nav{display:none}
-  .masthead{white-space:normal;font-size:clamp(4rem,21vw,7rem)}
-  .photo,.coverline{grid-column:1/-1;grid-row:auto}
-  .photo{margin-top:2.2rem}
-  .issue{margin-top:1.4rem}
-  .sechead h2,.sechead p,.intro .text,.feature .kind,.feature .body,.pull blockquote,.corr .lede,.corr ul{grid-column:1/-1}
-  .sechead p{margin-top:.8rem}
-  .feature .kind{padding:0 0 .6rem}
-  .corr ul{margin-top:1.6rem}
-}
-</style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
 <header class="runhead">
-  <span>Seoul, December 2026</span>
-  <nav aria-label="Sections">
-    <a href="#research">Research</a>
-    <a href="#data">Data</a>
-    <a href="#education">Education</a>
-    <a href="#experience">Experience</a>
-    <a href="#activities">Activities</a>
-    <a href="#contact">Contact</a>
+  <a class="home" href="index.html">Chaerin Lee</a>
+  <nav aria-label="Pages">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="research.html">Research</a>
+    <a href="methods.html">Data &amp; methods</a>
+    <a href="experience.html">Experience</a>
     <a href="cv.pdf">CV</a>
   </nav>
 </header>
-
 <div class="cover">
   <div class="coverline">
     <h1 class="masthead">Chaerin Lee</h1>
     <p class="big">Why do so few firms that can innovate grow large?</p>
     <p class="dek">Macro-finance, firm dynamics and innovation.</p>
     <ul class="themes">
-      <li><a href="#rd-cut">Public R&amp;D and firm innovation</a></li>
-      <li><a href="#flow-belief">Institutional flows and exchange rates</a></li>
-      <li><a href="#envy">Social comparison and choice</a></li>
+      <li><a href="research.html#rd-cut">Public R&amp;D and firm innovation</a></li>
+      <li><a href="research.html#flow-belief">Institutional flows and exchange rates</a></li>
+      <li><a href="research.html#envy">Social comparison and choice</a></li>
     </ul>
     <p class="issue">
       Economics, minor in Statistics<br>
@@ -209,269 +59,39 @@ html{scroll-behavior:smooth}
     <div class="intro">
       <div class="text">
         <p>I am completing a B.A. in Economics with a minor in Statistics at Seoul National University. Korea, where a handful of large firms lead and most small firms stay small even when they invest in research, is where I first met this question.</p>
-        <p>My two working papers follow it from two sides. One traces what firms did when Korea cut public funding for R&amp;D projects already under way. The other asks whether a price level that a large investor is known to defend holds through beliefs or through orders. Before that, I worked on firm-level data at the Bank of Korea, on Korea's AI value chain at the OECD, and on quantitative signals at WorldQuant.</p>
         <p>I care about the unseen work behind a result: linking records, reading audit reports by hand, checking what a number actually counts. That is often where the answer turns out to be.</p>
       </div>
     </div>
   </section>
 
-  <section id="research" aria-labelledby="research-h">
+  <section aria-labelledby="work-h">
     <div class="sechead">
-      <h2 id="research-h">Research</h2>
-      <p>Working papers, a senior thesis, and work in progress at the OECD.</p>
+      <h2 id="work-h">Selected work</h2>
+      <p>Two working papers, a senior thesis, and work at the OECD and WorldQuant.</p>
     </div>
-
-    <article class="feature" id="rd-cut">
-      <div class="kind"><b>Working paper</b>Innovation policy, 2026<br>Sole author
-        <a class="thumb" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7782878" aria-label="First page of When Public R&amp;D Stops on SSRN"><img src="img/rd-cut-page1.png" alt="" loading="lazy"></a>
-      </div>
-      <div class="body">
-        <h3>When Public R&amp;D Stops<span>Matching grants and SME project budgets after Korea's 2024 budget cut</span></h3>
-        <p class="links"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7782878">SSRN</a></p>
-        <p>Most public R&amp;D support for firms comes as matching grants, and we know a lot about whether they crowd in private research. We know very little about the reverse. In 2024 Korea cut support to thousands of SME projects already under way, and I used the cut to ask whether firms protect research with their own money when the public share disappears.</p>
-        <div class="stat">
-          <span><b>1.45 won</b>budget lost per won of support cut</span>
-          <span><b>196</b>budget items behind the instrument</span>
-          <span><b>58</b>audit reports read by hand</span>
-        </div>
-        <figure>
-          <img src="img/rd-cut-budgets.png" alt="Line chart of change in project budgets against the planned cut, by year. Only in the cut year do budgets fall steeply with the planned cut." loading="lazy">
-          <figcaption>Projects grouped by how much their budget item was slated to be cut in the August 2023 proposal. Only in the cut year (black) do budgets fall steeply with the planned cut.</figcaption>
-        </figure>
-        <details>
-          <summary>Read the full story</summary>
-          <h4>What I built</h4>
-          <p>I linked five annual releases of national R&amp;D project records (2020 to 2024), followed about 10,800 SME projects scheduled to continue into 2024, and matched each to one of 196 budget items. For each item I took the cut planned in the government's August 2023 proposal, before implementation, and used it as an instrument for the cut that actually happened. To see what firms' own contributions really were, I added audited financial statements and read 58 audit reports by hand to learn how firms book government grants. For the agreement records that public data do not cover, I filed information disclosure requests with several agencies.</p>
-          <h4>What I found</h4>
-          <p>Each won of support withdrawn reduced project budgets by 1.45 won (s.e. 0.09, Anderson&ndash;Rubin set 1.31 to 1.79). That is close to the 1.37 the matching rule implies if firms' contributions fell in proportion. Most of the private decline was the time of firms' own researchers recorded on the projects, not cash. In audited financial statements, firm-wide R&amp;D fell by less than project budgets and employment did not fall, so matching ratios measured inside projects overstate how much research a cut removes. When the national budget recovered in 2025 and 2026, the items that had been cut did not catch up, so a cut reversed in the aggregate can still be lasting for the research it interrupted.</p>
-          <figure>
-            <img src="img/rd-cut-event-study.png" alt="Event-study coefficients by year. Flat before the cut, negative in 2023 to 24 and 2024 to 25." loading="lazy">
-            <figcaption>Earlier transitions stay close to zero. Government support and total budgets fall together in 2023&ndash;24 and stay lower in 2024&ndash;25.</figcaption>
-          </figure>
-          <h4>Next</h4>
-          <p>My application for the Ministry of Science and ICT's R&amp;D survey microdata has been approved. It records each firm's R&amp;D by source of funds, so I can measure the firm-wide response directly in a secure data center instead of bounding it. The paper grew out of my final project in Prof. Bonggeun Kim's graduate Applied Econometrics course.</p>
-        </details>
-      </div>
-    </article>
-
-    <article class="feature" id="flow-belief">
-      <div class="kind"><b>Working paper</b>Macro-finance, 2026<br>Sole author
-        <a class="thumb" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7782860" aria-label="First page of Flow or Belief? on SSRN"><img src="img/flow-belief-page1.png" alt="" loading="lazy"></a>
-      </div>
-      <div class="body">
-        <h3>Flow or Belief?<span>A pension fund's hedging trigger and the won</span></h3>
-        <p class="links"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7782860">SSRN</a></p>
-        <p>When a large investor is known to act at a price level, the price often stalls there. Traders may believe the level will be defended, or the investor's own orders may absorb the move, and the two are usually impossible to tell apart. Korea's National Pension Service sells dollars forward when the won is weak but never publishes its trigger. The press reported the levels anyway, so they were public at every hour, while the fund's dealers trade mainly in Seoul hours. Belief should work around the clock, and flow only when the fund can trade.</p>
-        <div class="stat">
-          <span><b>1,625</b>news articles coded by hand</span>
-          <span><b>0 of 787</b>placebo windows with a gap as large</span>
-          <span><b>72 of 72</b>specifications with p &lt; 0.05</span>
-        </div>
-        <figure>
-          <img src="img/flow-belief-pullback.png" alt="Pull-back coefficient by assumed trigger level, for Seoul hours and evening. Seoul-hours coefficients turn negative where selling was reported, evening ones stay near zero." loading="lazy">
-          <figcaption>In the first episode the won pulls back in Seoul hours (blue) at the prices where the fund's selling was reported, not at the trigger stated at the time. In the evening (gold), when the level was just as public, there is no pull-back.</figcaption>
-        </figure>
-        <details>
-          <summary>Read the full story</summary>
-          <h4>What I built</h4>
-          <p>I turned offshore won forward trades disseminated under CFTC rules, from September 2024 to November 2026, into 30-minute bars measured against the Taiwanese dollar and Indian rupee. I read all 1,625 Korean news articles on the fund's hedging and timed each reported level to its first article. A short model of a discretionary hedger sets how sharply the effect should switch on around a level. As placebos, I ran the same test at matched levels in the Taiwanese dollar, Indian rupee, Indonesian rupiah and Philippine peso, each measured against two of the others, and in the won's own untreated periods, about 790 windows in all.</p>
-          <h4>What I found</h4>
-          <p>The won pulls back at the reported levels in the regular session and not in the evening. In the first episode none of 458 matched windows shows a session gap as large (t = 4.10), and in the second none of 329 does (t = 2.66). I fixed a grid of 2,304 specifications before running it. The main specification sits near the top of the raw estimates, but against matched windows the result holds in every one of the 72 combinations tested. The evidence rules out a belief that acts at every hour and fits order flow better than belief.</p>
-          <figure>
-            <img src="img/flow-belief-placebo.png" alt="Histograms of the session-gap statistic in matched placebo windows, with the won's value far to the right in both episodes." loading="lazy">
-            <figcaption>The red line is the won at the reported level. The histograms show the same statistic at matched levels in four other Asian currencies and in the won's untreated periods.</figcaption>
-          </figure>
-          <h4>What is still open</h4>
-          <p>The data cannot yet rule out a belief held only by Seoul dealers. I asked the fund and the Bank of Korea for monthly hedge volumes under Korea's information disclosure law, and both refused on market-impact grounds. I am now building the test from public onshore trading-volume data instead.</p>
-        </details>
-      </div>
-    </article>
-
-    <article class="feature" id="envy">
-      <div class="kind"><b>Senior thesis</b>Behavioral economics, 2025<br>Extended 2026</div>
-      <div class="body">
-        <h3>The Economics of Envy<span>Estimating a relative utility function with evidence from Korean car consumption</span></h3>
-        <p>Standard models assume people care about what they consume. Much evidence suggests they also care about how it compares with what others have, but how strongly they compare is rarely estimated directly. I estimated it for a good that others can see, the family car.</p>
-        <details>
-          <summary>Read the full story</summary>
-          <h4>What I built</h4>
-          <p>A utility function with two parameters, one for how strongly people compare themselves with others and one for curvature. I designed a paired-choice survey that makes respondents trade absolute against relative consumption, estimated both parameters by maximum likelihood, and then re-tested the model on Household Income and Expenditure Survey microdata following Luttmer (2005), relating each household's car spending to the income of its reference group.</p>
-          <h4>What I found</h4>
-          <p>Reference-group income predicts car spending, but only among lower-income and comparison-prone households, so the average effect hides who actually compares.</p>
-          <h4>How it grew</h4>
-          <p>The idea began in 2023 as a short paper in Prof. Se-Jik Kim's Dynamic Macroeconomic Theory course, where I added relative consumption to a two-period exchange economy. In the 2025 economics seminar I turned it into an estimable utility function and submitted it as my thesis. In 2026 I fixed what that version could not do, matching income to consumption, and cleaned the survey data again with what I learned in Sampling Design.</p>
-          <h4>Next</h4>
-          <p>I am taking the same function from cars to pay, around three hypotheses. First, given one's own pay, higher pay in one's reference group lowers job satisfaction, and more so when others are ahead than when they are behind. Second, comparison moves how people feel more than what they do, so welfare evaluations built on choices alone would understate its cost. Third, if both hold, pay policies can rank differently once comparison is counted, and the size of that difference shows where policy needs to account for it. The recent performance-bonus disputes at large Korean firms, and the gap they open with smaller firms in the same industries, are the first test.</p>
-        </details>
-      </div>
-    </article>
-
-    <article class="feature">
-      <div class="kind"><b>OECD, in preparation</b>Working title</div>
-      <div class="body">
-        <h3>Mapping Korea's AI Value Chain</h3>
-        <p>A report on where Korea stands in the AI value chain relative to other OECD economies, following the OECD's framework of suppliers, developers and adopters. Treating AI as a chain of interdependent activities rather than a single sector, it looks at how the layers depend on one another, from the chips and data that go into AI to the firms and public bodies that use it.</p>
-        <p>On the supply side it measures Korean-language open datasets, semiconductor revenue and installed capacity, public cloud GPU availability, AI-related job postings and the skills they ask for, and AI venture capital flows into and out of Korea. On the adoption side it follows AI use by enterprises of different sizes and industries, public procurement of AI services, and individuals. I adapted the framework to Korea, chose the data sources and definitions, built the indicators in R and Python, and drafted every section except the one on patents.</p>
-        <p class="pending">Publication forthcoming. The link will be added here once it is released.</p>
-      </div>
-    </article>
-
-    <article class="feature">
-      <div class="kind"><b>OECD, in preparation</b>Working title</div>
-      <div class="body">
-        <h3>Transformative AI and Economic Growth</h3>
-        <p>Whether transformative AI could produce transformative growth, and through which channels: automating production, automating research itself, and the complementary factors that hold both back, from weak links in production to who owns the capital. I led the literature review, covering definitions of transformative AI, growth regimes, and AI agents and firm boundaries, proposed the analytical framework, and took part in the team's scenario analysis.</p>
-        <p class="pending">Publication forthcoming. The link will be added here once it is released.</p>
-      </div>
-    </article>
-
-    <article class="feature" id="data">
-      <div class="kind"><b>Data &amp; methods</b>What I built for this work</div>
-      <div class="body">
-        <h3>The data behind the papers<span>Most of my time goes into building the data before any estimate is run.</span></h3>
-        <div class="methods">
-          <div class="method">
-            <h4>Linking public records</h4>
-            <p>Five annual releases of national R&amp;D project records linked into one panel of about 10,800 SME projects, each matched to one of 196 budget items and to the firm's audited statements. Where public data stopped, I read 58 audit reports by hand and filed information disclosure requests with several agencies.</p>
-            <ul class="chips"><li>record linkage</li><li>audited financials</li><li>disclosure requests</li></ul>
-            <a class="go" href="#rd-cut">When Public R&amp;D Stops</a>
-          </div>
-          <div class="method">
-            <h4>Market microdata and text</h4>
-            <p>Offshore won forward trades from the DTCC swap data repository turned into 30-minute bars measured against other Asian currencies, and a chronology of the pension fund's reported hedging levels built by reading and timing all 1,625 Korean news articles on it.</p>
-            <ul class="chips"><li>DTCC SDR</li><li>intraday bars</li><li>hand-coded news</li></ul>
-            <a class="go" href="#flow-belief">Flow or Belief?</a>
-          </div>
-          <div class="method">
-            <h4>Surveys</h4>
-            <p>A paired-choice survey designed to separate absolute from relative consumption, re-cleaned with what I learned in Sampling Design, and Household Income and Expenditure Survey microdata matched from income to spending.</p>
-            <ul class="chips"><li>survey design</li><li>household microdata</li><li>maximum likelihood</li></ul>
-            <a class="go" href="#envy">The Economics of Envy</a>
-          </div>
-          <div class="method">
-            <h4>Valuation and derivatives</h4>
-            <p>Equity research models for two PCB makers that forecast quarterly revenue and costs from backlog, product mix, exchange rates and copper prices for a forward P/E valuation. Pricing of step-down ELS with Black and Scholes and barrier-option models, with delta hedging. At Imweb, the company's monthly three-statement projections and variance analysis against plan.</p>
-            <ul class="chips"><li>three-statement models</li><li>forward P/E</li><li>Black&ndash;Scholes</li><li>barrier options</li><li>delta hedging</li></ul>
-            <a class="go" href="#activities">Activities</a>
-          </div>
-          <div class="method">
-            <h4>Quantitative signals</h4>
-            <p>At WorldQuant, a learning research pipeline rather than a brute-force search. Signal templates and research ideas come from the empirical asset-pricing literature, from post-earnings drift and analyst revisions to limits to arbitrage and volatility management. Every result is stored and feeds the next round, and selection corrects for the number of trials and for overlap with signals already in the portfolio.</p>
-            <ul class="chips"><li>cross-sectional returns</li><li>Thompson sampling</li><li>deflated Sharpe ratio</li><li>marginal contribution</li><li>correlation control</li><li>SQLite</li></ul>
-          </div>
-          <div class="method">
-            <h4>Pipelines at scale</h4>
-            <p>At the OECD, a pipeline that collects metadata on more than a million Hugging Face datasets, and a job-postings workflow in R built on Arrow and DuckDB, with shared conventions for figures and code so that a team's outputs read as one report.</p>
-            <ul class="chips"><li>web data collection</li><li>Arrow</li><li>DuckDB</li><li>reproducible figures</li></ul>
-          </div>
-          <div class="method">
-            <h4>Identification and inference</h4>
-            <p>Instruments built from plans made before a policy was carried out, with weak-instrument-robust confidence sets. Event studies around the policy year. Placebo tests at matched levels in other currencies, and a grid of specifications fixed before running it, so that a result is judged against what chance alone produces.</p>
-            <ul class="chips"><li>instrumental variables</li><li>Anderson&ndash;Rubin sets</li><li>event studies</li><li>placebo and permutation</li><li>specification curves</li></ul>
-          </div>
-
-        </div>
-        <p class="links"><span>Python, R, SQL, Stata and LaTeX</span></p>
-      </div>
-    </article>
-
-  </section>
-
-  <section id="education" aria-labelledby="edu-h">
-    <div class="sechead">
-      <h2 id="edu-h">Education</h2>
+    <div class="picks">
+      <article class="pick">
+        <p class="k">Working paper, 2026</p>
+        <h3><a href="research.html#rd-cut">When Public R&amp;D Stops</a></h3>
+        <p>What firms did when Korea cut public funding for R&amp;D projects already under way.</p>
+      </article>
+      <article class="pick">
+        <p class="k">Working paper, 2026</p>
+        <h3><a href="research.html#flow-belief">Flow or Belief?</a></h3>
+        <p>Whether a price level a pension fund is known to defend holds through beliefs or through orders.</p>
+      </article>
+      <article class="pick">
+        <p class="k">OECD, in preparation</p>
+        <h3><a href="research.html#value-chain">Mapping Korea's AI Value Chain</a></h3>
+        <p>Where Korea stands from chips and data to the firms that adopt AI, against other OECD economies.</p>
+      </article>
+      <article class="pick">
+        <p class="k">WorldQuant, 2026</p>
+        <h3><a href="experience.html#experience">A learning alpha pipeline</a></h3>
+        <p>An unattended research system that allocates its own search and corrects for repeated testing.</p>
+      </article>
     </div>
-    <div class="credits">
-      <div class="credit">
-        <h3>Seoul National University</h3>
-        <p class="role">B.A. in Economics, minor in Statistics</p>
-        <p class="when">March 2021 to February 2027 (expected)</p>
-        <p>Hanwha Investment &amp; Securities Scholarship, full tuition for four years. Senior thesis on relative utility, <a href="#envy">The Economics of Envy</a>.</p>
-      </div>
-      <div class="credit">
-        <h3>Coursework</h3>
-        <p class="role">Economics, finance and statistics</p>
-        <p class="when">Selected</p>
-        <p>Economics: econometrics, applied econometrics (graduate), dynamic macroeconomics, public finance, behavioral economics. Finance: financial statement analysis and firm valuation, stocks, bonds and financial derivatives I to III. Mathematics and statistics: real analysis, linear algebra, mathematical statistics I and II, probability, regression analysis, sampling design, experimental design.</p>
-      </div>
-      <div class="credit">
-        <h3>Certifications and languages</h3>
-        <p class="role">Certified Investment Manager, SQL Developer</p>
-        <p class="when">2023, 2026</p>
-        <p>Korean (native), English (fluent, IELTS 7.5), French (B1), Mandarin Chinese (basic).</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="experience" aria-labelledby="exp-h">
-    <div class="sechead">
-      <h2 id="exp-h">Experience</h2>
-      
-    </div>
-    <div class="credits">
-      <div class="credit">
-        <h3>WorldQuant</h3>
-        <p class="role">Research Consultant</p>
-        <p class="when">July 2026 to present</p>
-        <p>Selected through the 2026 International Quant Championship and a research review. I design and validate signals that predict cross-sectional equity returns on the BRAIN platform.</p>
-        <p>Since November 2026 I have run my own research pipeline on the BRAIN API, which has carried out more than 15,000 simulations across eleven regions. It generates candidates from about fifty templates and eighty research ideas, each tied to a paper in empirical asset pricing, and stores every result so that it shapes the next round. Search effort is allocated by empirical-Bayes Thompson sampling across data categories and template types, candidates are judged against a deflated Sharpe ratio that accounts for how many signals have been tried, and a signal is submitted only if it improves the existing portfolio and stays below a correlation limit with what is already there.</p>
-        <p>It runs unattended as a scheduled service, with day and night runs, locks against duplicate submissions and a watchdog for stalled jobs, and I revised it through about thirty versions in its first month by tracing each failure back through the logs and the database. The binding constraint turned out to be not the number of good signals but their overlap with signals other researchers had already found, so the next version will build expected correlation into the search itself.</p>
-      </div>
-      <div class="credit">
-        <h3>OECD, Directorate for Science, Technology and Innovation</h3>
-        <p class="role">Research Intern, Paris</p>
-        <p class="when">March to September 2026</p>
-        <p>The only undergraduate in the division. I worked on a report benchmarking Korea's AI value chain against other OECD economies, choosing the data sources, definitions and cleaning rules, building cross-country indicators from more than twenty datasets in R and Python, and presenting progress at the team's monthly meetings.</p>
-        <p>I also led the literature review for a report on transformative AI and long-run growth.</p>
-      </div>
-      <div class="credit">
-        <h3>Imweb</h3>
-        <p class="role">Corporate Development Intern</p>
-        <p class="when">September to December 2025</p>
-        <p>In a three-person team reporting to the CSO of this SaaS company, I built the monthly three-statement projections, traced the main drivers of variance against plan, and proposed revenue levers under alternative scenarios.</p>
-        <p>My largest piece of work was the company's year-end 2025 investor relations deck for its lead investor, where I led the data analysis and drafting. Behind it were churn and conversion analyses I ran on internal data in SQL and built into Tableau and Google Sheets views for the team. I also worked on the company's <a href="https://byline.network/2026/03/16_918284/">partnership with TikTok</a>, which linked merchants' stores to TikTok's ad system, and supported due diligence on an AI-agent startup the company was considering acquiring.</p>
-        <p>I was part of the first stage of <a href="https://byline.network/2026/05/20_98384/">Slit</a>, the company's creator-commerce service, working on the business concept and market research and recruiting and interviewing creators and brand clients myself to test demand. The service launched in May 2026 and <a href="https://www.venturesquare.net/en/1134949/">passed 3,000 creators within six months</a>.</p>
-      </div>
-      <div class="credit">
-        <h3>Bank of Korea</h3>
-        <p class="role">Research Assistant, National Balance Sheet Team</p>
-        <p class="when">June to July 2024</p>
-        <p>Built a firm-level dataset from SME audit reports for the estimation of tangible fixed assets in Korea's national balance sheet. I checked reported figures against the statements before they entered the estimates and learned the statistical methodology behind them.</p>
-      </div>
-      <div class="credit">
-        <h3>EBIT</h3>
-        <p class="role">AI Data Linguist, Korean and English (freelance)</p>
-        <p class="when">2024 to 2026</p>
-        <p>Rated and compared Korean and English outputs of AI models for translation and interpretation quality, judging accuracy, terminology and naturalness, and checking the features of Korean that literal translation tends to miss, such as honorific levels, dropped subjects and register. In side-by-side comparisons I chose the better of two responses and explained why. Judgments like these become the preference and evaluation data that language models are trained and benchmarked on.</p>
-      </div>
-
-    </div>
-  </section>
-
-  <section id="activities" aria-labelledby="act-h">
-    <div class="sechead">
-      <h2 id="act-h">Activities</h2>
-    </div>
-    <div class="credits">
-      <div class="credit">
-        <h3>SURI, Student Union for Investment Research</h3>
-        <p class="role">HR and Finance Manager</p>
-        <p class="when">March to December 2024</p>
-        <p>Wrote equity research reports on ISU Petasys and TLB covering the PCB value chain, competition and cyclical risk, forecasting quarterly revenue and costs from backlog, product mix, exchange rates and copper prices for a forward P/E valuation. Won the club's Best Research Report Award.</p>
-      </div>
-      <div class="credit">
-        <h3>SNU FIXERS, Fixed Income and Derivatives Research</h3>
-        <p class="role">Member</p>
-        <p class="when">September 2022 to July 2023</p>
-        <p>Wrote reports on fixed income and derivatives. In a program run with Samsung Securities, I priced step-down ELS with Black and Scholes and barrier-option models and delta hedging, and submitted a final report on barrier options.</p>
-      </div>
-      <div class="credit">
-        <h3>IHCO, Integrated Health and Care Organization</h3>
-        <p class="role">Volunteer</p>
-        <p class="when">September 2023 to February 2024</p>
-        <p>Volunteered with a nonprofit registered with the Ministry of Health and Welfare, in which students and health professionals bring medical, home-care and welfare services to people who fall outside public provision, including older adults living at home and single-person households.</p>
-      </div>
-    </div>
+    <p class="more"><a href="research.html">All research</a><a href="methods.html">Data &amp; methods</a><a href="experience.html">Experience</a></p>
   </section>
 
   <section id="contact" aria-labelledby="contact-h">
@@ -492,6 +112,7 @@ html{scroll-behavior:smooth}
 
 <footer>
   <span>Chaerin Lee, 2026</span>
+  <span><a href="mailto:lcrin28@gmail.com">lcrin28@gmail.com</a></span>
 </footer>
 </body>
 </html>
