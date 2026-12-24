@@ -194,3 +194,10 @@ html{scroll-behavior:smooth}
 .reports:has(.tall){grid-template-columns:1fr}
 .report figcaption{font-size:.8rem;line-height:1.45;color:var(--grey);margin-top:.5rem}
 .report figcaption a{display:block;color:var(--ink);font-size:.88rem;margin-bottom:.1rem}
+/* folded detail in experience rows */
+.credit details{max-width:66ch;margin:.55rem 0 0}
+.credit summary{cursor:pointer;width:fit-content;font-family:var(--sans);font-size:.88rem;color:var(--accent)}
+.credit summary:hover{text-decoration:underline}
+.credit details p{margin:.5rem 0 0}
+.pagehead p a{color:var(--accent)}
+section.first{border-top:0;padding-top:2.5rem}

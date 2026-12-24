@@ -22,60 +22,18 @@
     <a href="index.html">Home</a>
     <a href="research.html">Research</a>
     <a href="methods.html">Data &amp; methods</a>
+    <a href="education.html">Education</a>
     <a href="experience.html" aria-current="page">Experience</a>
     <a href="cv.pdf">CV</a>
   </nav>
 </header>
 <div class="pagehead">
   <h1>Experience</h1>
-  <p>Education, research and industry roles, and activities outside the classroom.</p>
-  <ul class="jump"><li><a href="#education">Education</a></li><li><a href="#experience">Experience</a></li><li><a href="#activities">Activities</a></li></ul>
+  <p>Research and industry roles. Equity research and derivatives reports from student societies are on the <a href="education.html#activities">Education</a> page.</p>
 </div>
 <main id="main">
 
-  <section id="education" aria-labelledby="edu-h">
-    <div class="sechead">
-      <h2 id="edu-h">Education</h2>
-    </div>
-    <div class="credits">
-      <div class="credit">
-        <div class="meta">
-        <h3>Seoul National University</h3>
-        <p class="role">B.A. in Economics, minor in Statistics</p>
-        <p class="when">March 2021 to February 2027 (expected)</p>
-        </div>
-        <div class="desc">
-        <p>Hanwha Investment &amp; Securities Scholarship, full tuition for four years. Senior thesis on relative utility, <a href="research.html#envy">The Economics of Envy</a>.</p>
-        </div>
-      </div>
-      <div class="credit">
-        <div class="meta">
-        <h3>Coursework</h3>
-        <p class="role">Economics, finance and statistics</p>
-        <p class="when">Selected</p>
-        </div>
-        <div class="desc">
-        <p>Economics: econometrics, applied econometrics (graduate), dynamic macroeconomics, public finance, behavioral economics. Finance: financial statement analysis and firm valuation, stocks, bonds and financial derivatives I to III. Mathematics and statistics: real analysis, linear algebra, mathematical statistics I and II, probability, regression analysis, sampling design, experimental design.</p>
-        </div>
-      </div>
-      <div class="credit">
-        <div class="meta">
-        <h3>Certifications and languages</h3>
-        <p class="role">Certified Investment Manager, SQL Developer</p>
-        <p class="when">2023, 2026</p>
-        </div>
-        <div class="desc">
-        <p>Korean (native), English (fluent, IELTS 7.5), French (B1), Mandarin Chinese (basic).</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="experience" aria-labelledby="exp-h">
-    <div class="sechead">
-      <h2 id="exp-h">Experience</h2>
-      
-    </div>
+  <section id="experience" aria-label="Experience" class="first">
     <div class="credits">
       <div class="credit">
         <div class="meta">
@@ -85,8 +43,11 @@
         </div>
         <div class="desc">
         <p>Selected through the 2026 International Quant Championship and a research review. I design and validate signals that predict cross-sectional equity returns on the BRAIN platform.</p>
-        <p>Since November 2026 I have run my own research pipeline on the BRAIN API, which has carried out more than 15,000 simulations across eleven regions. It generates candidates from about fifty templates and eighty research ideas, each tied to a paper in empirical asset pricing, and stores every result so that it shapes the next round. Search effort is allocated by empirical-Bayes Thompson sampling across data categories and template types, candidates are judged against a deflated Sharpe ratio that accounts for how many signals have been tried, and a signal is submitted only if it improves the existing portfolio and stays below a correlation limit with what is already there.</p>
+        <details>
+          <summary>The research pipeline</summary>
+          <p>Since November 2026 I have run my own research pipeline on the BRAIN API, which has carried out more than 15,000 simulations across eleven regions. It generates candidates from about fifty templates and eighty research ideas, each tied to a paper in empirical asset pricing, and stores every result so that it shapes the next round. Search effort is allocated by empirical-Bayes Thompson sampling across data categories and template types, candidates are judged against a deflated Sharpe ratio that accounts for how many signals have been tried, and a signal is submitted only if it improves the existing portfolio and stays below a correlation limit with what is already there.</p>
         <p>It runs unattended as a scheduled service, with day and night runs, locks against duplicate submissions and a watchdog for stalled jobs, and I revised it through about thirty versions in its first month by tracing each failure back through the logs and the database. The binding constraint turned out to be not the number of good signals but their overlap with signals other researchers had already found, so the next version will build expected correlation into the search itself.</p>
+        </details>
         </div>
       </div>
       <div class="credit">
@@ -97,8 +58,11 @@
         </div>
         <div class="desc">
         <p>The only undergraduate in the division, working in a team on technology diffusion and firm dynamics. For six months I was the main analyst on a report benchmarking Korea's AI value chain against other OECD economies, from the data and compute that go into AI to the firms that build and adopt it. I drafted most of the report, ran all of its data work, and was the one presenting progress at the team's monthly meetings.</p>
-        <p>Much of the work was deciding what to measure. I chose the data sources and definitions myself and built cross-country indicators from more than twenty datasets in R and Python, including online job postings, semiconductor revenue and capacity, venture capital deals and metadata on more than a million Hugging Face datasets. When job-posting industry codes left too many postings unclassified, I moved the analysis to occupation codes. I tested alternative AI skill lists against each other, dropped a part-time job site that diluted the Korean sample, and set the shared conventions for code and figures that the team's outputs followed.</p>
+        <details>
+          <summary>What the work involved</summary>
+          <p>Much of the work was deciding what to measure. I chose the data sources and definitions myself and built cross-country indicators from more than twenty datasets in R and Python, including online job postings, semiconductor revenue and capacity, venture capital deals and metadata on more than a million Hugging Face datasets. When job-posting industry codes left too many postings unclassified, I moved the analysis to occupation codes. I tested alternative AI skill lists against each other, dropped a part-time job site that diluted the Korean sample, and set the shared conventions for code and figures that the team's outputs followed.</p>
         <p>I also led the literature review for a second report on whether transformative AI could produce transformative growth, building the review deck for the team and taking part in its scenario analysis.</p>
+        </details>
       </div>
       </div>
       <div class="credit">
@@ -108,9 +72,13 @@
         <p class="when">September to December 2025</p>
         </div>
         <div class="desc">
-        <p>In a three-person team reporting to the CSO of this SaaS company, I built the monthly three-statement projections, traced the main drivers of variance against plan, and proposed revenue levers under alternative scenarios.</p>
-        <p>My largest piece of work was the company's year-end 2025 investor relations deck for its lead investor, where I led the data analysis and drafting. Behind it were churn and conversion analyses I ran on internal data in SQL and built into Tableau and Google Sheets views for the team. I also worked on the company's <a href="https://byline.network/2026/03/16_918284/">partnership with TikTok</a>, which linked merchants' stores to TikTok's ad system, and supported due diligence on an AI-agent startup the company was considering acquiring.</p>
-        <p>I was part of the first stage of <a href="https://byline.network/2026/05/20_98384/">Slit</a>, the company's creator-commerce service, working on the business concept and market research and recruiting and interviewing creators and brand clients myself to test demand. The service launched in May 2026 and <a href="https://www.venturesquare.net/en/1134949/">passed 3,000 creators within six months</a>.</p>
+        <p>In a three-person team reporting to the CSO of this SaaS company, my largest piece of work was the year-end 2025 investor relations deck for the company's lead investor, where I led the data analysis and drafting.</p>
+        <details>
+          <summary>Projections, partnerships and Slit</summary>
+          <p>Behind the deck were churn and conversion analyses I ran on internal data in SQL and built into Tableau and Google Sheets views for the team. I also built the monthly three-statement projections, traced the main drivers of variance against plan, and proposed revenue levers under alternative scenarios.</p>
+          <p>I worked on the company's <a href="https://byline.network/2026/03/16_918284/">partnership with TikTok</a>, which linked merchants' stores to TikTok's ad system, and supported due diligence on an AI-agent startup the company was considering acquiring.</p>
+          <p>I was part of the first stage of <a href="https://byline.network/2026/05/20_98384/">Slit</a>, the company's creator-commerce service, working on the business concept and market research and recruiting and interviewing creators and brand clients myself to test demand. The service launched in May 2026 and <a href="https://www.venturesquare.net/en/1134949/">passed 3,000 creators within six months</a>.</p>
+        </details>
         </div>
       </div>
       <div class="credit">
@@ -134,65 +102,6 @@
         </div>
       </div>
 
-    </div>
-  </section>
-
-  <section id="activities" aria-labelledby="act-h">
-    <div class="sechead">
-      <h2 id="act-h">Activities</h2>
-    </div>
-    <div class="credits">
-      <div class="credit">
-        <div class="meta">
-        <h3>SURI, Student Union for Investment Research</h3>
-        <p class="role">HR and Finance Manager</p>
-        <p class="when">March to December 2024</p>
-        </div>
-        <div class="desc">
-        <p>Wrote equity research reports on ISU Petasys and TLB covering the PCB value chain, competition and cyclical risk, forecasting quarterly revenue and costs from backlog, product mix, exchange rates and copper prices for a forward P/E valuation. Won the club's Best Research Report Award.</p>
-        <div class="reports">
-          <figure class="report tall">
-            <a href="reports/tlb-equity-research.pdf"><img src="img/tlb-equity-research-p1.jpg" alt="First page of the TLB equity research summary: Buy, target price KRW 31,170" loading="lazy" width="636" height="900"></a>
-            <figcaption><a href="reports/tlb-equity-research.pdf">TLB equity research</a> December 2024, with a re-estimate added in 2026. PDF,&nbsp;7&nbsp;pages</figcaption>
-          </figure>
-        </div>
-        </div>
-      </div>
-      <div class="credit">
-        <div class="meta">
-        <h3>SNU FIXERS, Fixed Income and Derivatives Research</h3>
-        <p class="role">Member</p>
-        <p class="when">September 2022 to July 2023</p>
-        </div>
-        <div class="desc">
-        <p>Wrote reports on fixed income and derivatives. In a program run with Samsung Securities, I priced step-down ELS with Black and Scholes and barrier-option models and delta hedging, and submitted a final report on barrier options.</p>
-        <p>Team reports, condensed to their key slides and translated into English in 2026.</p>
-        <div class="reports">
-          <figure class="report">
-            <a href="reports/fixers-barrier-options.pdf"><img src="img/fixers-barrier-options-p1.jpg" alt="First slide of the barrier options report: price jumps multiply delta-hedging tail losses" loading="lazy" width="900" height="507"></a>
-            <figcaption><a href="reports/fixers-barrier-options.pdf">Pricing and hedging barrier options</a> 2022, simulation updated in 2026. PDF,&nbsp;5&nbsp;slides</figcaption>
-          </figure>
-          <figure class="report">
-            <a href="reports/fixers-tips-etn.pdf"><img src="img/fixers-tips-etn-p1.jpg" alt="First slide of the TIPS ETN report: a Treasury futures overlay raised TIPS returns" loading="lazy" width="900" height="507"></a>
-            <figcaption><a href="reports/fixers-tips-etn.pdf">TIPS and a TIPS ETN proposal</a> 2023. PDF,&nbsp;4&nbsp;slides</figcaption>
-          </figure>
-          <figure class="report">
-            <a href="reports/fixers-convertible-bonds.pdf"><img src="img/fixers-convertible-bonds-p1.jpg" alt="First slide of the convertible bond report: most CB defaults occurred within two years of issue" loading="lazy" width="900" height="507"></a>
-            <figcaption><a href="reports/fixers-convertible-bonds.pdf">Convertible bonds and the Korean CB market</a> 2023. PDF,&nbsp;4&nbsp;slides</figcaption>
-          </figure>
-        </div>
-        </div>
-      </div>
-      <div class="credit">
-        <div class="meta">
-        <h3>IHCO, Integrated Health and Care Organization</h3>
-        <p class="role">Volunteer</p>
-        <p class="when">September 2023 to February 2024</p>
-        </div>
-        <div class="desc">
-        <p>Volunteered with a nonprofit registered with the Ministry of Health and Welfare, in which students and health professionals bring medical, home-care and welfare services to people who fall outside public provision, including older adults living at home and single-person households.</p>
-        </div>
-      </div>
     </div>
   </section>
 </main>
