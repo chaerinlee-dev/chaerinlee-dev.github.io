@@ -79,12 +79,13 @@ section{padding:4.5rem 0;border-top:1px solid var(--rule)}
 .pull blockquote{grid-column:3/11;margin:0;font-size:clamp(1.6rem,3vw,2.4rem);line-height:1.2;font-style:italic;color:var(--accent);text-indent:-.4em}
 
 /* masthead-style credits for experience */
-.credits{columns:3 16rem;column-gap:3rem}
+.credits{columns:2 20rem;column-gap:3.5rem}
 .credit{break-inside:avoid;margin:0 0 2rem}
 .credit h3{margin:0;font-family:var(--sans);font-weight:500;font-size:.95rem;letter-spacing:.01em}
 .credit .role{font-style:italic;font-size:1.15rem;line-height:1.3;margin:.15rem 0 .2rem}
 .credit .when{font-family:var(--sans);font-size:.8rem;color:var(--grey);margin:0 0 .5rem}
-.credit p{margin:0;font-size:.95rem;line-height:1.5}
+.credit p{margin:0;font-size:.95rem;line-height:1.55}
+.credit p+p{margin-top:.5rem}
 
 /* correspondence */
 .corr{display:grid;grid-template-columns:repeat(12,1fr);column-gap:1.5rem}
@@ -122,6 +123,16 @@ footer{max-width:1240px;margin:0 auto;padding:2rem clamp(1.2rem,4vw,3rem) 3rem;f
 .feature .links a:hover{background:var(--accent);color:var(--paper)}
 html{scroll-behavior:smooth}
 
+/* forthcoming note and data & methods groups */
+.feature .pending{font-family:var(--sans);font-size:.85rem;color:var(--grey)}
+.methods{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.6rem 2.4rem;margin:1.4rem 0 .4rem;max-width:none}
+.method h4{margin:0 0 .35rem;font-family:var(--sans);font-weight:500;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.method p{font-size:.95rem;line-height:1.55;margin:0 0 .55rem}
+.method .go{font-family:var(--sans);font-size:.82rem;color:var(--accent)}
+.chips{list-style:none;margin:.2rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.35rem}
+.chips li{font-family:var(--sans);font-size:.76rem;color:var(--grey);border:1px solid var(--rule);padding:.05rem .5rem;border-radius:999px}
+
+
 /* titles keep the display serif, reading text uses --text */
 .masthead,.sechead h2,.feature h3,.feature .stat b,.coverline p.big,.corr .lede,.pull blockquote{font-family:var(--serif)}
 .feature h3 span,.credit .role{font-family:var(--text)}
@@ -156,7 +167,10 @@ html{scroll-behavior:smooth}
   <span>Seoul, December 2026</span>
   <nav aria-label="Sections">
     <a href="#research">Research</a>
+    <a href="#data">Data</a>
+    <a href="#education">Education</a>
     <a href="#experience">Experience</a>
+    <a href="#activities">Activities</a>
     <a href="#contact">Contact</a>
     <a href="cv.pdf">CV</a>
   </nav>
@@ -274,14 +288,20 @@ html{scroll-behavior:smooth}
     </article>
 
     <article class="feature" id="envy">
-      <div class="kind"><b>Senior thesis</b>Advised by Prof. Sang-Seung Yi, 2023 to 2026</div>
+      <div class="kind"><b>Senior thesis</b>Behavioral economics, 2025<br>Extended 2026</div>
       <div class="body">
         <h3>The Economics of Envy<span>Estimating a relative utility function with evidence from Korean car consumption</span></h3>
-        <p>Do people care about what they have, or about what they have compared with others? I built a utility function with two parameters, one for how strongly people compare and one for curvature, estimated it by maximum likelihood from a paired-choice survey, and re-tested it on Household Income and Expenditure Survey microdata following Luttmer (2005). Reference-group income predicts car spending, but only among lower-income and comparison-prone households.</p>
+        <p>Standard models assume people care about what they consume. Much evidence suggests they also care about how it compares with what others have, but how strongly they compare is rarely estimated directly. I estimated it for a good that others can see, the family car.</p>
         <details>
-          <summary>How it grew</summary>
-          <p>The project began in 2023 as a short paper in Prof. Se-Jik Kim's Dynamic Macroeconomic Theory course, where I added relative consumption to a two-period exchange economy. In the 2025 economics seminar I turned it into an estimable utility function. In 2026 I fixed what the earlier version could not do, matching income to consumption, and cleaned the survey data again with what I learned in Sampling Design.</p>
-          <p>Next I am applying the same utility function to wages instead of consumption, starting with the recent performance-bonus disputes at large Korean firms.</p>
+          <summary>Read the full story</summary>
+          <h4>What I built</h4>
+          <p>A utility function with two parameters, one for how strongly people compare themselves with others and one for curvature. I designed a paired-choice survey that makes respondents trade absolute against relative consumption, estimated both parameters by maximum likelihood, and then re-tested the model on Household Income and Expenditure Survey microdata following Luttmer (2005), relating each household's car spending to the income of its reference group.</p>
+          <h4>What I found</h4>
+          <p>Reference-group income predicts car spending, but only among lower-income and comparison-prone households, so the average effect hides who actually compares.</p>
+          <h4>How it grew</h4>
+          <p>The idea began in 2023 as a short paper in Prof. Se-Jik Kim's Dynamic Macroeconomic Theory course, where I added relative consumption to a two-period exchange economy. In the 2025 economics seminar I turned it into an estimable utility function and submitted it as my thesis. In 2026 I fixed what that version could not do, matching income to consumption, and cleaned the survey data again with what I learned in Sampling Design.</p>
+          <h4>Next</h4>
+          <p>I am taking the same function from cars to pay, around three hypotheses. First, given one's own pay, higher pay in one's reference group lowers job satisfaction, and more so when others are ahead than when they are behind. Second, comparison moves how people feel more than what they do, so welfare evaluations built on choices alone would understate its cost. Third, if both hold, pay policies can rank differently once comparison is counted, and the size of that difference shows where policy needs to account for it. The recent performance-bonus disputes at large Korean firms, and the gap they open with smaller firms in the same industries, are the first test.</p>
         </details>
       </div>
     </article>
@@ -290,7 +310,9 @@ html{scroll-behavior:smooth}
       <div class="kind"><b>OECD, in preparation</b>Working title</div>
       <div class="body">
         <h3>Mapping Korea's AI Value Chain</h3>
-        <p>Indicators on Korea's AI inputs, AI system development and business adoption, drawing on semiconductor, compute, skills, investment and adoption data. I helped adapt the team's framework on technology diffusion to Korea and drafted core empirical sections.</p>
+        <p>A report on where Korea stands in the AI value chain relative to other OECD economies, following the OECD's framework of suppliers, developers and adopters. Treating AI as a chain of interdependent activities rather than a single sector, it looks at how the layers depend on one another, from the chips and data that go into AI to the firms and public bodies that use it.</p>
+        <p>On the supply side it measures Korean-language open datasets, semiconductor revenue and installed capacity, public cloud GPU availability, AI-related job postings and the skills they ask for, and AI venture capital flows into and out of Korea. On the adoption side it follows AI use by enterprises of different sizes and industries, public procurement of AI services, and individuals. I adapted the framework to Korea, chose the data sources and definitions, built the indicators in R and Python, and drafted every section except the one on patents.</p>
+        <p class="pending">Publication forthcoming. The link will be added here once it is released.</p>
       </div>
     </article>
 
@@ -298,19 +320,87 @@ html{scroll-behavior:smooth}
       <div class="kind"><b>OECD, in preparation</b>Working title</div>
       <div class="body">
         <h3>Transformative AI and Economic Growth</h3>
-        <p>A review of how transformative AI could change long-run growth through the automation of production and research. I led the literature review and proposed the analytical framework.</p>
+        <p>Whether transformative AI could produce transformative growth, and through which channels: automating production, automating research itself, and the complementary factors that hold both back, from weak links in production to who owns the capital. I led the literature review, covering definitions of transformative AI, growth regimes, and AI agents and firm boundaries, proposed the analytical framework, and took part in the team's scenario analysis.</p>
+        <p class="pending">Publication forthcoming. The link will be added here once it is released.</p>
       </div>
     </article>
 
     <article class="feature" id="data">
       <div class="kind"><b>Data &amp; methods</b>What I built for this work</div>
       <div class="body">
-        <h3>The data behind the papers</h3>
-        <p>Most of my time goes into building the data. For the R&amp;D paper I linked five annual releases of national R&amp;D project records and matched them to 196 budget items, then read 58 audit reports by hand. For the currency paper I turned offshore forward trades from the DTCC swap data repository into 30-minute bars and coded all 1,625 Korean news articles on the pension fund's hedging. At the OECD I built a pipeline that collects metadata on more than a million Hugging Face datasets, and at WorldQuant one that screens trading signals overnight through the BRAIN API.</p>
-        <p class="links"><span>Python, R, instrumental variables, event studies, placebo and specification-curve inference</span></p>
+        <h3>The data behind the papers<span>Most of my time goes into building the data before any estimate is run.</span></h3>
+        <div class="methods">
+          <div class="method">
+            <h4>Linking public records</h4>
+            <p>Five annual releases of national R&amp;D project records linked into one panel of about 10,800 SME projects, each matched to one of 196 budget items and to the firm's audited statements. Where public data stopped, I read 58 audit reports by hand and filed information disclosure requests with several agencies.</p>
+            <ul class="chips"><li>record linkage</li><li>audited financials</li><li>disclosure requests</li></ul>
+            <a class="go" href="#rd-cut">When Public R&amp;D Stops</a>
+          </div>
+          <div class="method">
+            <h4>Market microdata and text</h4>
+            <p>Offshore won forward trades from the DTCC swap data repository turned into 30-minute bars measured against other Asian currencies, and a chronology of the pension fund's reported hedging levels built by reading and timing all 1,625 Korean news articles on it.</p>
+            <ul class="chips"><li>DTCC SDR</li><li>intraday bars</li><li>hand-coded news</li></ul>
+            <a class="go" href="#flow-belief">Flow or Belief?</a>
+          </div>
+          <div class="method">
+            <h4>Surveys</h4>
+            <p>A paired-choice survey designed to separate absolute from relative consumption, re-cleaned with what I learned in Sampling Design, and Household Income and Expenditure Survey microdata matched from income to spending.</p>
+            <ul class="chips"><li>survey design</li><li>household microdata</li><li>maximum likelihood</li></ul>
+            <a class="go" href="#envy">The Economics of Envy</a>
+          </div>
+          <div class="method">
+            <h4>Valuation and derivatives</h4>
+            <p>Equity research models for two PCB makers that forecast quarterly revenue and costs from backlog, product mix, exchange rates and copper prices for a forward P/E valuation. Pricing of step-down ELS with Black and Scholes and barrier-option models, with delta hedging. At Imweb, the company's monthly three-statement projections and variance analysis against plan.</p>
+            <ul class="chips"><li>three-statement models</li><li>forward P/E</li><li>Black&ndash;Scholes</li><li>barrier options</li><li>delta hedging</li></ul>
+            <a class="go" href="#activities">Activities</a>
+          </div>
+          <div class="method">
+            <h4>Quantitative signals</h4>
+            <p>At WorldQuant, a learning research pipeline rather than a brute-force search. Signal templates and research ideas come from the empirical asset-pricing literature, from post-earnings drift and analyst revisions to limits to arbitrage and volatility management. Every result is stored and feeds the next round, and selection corrects for the number of trials and for overlap with signals already in the portfolio.</p>
+            <ul class="chips"><li>cross-sectional returns</li><li>Thompson sampling</li><li>deflated Sharpe ratio</li><li>marginal contribution</li><li>correlation control</li><li>SQLite</li></ul>
+          </div>
+          <div class="method">
+            <h4>Pipelines at scale</h4>
+            <p>At the OECD, a pipeline that collects metadata on more than a million Hugging Face datasets, and a job-postings workflow in R built on Arrow and DuckDB, with shared conventions for figures and code so that a team's outputs read as one report.</p>
+            <ul class="chips"><li>web data collection</li><li>Arrow</li><li>DuckDB</li><li>reproducible figures</li></ul>
+          </div>
+          <div class="method">
+            <h4>Identification and inference</h4>
+            <p>Instruments built from plans made before a policy was carried out, with weak-instrument-robust confidence sets. Event studies around the policy year. Placebo tests at matched levels in other currencies, and a grid of specifications fixed before running it, so that a result is judged against what chance alone produces.</p>
+            <ul class="chips"><li>instrumental variables</li><li>Anderson&ndash;Rubin sets</li><li>event studies</li><li>placebo and permutation</li><li>specification curves</li></ul>
+          </div>
+
+        </div>
+        <p class="links"><span>Python, R, SQL, Stata and LaTeX</span></p>
       </div>
     </article>
 
+  </section>
+
+  <section id="education" aria-labelledby="edu-h">
+    <div class="sechead">
+      <h2 id="edu-h">Education</h2>
+    </div>
+    <div class="credits">
+      <div class="credit">
+        <h3>Seoul National University</h3>
+        <p class="role">B.A. in Economics, minor in Statistics</p>
+        <p class="when">March 2021 to February 2027 (expected)</p>
+        <p>Hanwha Investment &amp; Securities Scholarship, full tuition for four years. Senior thesis on relative utility, <a href="#envy">The Economics of Envy</a>.</p>
+      </div>
+      <div class="credit">
+        <h3>Coursework</h3>
+        <p class="role">Economics, finance and statistics</p>
+        <p class="when">Selected</p>
+        <p>Economics: econometrics, applied econometrics (graduate), dynamic macroeconomics, public finance, behavioral economics. Finance: financial statement analysis and firm valuation, stocks, bonds and financial derivatives I to III. Mathematics and statistics: real analysis, linear algebra, mathematical statistics I and II, probability, regression analysis, sampling design, experimental design.</p>
+      </div>
+      <div class="credit">
+        <h3>Certifications and languages</h3>
+        <p class="role">Certified Investment Manager, SQL Developer</p>
+        <p class="when">2023, 2026</p>
+        <p>Korean (native), English (fluent, IELTS 7.5), French (B1), Mandarin Chinese (basic).</p>
+      </div>
+    </div>
   </section>
 
   <section id="experience" aria-labelledby="exp-h">
@@ -320,34 +410,65 @@ html{scroll-behavior:smooth}
     </div>
     <div class="credits">
       <div class="credit">
-        <h3>Seoul National University</h3>
-        <p class="role">B.A. in Economics, minor in Statistics</p>
-        <p class="when">Expected February 2027</p>
-        <p>Coursework in econometrics, applied econometrics (graduate), dynamic macroeconomics, mathematical statistics and probability.</p>
-      </div>
-      <div class="credit">
         <h3>WorldQuant</h3>
         <p class="role">Research Consultant</p>
         <p class="when">July 2026 to present</p>
-        <p>Selected through the International Quant Championship. Design and validate signals predicting cross-sectional equity returns, correcting for selection bias from repeated backtesting.</p>
+        <p>Selected through the 2026 International Quant Championship and a research review. I design and validate signals that predict cross-sectional equity returns on the BRAIN platform.</p>
+        <p>Since November 2026 I have run my own research pipeline on the BRAIN API, which has carried out more than 15,000 simulations across eleven regions. It generates candidates from about fifty templates and eighty research ideas, each tied to a paper in empirical asset pricing, and stores every result so that it shapes the next round. Search effort is allocated by empirical-Bayes Thompson sampling across data categories and template types, candidates are judged against a deflated Sharpe ratio that accounts for how many signals have been tried, and a signal is submitted only if it improves the existing portfolio and stays below a correlation limit with what is already there.</p>
       </div>
       <div class="credit">
         <h3>OECD, Directorate for Science, Technology and Innovation</h3>
         <p class="role">Research Intern, Paris</p>
         <p class="when">March to September 2026</p>
-        <p>The only undergraduate in the division. Worked on Korea's AI value chain and on transformative AI and growth.</p>
+        <p>The only undergraduate in the division. I worked on a report benchmarking Korea's AI value chain against other OECD economies, choosing the data sources, definitions and cleaning rules, building cross-country indicators from more than twenty datasets in R and Python, and presenting progress at the team's monthly meetings.</p>
+        <p>I also led the literature review for a report on transformative AI and long-run growth.</p>
       </div>
       <div class="credit">
         <h3>Imweb</h3>
         <p class="role">Corporate Development Intern</p>
         <p class="when">September to December 2025</p>
-        <p>Monthly forecasts, performance analysis, investor reporting, and the evaluation of an AI startup for acquisition.</p>
+        <p>In a three-person team reporting to the CSO of this SaaS company, I built the monthly three-statement projections, traced the main drivers of variance against plan, and proposed revenue levers under alternative scenarios.</p>
+        <p>My largest piece of work was the company's year-end 2025 investor relations deck for its lead investor, where I led the data analysis and drafting. Behind it were churn and conversion analyses I ran on internal data in SQL and built into Tableau and Google Sheets views for the team. I also worked on the company's <a href="https://byline.network/2026/03/16_918284/">partnership with TikTok</a>, which linked merchants' stores to TikTok's ad system, and supported due diligence on an AI-agent startup the company was considering acquiring.</p>
+        <p>I was part of the first stage of <a href="https://byline.network/2026/05/20_98384/">Slit</a>, the company's creator-commerce service, working on the business concept and market research and recruiting and interviewing creators and brand clients myself to test demand. The service launched in May 2026 and <a href="https://www.venturesquare.net/en/1134949/">passed 3,000 creators within six months</a>.</p>
       </div>
       <div class="credit">
         <h3>Bank of Korea</h3>
         <p class="role">Research Assistant, National Balance Sheet Team</p>
         <p class="when">June to July 2024</p>
-        <p>Extracted and validated SME financial data from audit reports for the estimation of tangible fixed assets.</p>
+        <p>Built a firm-level dataset from SME audit reports for the estimation of tangible fixed assets in Korea's national balance sheet. I checked reported figures against the statements before they entered the estimates and learned the statistical methodology behind them.</p>
+      </div>
+      <div class="credit">
+        <h3>EBIT</h3>
+        <p class="role">AI Data Linguist, Korean and English (freelance)</p>
+        <p class="when">2024 to 2026</p>
+        <p>Rated and compared Korean and English outputs of AI models for translation and interpretation quality, judging accuracy, terminology and naturalness, and checking the features of Korean that literal translation tends to miss, such as honorific levels, dropped subjects and register. In side-by-side comparisons I chose the better of two responses and explained why. Judgments like these become the preference and evaluation data that language models are trained and benchmarked on.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="activities" aria-labelledby="act-h">
+    <div class="sechead">
+      <h2 id="act-h">Activities</h2>
+    </div>
+    <div class="credits">
+      <div class="credit">
+        <h3>SURI, Student Union for Investment Research</h3>
+        <p class="role">HR and Finance Manager</p>
+        <p class="when">March to December 2024</p>
+        <p>Wrote equity research reports on ISU Petasys and TLB covering the PCB value chain, competition and cyclical risk, forecasting quarterly revenue and costs from backlog, product mix, exchange rates and copper prices for a forward P/E valuation. Won the club's Best Research Report Award.</p>
+      </div>
+      <div class="credit">
+        <h3>SNU FIXERS, Fixed Income and Derivatives Research</h3>
+        <p class="role">Member</p>
+        <p class="when">September 2022 to July 2023</p>
+        <p>Wrote reports on fixed income and derivatives. In a program run with Samsung Securities, I priced step-down ELS with Black and Scholes and barrier-option models and delta hedging, and submitted a final report on barrier options.</p>
+      </div>
+      <div class="credit">
+        <h3>IHCO, Integrated Health Care Organization</h3>
+        <p class="role">Volunteer</p>
+        <p class="when">September 2024 to February 2025</p>
+        <p>Volunteered with a nonprofit registered with the Ministry of Health and Welfare, in which students and health professionals bring medical, home-care and welfare services to people who fall outside public provision, including older adults living at home and single-person households.</p>
       </div>
     </div>
   </section>
