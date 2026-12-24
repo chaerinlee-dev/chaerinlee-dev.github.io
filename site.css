@@ -184,3 +184,13 @@ html{scroll-behavior:smooth}
 .coverline p.dek{max-width:none}
 @media (min-width:900px){.coverline p.big,.coverline p.dek{white-space:nowrap}}
 .pick h3{font-size:1.28rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* report thumbnails under activities */
+.reports{display:grid;grid-template-columns:repeat(auto-fill,minmax(12.5rem,1fr));gap:1.4rem 1.2rem;margin-top:1.1rem}
+.report{margin:0}
+.report img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--rule);transition:border-color .15s}
+.report a:hover img{border-color:var(--accent)}
+.report.tall img{max-width:12.5rem}
+.reports:has(.tall){grid-template-columns:1fr}
+.report figcaption{font-size:.8rem;line-height:1.45;color:var(--grey);margin-top:.5rem}
+.report figcaption a{display:block;color:var(--ink);font-size:.88rem;margin-bottom:.1rem}
