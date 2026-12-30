@@ -4,130 +4,339 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chaerin Lee, Finance</title>
-<meta name="description" content="Chaerin Lee works on FX, institutional flows and systematic signals, from the data up.">
-<meta name="theme-color" content="#F3F2EE">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400-italic.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/600.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/400-italic.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/600.css">
-<link rel="stylesheet" href="site.css">
+<meta name="description" content="Chaerin Lee works on FX, institutional and cross-border flows and systematic signals, from the data up.">
+<meta name="theme-color" content="#0C1A24">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="finance.css">
+<script>try{sessionStorage.setItem("home","finance")}catch(e){}</script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="runhead">
-  <a class="home" href="finance.html">Chaerin Lee</a>
-  <nav aria-label="Pages">
-    <a href="finance.html" aria-current="page">Home</a>
-    <a href="research.html">Research</a>
-    <a href="methods.html">Data &amp; methods</a>
-    <a href="education.html">Education</a>
-    <a href="experience.html">Experience</a>
-  </nav>
-</header>
-<div class="cover">
-  <div class="coverline">
-    <h1 class="masthead">Chaerin Lee</h1>
-    <p class="big">FX and rates, and the flows behind them.</p>
-    <p class="dek">I measure how large investors&rsquo; trades and rule changes move prices, starting with the won, and I build the data to test it.</p>
-    <ul class="themes">
-      <li><a href="research.html#flow-belief">Institutional flows and exchange rates</a></li>
-      <li><a href="research.html#etf-trades">Nowcasting investor flows</a></li>
-      <li><a href="methods.html">Systematic signals and market microstructure</a></li>
-    </ul>
-    <p class="issue">
-      Economics, minor in Statistics<br>
-      Seoul National University, class of 2027<br>
-      <a href="mailto:chaerinlee.mail@gmail.com">chaerinlee.mail@gmail.com</a>
-    </p>
-    <p class="quicklinks"><a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=14163488">SSRN</a><a href="https://www.linkedin.com/in/chaerin-lee-1632ba397">LinkedIn</a></p>
+<a class="skip" href="#work">Skip to the work</a>
+
+<header class="hero">
+  <div class="w top">
+    <a class="name" href="finance.html">Chaerin Lee</a>
+    <nav aria-label="Pages">
+      <a href="#work">Work</a>
+      <a href="research.html">Research</a>
+      <a href="methods.html">Data &amp; methods</a>
+      <a href="experience.html">Experience</a>
+      <a href="education.html">Education</a>
+    </nav>
   </div>
-
-  <figure class="photo">
-    <img src="https://chaerinlee-dev.github.io/portrait.jpg" alt="Chaerin Lee outdoors holding a bouquet">
-  </figure>
-
-</div>
-
-<main id="main">
-
-  <section aria-labelledby="about-h">
-    <div class="sechead">
-      <h2 id="about-h">About</h2>
+  <div class="w grid">
+    <div>
+      <p class="eyebrow">Economics, minor in Statistics. Seoul National University, class of 2027.</p>
+      <h1>FX and rates, and the <em>flows</em> behind them.</h1>
+      <p class="dek">I measure how large investors&rsquo; trades and rule changes move prices, starting with the won, and I build the data to test it.</p>
+      <p class="cta"><a class="btn" href="mailto:chaerinlee.mail@gmail.com">Email me</a><a class="btn ghost" href="#work">The work in four lines</a></p>
     </div>
-    <div class="intro">
-      <div class="text">
-        <p>I am completing a B.A. in Economics with a minor in Statistics at Seoul National University, and I work on markets from the data up. My deepest work is on the Korean won. My working paper on the National Pension Service asks whether the won stalls at the fund&rsquo;s reported hedging levels because traders believe the level will be defended or because the fund&rsquo;s own orders absorb the move. To test it I built 30-minute bars from offshore forward trades and timed 1,625 news articles by hand.</p>
-        <p>At WorldQuant I run my own research pipeline for equity signals. I report what does not hold: the paper&rsquo;s pattern did not replicate in a 2026 episode, and a control I added to a later note removed its headline result.</p>
+    <svg class="art" viewBox="0 0 560 520" role="img" aria-labelledby="art-t art-d">
+    <title id="art-t">A price meeting a reported level</title>
+    <desc id="art-d">Schematic, not data: bars of an exchange rate rise to a dashed level line, pull back from it during Seoul hours and cross it in the evening.</desc>
+    <defs><linearGradient id="g-scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17303F"/><stop offset="1" stop-color="#0E202C"/></linearGradient><linearGradient id="g-day" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B4B5E" stop-opacity=".55"/><stop offset="1" stop-color="#2B4B5E" stop-opacity=".12"/></linearGradient><linearGradient id="g-edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="g-lvl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8A93A" stop-opacity="0"/><stop offset=".5" stop-color="#E8A93A" stop-opacity=".34"/><stop offset="1" stop-color="#E8A93A" stop-opacity="0"/></linearGradient><radialGradient id="g-sh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs>
+    <ellipse cx="280.0" cy="486" rx="236" ry="20" fill="url(#g-sh)"/>
+    <rect x="14" y="40" width="532" height="424" rx="22" fill="url(#g-scr)" stroke="#2C4A5C" stroke-width="1.5"/>
+    <rect x="60" y="40.5" width="440" height="1.6" fill="url(#g-edge)"/>
+    <circle cx="38" cy="64" r="4" fill="#E8A93A"/><circle cx="52" cy="64" r="4" fill="#3B5B6E"/><circle cx="66" cy="64" r="4" fill="#3B5B6E"/>
+    <rect x="46.0" y="92" width="128.4" height="310" fill="url(#g-day)"/>
+    <text x="52.0" y="110" fill="#A9C0CF" font-size="12" font-weight="600" letter-spacing=".04em">SEOUL HOURS</text>
+    <text x="180.4" y="110" fill="#6E8799" font-size="12" font-weight="600" letter-spacing=".04em">EVENING</text>
+    <rect x="283.0" y="92" width="128.4" height="310" fill="url(#g-day)"/>
+    <text x="289.0" y="110" fill="#A9C0CF" font-size="12" font-weight="600" letter-spacing=".04em">SEOUL HOURS</text>
+    <text x="417.4" y="110" fill="#6E8799" font-size="12" font-weight="600" letter-spacing=".04em">EVENING</text>
+    <line x1="46" y1="130" x2="520" y2="130" stroke="#fff" stroke-opacity=".06"/>
+    <line x1="46" y1="174" x2="520" y2="174" stroke="#fff" stroke-opacity=".06"/>
+    <line x1="46" y1="218" x2="520" y2="218" stroke="#fff" stroke-opacity=".06"/>
+    <line x1="46" y1="262" x2="520" y2="262" stroke="#fff" stroke-opacity=".06"/>
+    <line x1="46" y1="306" x2="520" y2="306" stroke="#fff" stroke-opacity=".06"/>
+    <line x1="46" y1="350" x2="520" y2="350" stroke="#fff" stroke-opacity=".06"/>
+    <line x1="46" y1="394" x2="520" y2="394" stroke="#fff" stroke-opacity=".06"/>
+    <rect x="46" y="190" width="474" height="32" fill="url(#g-lvl)"/>
+    <line x1="46" y1="206" x2="520" y2="206" stroke="#E8A93A" stroke-width="2.2" stroke-dasharray="9 6"/>
+    <rect x="54" y="170" width="128" height="24" rx="5" fill="#E8A93A"/>
+    <text x="118" y="187" text-anchor="middle" fill="#1B1403" font-size="13" font-weight="700">reported level</text>
+    <line x1="50.9" y1="369.3" x2="50.9" y2="394.5" stroke="#F2EFE6" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="47.9" y="372.8" width="6.1" height="15.0" rx="1" fill="#F2EFE6"/>
+    <line x1="60.8" y1="349.9" x2="60.8" y2="377.8" stroke="#F2EFE6" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="57.8" y="355.9" width="6.1" height="17.0" rx="1" fill="#F2EFE6"/>
+    <line x1="70.7" y1="335.2" x2="70.7" y2="358.7" stroke="#F2EFE6" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="67.6" y="341.0" width="6.1" height="14.8" rx="1" fill="#F2EFE6"/>
+    <line x1="80.6" y1="329.0" x2="80.6" y2="344.1" stroke="#F2EFE6" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="77.5" y="332.1" width="6.1" height="9.0" rx="1" fill="#F2EFE6"/>
+    <line x1="90.4" y1="313.0" x2="90.4" y2="335.4" stroke="#F2EFE6" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="87.4" y="320.9" width="6.1" height="11.1" rx="1" fill="#F2EFE6"/>
+    <line x1="100.3" y1="299.7" x2="100.3" y2="329.5" stroke="#F2EFE6" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="97.3" y="306.2" width="6.1" height="14.6" rx="1" fill="#F2EFE6"/>
+    <line x1="110.2" y1="292.0" x2="110.2" y2="315.1" stroke="#F2EFE6" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="107.1" y="297.1" width="6.1" height="9.1" rx="1" fill="#F2EFE6"/>
+    <line x1="120.1" y1="271.2" x2="120.1" y2="301.6" stroke="#F2EFE6" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="117.0" y="279.2" width="6.1" height="17.9" rx="1" fill="#F2EFE6"/>
+    <line x1="129.9" y1="242.4" x2="129.9" y2="283.8" stroke="#F2EFE6" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="126.9" y="245.7" width="6.1" height="33.5" rx="1" fill="#F2EFE6"/>
+    <line x1="139.8" y1="240.4" x2="139.8" y2="252.0" stroke="#F2EFE6" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="136.8" y="244.1" width="6.1" height="2.8" rx="1" fill="#F2EFE6"/>
+    <line x1="149.7" y1="239.2" x2="149.7" y2="252.1" stroke="#7FA3B8" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="146.6" y="244.1" width="6.1" height="2.8" rx="1" fill="#7FA3B8"/>
+    <line x1="159.6" y1="241.6" x2="159.6" y2="249.9" stroke="#F2EFE6" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="156.5" y="244.5" width="6.1" height="2.8" rx="1" fill="#F2EFE6"/>
+    <line x1="169.4" y1="239.2" x2="169.4" y2="261.2" stroke="#7FA3B8" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="166.4" y="244.5" width="6.1" height="12.2" rx="1" fill="#7FA3B8"/>
+    <line x1="179.3" y1="220.2" x2="179.3" y2="261.4" stroke="#C9D6DE" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="176.3" y="226.2" width="6.1" height="30.3" rx="1" fill="#C9D6DE"/>
+    <line x1="189.2" y1="202.8" x2="189.2" y2="230.7" stroke="#C9D6DE" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="186.1" y="210.7" width="6.1" height="15.5" rx="1" fill="#C9D6DE"/>
+    <line x1="199.1" y1="189.5" x2="199.1" y2="220.0" stroke="#E8A93A" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="196.0" y="196.0" width="6.1" height="14.6" rx="1" fill="#E8A93A"/>
+    <line x1="208.9" y1="182.8" x2="208.9" y2="206.1" stroke="#E8A93A" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="205.9" y="187.6" width="6.1" height="8.4" rx="1" fill="#E8A93A"/>
+    <line x1="218.8" y1="164.7" x2="218.8" y2="196.0" stroke="#E8A93A" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="215.8" y="170.4" width="6.1" height="17.2" rx="1" fill="#E8A93A"/>
+    <line x1="228.7" y1="152.6" x2="228.7" y2="173.4" stroke="#E8A93A" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="225.6" y="158.9" width="6.1" height="11.5" rx="1" fill="#E8A93A"/>
+    <line x1="238.6" y1="150.4" x2="238.6" y2="166.4" stroke="#E8A93A" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="235.5" y="158.9" width="6.1" height="2.8" rx="1" fill="#E8A93A"/>
+    <line x1="248.4" y1="154.4" x2="248.4" y2="176.6" stroke="#E8A93A" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="245.4" y="159.4" width="6.1" height="9.2" rx="1" fill="#E8A93A"/>
+    <line x1="258.3" y1="161.6" x2="258.3" y2="180.8" stroke="#E8A93A" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="255.3" y="168.6" width="6.1" height="6.0" rx="1" fill="#E8A93A"/>
+    <line x1="268.2" y1="164.9" x2="268.2" y2="193.5" stroke="#E8A93A" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="265.1" y="174.6" width="6.1" height="12.5" rx="1" fill="#E8A93A"/>
+    <line x1="278.1" y1="184.2" x2="278.1" y2="204.6" stroke="#E8A93A" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="275.0" y="187.2" width="6.1" height="9.3" rx="1" fill="#E8A93A"/>
+    <line x1="287.9" y1="210.6" x2="287.9" y2="232.0" stroke="#7FA3B8" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="284.9" y="196.5" width="6.1" height="27.6" rx="1" fill="#7FA3B8"/>
+    <line x1="297.8" y1="217.4" x2="297.8" y2="233.8" stroke="#7FA3B8" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="294.8" y="224.2" width="6.1" height="6.8" rx="1" fill="#7FA3B8"/>
+    <line x1="307.7" y1="227.4" x2="307.7" y2="236.1" stroke="#7FA3B8" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="304.6" y="231.1" width="6.1" height="2.8" rx="1" fill="#7FA3B8"/>
+    <line x1="317.6" y1="218.8" x2="317.6" y2="236.2" stroke="#F2EFE6" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="314.5" y="226.2" width="6.1" height="6.7" rx="1" fill="#F2EFE6"/>
+    <line x1="327.4" y1="218.4" x2="327.4" y2="234.4" stroke="#F2EFE6" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="324.4" y="223.4" width="6.1" height="2.8" rx="1" fill="#F2EFE6"/>
+    <line x1="337.3" y1="212.3" x2="337.3" y2="229.6" stroke="#F2EFE6" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="334.3" y="217.8" width="6.1" height="5.6" rx="1" fill="#F2EFE6"/>
+    <line x1="347.2" y1="210.0" x2="347.2" y2="231.3" stroke="#7FA3B8" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="344.1" y="217.8" width="6.1" height="5.5" rx="1" fill="#7FA3B8"/>
+    <line x1="357.1" y1="215.0" x2="357.1" y2="228.1" stroke="#F2EFE6" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="354.0" y="220.2" width="6.1" height="3.1" rx="1" fill="#F2EFE6"/>
+    <line x1="366.9" y1="211.5" x2="366.9" y2="232.4" stroke="#7FA3B8" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="363.9" y="220.2" width="6.1" height="8.7" rx="1" fill="#7FA3B8"/>
+    <line x1="376.8" y1="224.8" x2="376.8" y2="235.6" stroke="#7FA3B8" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="373.8" y="228.9" width="6.1" height="2.8" rx="1" fill="#7FA3B8"/>
+    <line x1="386.7" y1="225.2" x2="386.7" y2="243.2" stroke="#7FA3B8" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="383.6" y="231.6" width="6.1" height="7.4" rx="1" fill="#7FA3B8"/>
+    <line x1="396.6" y1="233.1" x2="396.6" y2="243.9" stroke="#F2EFE6" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="393.5" y="238.4" width="6.1" height="2.8" rx="1" fill="#F2EFE6"/>
+    <line x1="406.4" y1="229.8" x2="406.4" y2="254.6" stroke="#7FA3B8" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="403.4" y="238.4" width="6.1" height="9.2" rx="1" fill="#7FA3B8"/>
+    <line x1="416.3" y1="213.3" x2="416.3" y2="255.4" stroke="#C9D6DE" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="413.3" y="220.6" width="6.1" height="27.0" rx="1" fill="#C9D6DE"/>
+    <line x1="426.2" y1="187.1" x2="426.2" y2="229.2" stroke="#E8A93A" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="423.1" y="196.5" width="6.1" height="24.1" rx="1" fill="#E8A93A"/>
+    <line x1="436.1" y1="184.9" x2="436.1" y2="202.2" stroke="#E8A93A" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="433.0" y="193.6" width="6.1" height="2.9" rx="1" fill="#E8A93A"/>
+    <line x1="445.9" y1="178.0" x2="445.9" y2="201.0" stroke="#E8A93A" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="442.9" y="181.3" width="6.1" height="12.3" rx="1" fill="#E8A93A"/>
+    <line x1="455.8" y1="163.4" x2="455.8" y2="185.4" stroke="#E8A93A" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="452.8" y="166.4" width="6.1" height="14.8" rx="1" fill="#E8A93A"/>
+    <line x1="465.7" y1="151.9" x2="465.7" y2="169.4" stroke="#E8A93A" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="462.6" y="157.0" width="6.1" height="9.3" rx="1" fill="#E8A93A"/>
+    <line x1="475.6" y1="144.6" x2="475.6" y2="160.4" stroke="#E8A93A" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="472.5" y="148.3" width="6.1" height="8.8" rx="1" fill="#E8A93A"/>
+    <line x1="485.4" y1="145.5" x2="485.4" y2="164.4" stroke="#E8A93A" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="482.4" y="148.3" width="6.1" height="6.9" rx="1" fill="#E8A93A"/>
+    <line x1="495.3" y1="151.5" x2="495.3" y2="172.7" stroke="#E8A93A" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="492.3" y="155.2" width="6.1" height="13.1" rx="1" fill="#E8A93A"/>
+    <line x1="505.2" y1="162.9" x2="505.2" y2="180.0" stroke="#E8A93A" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="502.1" y="168.2" width="6.1" height="8.2" rx="1" fill="#E8A93A"/>
+    <line x1="515.1" y1="166.3" x2="515.1" y2="200.1" stroke="#E8A93A" stroke-width="1.2" stroke-opacity=".8"/>
+    <rect x="512.0" y="176.4" width="6.1" height="17.5" rx="1" fill="#E8A93A"/>
+    <line x1="46" y1="402" x2="520" y2="402" stroke="#4A6578"/>
+    <line x1="46.0" y1="402" x2="46.0" y2="408" stroke="#4A6578"/>
+    <line x1="105.2" y1="402" x2="105.2" y2="408" stroke="#4A6578"/>
+    <line x1="164.5" y1="402" x2="164.5" y2="408" stroke="#4A6578"/>
+    <line x1="223.8" y1="402" x2="223.8" y2="408" stroke="#4A6578"/>
+    <line x1="283.0" y1="402" x2="283.0" y2="408" stroke="#4A6578"/>
+    <line x1="342.2" y1="402" x2="342.2" y2="408" stroke="#4A6578"/>
+    <line x1="401.5" y1="402" x2="401.5" y2="408" stroke="#4A6578"/>
+    <line x1="460.8" y1="402" x2="460.8" y2="408" stroke="#4A6578"/>
+    <line x1="520.0" y1="402" x2="520.0" y2="408" stroke="#4A6578"/>
+    <text x="46" y="432" fill="#8FA6B5" font-size="13">Schematic, not data. The measured result is below.</text>
+    </svg>
+  </div>
+</header>
+
+<main>
+
+<section id="work" aria-labelledby="work-h">
+  <div class="w two">
+    <div class="sticky">
+      <p class="kicker">Selected work</p>
+      <h2 id="work-h">The work in four lines</h2>
+      <p class="small">Each line opens the evidence behind it. Papers and reports are linked in every section.</p>
+    </div>
+    <ol class="four">
+      <li><a href="#won"><b>The won pulls back at a pension fund&rsquo;s reported hedging levels in Seoul hours, and not in the evening.</b><span>Flow or Belief?, working paper. None of 759 placebo windows shows a gap as large. A 2026 episode does not replicate.</span></a></li>
+      <li><a href="#etf"><b>One fitted number estimates what Korean investors bought of a US leveraged fund before the official list is out.</b><span>Technical report. 35% less error than assuming no trades, 39% with a larger model. One fund of three passed, on past data.</span></a></li>
+      <li><a href="#rd"><b>Each won of public R&amp;D support withdrawn cut project budgets by 1.45 won.</b><span>When Public R&amp;D Stops, working paper. Firm-wide R&amp;D fell by at most 0.86.</span></a></li>
+      <li><a href="#more"><b>An unattended pipeline has run more than 22,000 equity-signal simulations and corrects for how many signals it has tried.</b><span>WorldQuant, Research Consultant since July 2026.</span></a></li>
+    </ol>
+  </div>
+</section>
+
+<section id="won" aria-labelledby="won-h" style="padding-top:0">
+  <div class="w">
+    <p class="kicker">Working paper, 2026. Sole author</p>
+    <h2 id="won-h">Flow or Belief?</h2>
+    <div class="stats">
+      <div><strong class="num">0 of 759</strong><span>placebo windows with a session gap as large</span></div>
+      <div><strong class="num">72 of 72</strong><span>specifications with p &lt; 0.05 against matched windows</span></div>
+      <div><strong class="num">1,625</strong><span>Korean news articles read and timed</span></div>
+    </div>
+    <div class="two rev">
+      <div class="body">
+        <p class="lede">Korea&rsquo;s National Pension Service sells dollars forward when the won is weak but never publishes its trigger. The press reported the levels anyway, so they were public at every hour, while the fund&rsquo;s dealers trade mainly in Seoul hours.</p>
+        <p>Belief should work around the clock, and flow only when the fund can trade. I built 30-minute bars from offshore won forward trades and tested the same levels in four other Asian currencies as placebos. The won pulls back at the reported levels in the regular session and not in the evening: t = 4.06 in the first episode and 2.65 in the second.</p>
+        <p>Two desk notes take it to a trading desk. News of the fund&rsquo;s hedging moved the won by 0.26 percent on average within an hour, and offshore price impact is 0.07&ndash;0.09 percent per billion dollars over 30 minutes to four hours.</p>
+        <p class="limit"><b>What it does not show</b>The evidence rules out a belief that acts at every hour at which the level is known. It does not separate the fund&rsquo;s orders from a belief held by the dealers who trade in the regular session.</p>
+        <ul class="docs">
+          <li><a class="go" href="research.html#flow-belief">Full story</a></li>
+          <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7782860">Paper on SSRN</a></li>
+          <li><a href="reports/WS2_desk_note_public.pdf">Desk note</a></li>
+          <li><a href="reports/Won_time_of_day_impact_note.pdf">Price impact by time of day</a></li>
+        </ul>
+      </div>
+      <figure>
+        <img src="img/flow-belief-placebo.png" alt="Histograms of the session-gap statistic in matched placebo windows, with the won's value far to the right in both episodes." loading="lazy">
+        <figcaption>The red line is the won at the reported level. The histograms show the same statistic at matched levels in four other Asian currencies and in the won&rsquo;s untreated periods.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="etf" class="etf" aria-labelledby="etf-h">
+  <div class="w">
+    <p class="kicker">Technical report, 2026. Sole author</p>
+    <h2 id="etf-h">Estimating cross-border ETF trades before the official data arrive</h2>
+    <p class="lede">What Korean investors buy and sell of US-listed funds is published only some days after the trade. I built a system that estimates their net buying of SOXL, a US fund that aims at three times the daily move of semiconductor stocks, on the evening after each US session, and tested it against the official list.</p>
+    <ol class="tl" aria-label="One session, Korean time">
+      <li><b>Mon</b><span>US session<small>23:30 to 06:00</small></span></li>
+      <li class="on"><b>Tue</b><span>Estimate<small>19:00</small></span></li>
+      <li><b>Wed</b><span>Date of the list<small>of these trades</small></span></li>
+      <li><b>Thu</b><span>Trades known<small>at 19:00, latest</small></span></li>
+      <li><b>Fri</b><span>Holding known<small>at 19:00, latest</small></span></li>
+    </ol>
+    <p class="small">A Monday session in winter, Korean time, settled after one US day. &ldquo;Known&rdquo; is the hour from which a list may be used in the test.</p>
+    <div class="split">
+      <div class="bars" role="img" aria-label="Mean error of a day, percent of what Korean investors hold: 3.45 with no trades assumed, 2.25 with one simple rule, 2.11 with the larger model">
+        <p class="h">Mean error of a day, % of what Korean investors hold. SOXL, 1,186 past sessions, 2022 to 2026.</p>
+        <div class="row"><span class="lab">No trades assumed</span><span class="track"><i class="b0" style="width:100%"></i></span><span class="val num">3.45%</span></div>
+        <div class="row"><span class="lab">One simple rule</span><span class="track"><i class="b1" style="width:65.2%"></i></span><span class="val num">2.25%<small>35% less</small></span></div>
+        <div class="row"><span class="lab">Larger model</span><span class="track"><i class="b2" style="width:61.2%"></i></span><span class="val num">2.11%<small>39% less</small></span></div>
+      </div>
+      <div class="body" style="margin-top:36px">
+        <p>One simple rule does most of the work: net buying when the fund falls, net selling when it rises. Boosted trees on twelve inputs add little, and in 2023 the rule was better.</p>
+        <p>It is no forecast of prices, because the trades have already happened. Each estimate uses only what counted as known that evening, and the pass mark was written down before any error was computed.</p>
+      </div>
+    </div>
+    <ul class="three">
+      <li><b>One fund of three passed.</b>The same methods stayed below the 20% I had asked for in TQQQ and TSLL.</li>
+      <li><b>Errors grow with the trading.</b>In 2026 they were about twice the full-period values.</li>
+      <li><b>All of it is past data.</b>A live record is planned from 13 January 2027 and is judged once, after 120 sessions.</li>
+    </ul>
+    <ul class="docs">
+      <li><a class="go" href="research.html#etf-trades">Full story</a></li>
+      <li><a href="reports/Estimating_ETF_trades_summary.pdf">One-page summary</a></li>
+      <li><a href="reports/Estimating_ETF_trades_technical_report.pdf">Technical report</a></li>
+    </ul>
+    <p class="small" style="margin-top:22px">Trades and holdings: Korea Securities Depository (SEIBro), aggregates computed by the author. Fund returns: computed from Yahoo Finance closing prices. Estimates of single days are not published.</p>
+  </div>
+</section>
+
+<section id="rd" class="fact" aria-labelledby="rd-h">
+  <div class="w">
+    <strong class="num">1.45</strong>
+    <div>
+      <p class="kicker">Working paper, 2026. Sole author</p>
+      <h2 id="rd-h" style="font-size:clamp(26px,4vw,38px);margin-bottom:0">When Public R&amp;D Stops</h2>
+      <p class="say">won of project budget lost for each won of public support withdrawn, when Korea cut funding for R&amp;D projects already under way.</p>
+      <p class="small">Standard error 0.09; the matching rule alone implies 1.37. In 999 audited firms, firm-wide R&amp;D fell by at most 0.86 and employment did not fall, so matching ratios measured inside projects overstate how much research a cut removes. Built from five annual releases of project records and 58 audit reports read by hand.</p>
+      <ul class="docs">
+        <li><a class="go" href="research.html#rd-cut">Full story</a></li>
+        <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7782878">Paper on SSRN</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="nots" aria-labelledby="nots-h">
+  <div class="w">
+    <p class="kicker">Reported with the results</p>
+    <h2 id="nots-h">What did not hold</h2>
+    <ul class="nots">
+      <li><b>The won result does not replicate in a 2026 episode.</b><span>At the reported level of 1,550, from June to September, the coefficient has the wrong sign (0.056, t = 0.89), and the 47 bars above the level fall on only 3 days.</span></li>
+      <li><b>Two of three funds stayed below the mark I had set.</b><span>13% to 17% less error in TQQQ and 16% to 19% in TSLL, where 20% was asked for.</span></li>
+      <li><b>The larger model barely beats one fitted number.</b><span>Its error is 6.2% below that of the rule, and in 2023 the rule was better.</span></li>
+      <li><b>A control removed a headline.</b><span>A control I added to a later note removed its headline result.</span></li>
+      <li><b>The data that would settle it was refused.</b><span>The fund and the Bank of Korea refused my requests for monthly hedge volumes, so the remaining test is the next reported trigger.</span></li>
+      <li><b>A simulation is not a market.</b><span>The C++ order book and market-making study run on synthetic orders and are an exercise, not market evidence.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="more" aria-labelledby="more-h" style="padding-top:0">
+  <div class="w two">
+    <div>
+      <p class="kicker">Signals, systems, samples</p>
+      <h2 id="more-h">More work</h2>
+    </div>
+    <dl class="rows">
+      <div><dt>WorldQuant, 2026</dt><dd><a href="experience.html#experience"><b>A learning alpha pipeline</b></a><span>An unattended research system for equity signals on the BRAIN API: more than 22,000 simulations across 11 region&ndash;delay universes, search allocated by Thompson sampling, candidates judged against a deflated Sharpe ratio.</span></dd></div>
+      <div><dt>C++</dt><dd><a href="methods.html#microstructure"><b>Limit order book and market-making simulation</b></a><span>Traced a 20 ms worst-case latency to hash-map growth and removed it by pre-sizing the map (20.0 to 2.2 ms). Synthetic orders.</span></dd></div>
+      <div><dt>Rates and derivatives</dt><dd><a href="reports/fixers-tips-etn.pdf"><b>TIPS and a TIPS ETN proposal</b></a><span>Team report, 2023. PDF, 4 slides.</span></dd></div>
+      <div><dt>Rates and derivatives</dt><dd><a href="reports/fixers-barrier-options.pdf"><b>Pricing and hedging barrier options</b></a><span>2022, simulation updated in 2026. PDF, 5 slides.</span></dd></div>
+      <div><dt>Equity research</dt><dd><a href="reports/tlb-equity-research.pdf"><b>TLB equity research</b></a><span>Condensed English summary of a report of December 2024. PDF, 7 pages.</span></dd></div>
+      <div><dt>Methods</dt><dd><a href="methods.html"><b>Data &amp; methods</b></a><span>Nine kinds of work, from linking public records to estimating late official data.</span></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="about" aria-labelledby="about-h" style="padding-top:0">
+  <div class="w two">
+    <div>
+      <img class="portrait" src="portrait.jpg" alt="Chaerin Lee" width="132" height="132" loading="lazy">
+      <p class="kicker">About</p>
+      <h2 id="about-h">From the data up</h2>
+    </div>
+    <div>
+      <div class="body">
+        <p>I am completing a B.A. in Economics with a minor in Statistics at Seoul National University, and I work on markets from the data up. My deepest work is on the Korean won, and my newest is a system that estimates a late official figure on cross-border ETF trades and is built to be judged once, by rules written first.</p>
         <p>Before that I built a firm-level dataset from audit reports for the national balance sheet at the Bank of Korea, the monthly three-statement projections and the year-end investor relations deck at a SaaS company, and equity research on two PCB makers that won my investment club&rsquo;s best report award, and I priced structured products in a fixed-income and derivatives society. I care about checking what a number actually counts before it goes into a model.</p>
         <p class="aside">Outside work, I visit art museums, write reviews of the exhibitions I see and collect their catalogues. I also played floorball on my high school team for two years and have studied composition as a hobby.</p>
       </div>
+      <dl class="rows" style="margin-top:36px">
+        <div><dt>July 2026 to present</dt><dd><b>WorldQuant</b><span>Research Consultant</span></dd></div>
+        <div><dt>March to September 2026</dt><dd><b>OECD, Directorate for Science, Technology and Innovation</b><span>Research Intern, Paris</span></dd></div>
+        <div><dt>September to December 2025</dt><dd><b>Imweb</b><span>Corporate Development Intern</span></dd></div>
+        <div><dt>June to July 2024</dt><dd><b>Bank of Korea</b><span>Research Assistant, National Balance Sheet Team</span></dd></div>
+        <div><dt>March 2021 to February 2027</dt><dd><b>Seoul National University</b><span>B.A. in Economics, minor in Statistics (expected). Hanwha Investment &amp; Securities Scholarship, full tuition for four years.</span></dd></div>
+        <div><dt>Tools</dt><dd><span style="color:inherit">Python, R, C++, SQL, Stata and LaTeX. <a href="experience.html">Experience</a> and <a href="education.html">education</a> in full.</span></dd></div>
+      </dl>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section aria-labelledby="work-h">
-    <div class="sechead">
-      <h2 id="work-h">Selected work</h2>
-      <p>Flows in FX and ETFs, firm-level evidence and systematic signals.</p>
-    </div>
-    <div class="picks">
-      <article class="pick">
-        <p class="k">Working paper, 2026</p>
-        <h3><a href="research.html#flow-belief">Flow or Belief?</a></h3>
-        <p>Does the won stall at a pension fund&rsquo;s reported hedging level through belief or through the fund&rsquo;s own trades? Offshore forward trades and 1,625 hand-coded news articles; a 2026 episode does not replicate.</p>
-      </article>
-      <article class="pick">
-        <p class="k">Desk notes, 2026</p>
-        <h3><a href="research.html#flow-belief">Two notes on the won</a></h3>
-        <p>What a pension fund&rsquo;s hedging did and did not do to the won, and when the won is thin: offshore price impact by time of day, before and after 24-hour trading.</p>
-      </article>
-      <article class="pick">
-        <p class="k">Technical report, 2026</p>
-        <h3><a href="research.html#etf-trades">Estimating cross-border ETF trades</a></h3>
-        <p>What Korean investors buy of a US leveraged fund, estimated before the official list and tested against it: 39% less error than assuming no trades, in one fund of three, on past data.</p>
-      </article>
-      <article class="pick">
-        <p class="k">Working paper, 2026</p>
-        <h3><a href="research.html#rd-cut">When Public R&amp;D Stops</a></h3>
-        <p>What firms did when Korea cut public funding for R&amp;D projects already under way: each won withdrawn cut project budgets by 1.45 won.</p>
-      </article>
-      <article class="pick">
-        <p class="k">WorldQuant, 2026</p>
-        <h3><a href="experience.html#experience">A learning alpha pipeline</a></h3>
-        <p>An unattended research system for equity signals that allocates its own search and corrects for repeated testing.</p>
-      </article>
-    </div>
-    <div class="samples">
-      <p class="samples-h">Work samples</p>
-      <ul>
-        <li><a href="reports/fixers-tips-etn.pdf">TIPS and a TIPS ETN proposal</a><span>Team report, 2023</span></li>
-        <li><a href="reports/tlb-equity-research.pdf">TLB equity research</a><span>Condensed summary</span></li>
-        <li><a href="methods.html#microstructure">Market microstructure in C++</a><span>Limit order book and market-making simulation</span></li>
-      </ul>
-    </div>
-    <p class="more"><a href="index.html">Research profile</a><a href="research.html">All research</a><a href="methods.html">Data &amp; methods</a><a href="education.html">Education</a><a href="experience.html">Experience</a></p>
-  </section>
-
-  <section id="contact" aria-labelledby="contact-h">
-    <div class="sechead">
-      <h2 id="contact-h">Contact</h2>
-    </div>
-    <div class="corr">
-      <p class="lede">I am open to FX, rates and macro roles in trading and research, and to quantitative trading roles.</p>
-      <ul>
-        <li><span>Email</span><a href="mailto:chaerinlee.mail@gmail.com">chaerinlee.mail@gmail.com</a></li>
-        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/chaerin-lee-1632ba397">chaerin-lee</a></li>
-        <li><span>Based in</span>Seoul, South Korea</li>
-      </ul>
-    </div>
-  </section>
 </main>
 
-<footer>
-  <span>Chaerin Lee, 2026</span>
-  <span><a href="mailto:chaerinlee.mail@gmail.com">chaerinlee.mail@gmail.com</a></span>
-</footer>
-<script>try{sessionStorage.setItem("home","finance")}catch(e){}</script>
+<section class="end" id="contact" aria-labelledby="contact-h">
+  <div class="w">
+    <h2 id="contact-h">I am open to FX, rates and macro roles in trading and research, and to quantitative trading roles.</h2>
+    <p class="cta"><a class="btn" href="mailto:chaerinlee.mail@gmail.com">chaerinlee.mail@gmail.com</a><a class="btn ghost" href="https://www.linkedin.com/in/chaerin-lee-1632ba397">LinkedIn</a><a class="btn ghost" href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=14163488">SSRN</a></p>
+    <p class="where">Based in Seoul, South Korea. <a href="index.html">Research profile</a></p>
+  </div>
+</section>
+<footer><div class="w"><span>Chaerin Lee, 2026</span><span>Calculations and drawings by the author.</span></div></footer>
+<div class="bar"><a class="btn" href="mailto:chaerinlee.mail@gmail.com">Email me</a></div>
 </body>
 </html>

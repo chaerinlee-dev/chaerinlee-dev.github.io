@@ -1,0 +1,22 @@
+/* Finance visitors: the shared pages take the colours and type of finance.html.
+   Applied only when <html> has class "fin" (set in the head from sessionStorage). */
+html.fin{--paper:#F4F1EA;--ink:#12171C;--accent:#0A6A58;--rose:#E4E9E2;--grey:#5B6570;--rule:#CFCDC4;
+  --serif:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--text:var(--serif);--sans:var(--serif)}
+html.fin body{font-size:17.5px;line-height:1.65}
+html.fin .runhead{background:#0C1A24;color:#fff;max-width:none}
+html.fin .runhead .home,html.fin .runhead nav a{color:#fff}
+html.fin .runhead nav a{opacity:.8}
+html.fin .runhead nav a:hover{opacity:1}
+html.fin .runhead nav a[aria-current="page"]{color:#E8A93A;border-bottom-color:#E8A93A;opacity:1}
+html.fin .pagehead h1{font-weight:800;letter-spacing:-.035em;color:var(--ink)}
+html.fin .sechead h2{font-weight:800;letter-spacing:-.03em}
+html.fin .feature h3{font-style:normal;font-weight:700;letter-spacing:-.025em;line-height:1.16;font-size:clamp(1.55rem,2.6vw,2.1rem)}
+html.fin .feature h3 span{font-weight:400;font-size:.58em;line-height:1.35}
+html.fin .feature .stat b{font-weight:800;letter-spacing:-.02em}
+html.fin .credit .role{font-style:normal;font-weight:600;font-size:1.05rem}
+html.fin .credit h3{font-weight:700}
+html.fin .method h4,html.fin .feature details h4{font-weight:700}
+html.fin .intro .text p:first-child::first-letter{float:none;font-size:inherit;padding:0;color:inherit}
+html.fin .feature .links a{border-radius:8px;padding:.2rem .7rem;font-weight:600}
+html.fin .tl li.on{background:#0C1A24}
+html.fin .bars .b2{background:#0A6A58}
