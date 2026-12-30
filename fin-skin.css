@@ -34,3 +34,5 @@ html.fin .jump.r li:nth-child(1){order:3}
 html.fin .methods>.method{order:5}
 html.fin .methods>#inference{order:1}
 html.fin .methods>#late-data{order:2}
+html.fin{scroll-behavior:auto}
+@media(max-width:820px){html.fin .runhead nav a{padding:.45rem 0}}
