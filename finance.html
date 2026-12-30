@@ -178,7 +178,7 @@
     </div>
     <ol class="four">
       <li><a href="#won"><b>The won pulls back at a pension fund&rsquo;s reported hedging levels in Seoul hours, and not in the evening.</b><span>Flow or Belief?, working paper. None of 759 placebo windows shows a gap as large. A 2026 episode does not replicate.</span></a></li>
-      <li><a href="#etf"><b>One fitted number estimates what Korean investors bought of a US leveraged fund before the official list is out.</b><span>Technical report. 35% less error than assuming no trades, 39% with a larger model. One fund of three passed, on past data.</span></a></li>
+      <li><a href="#etf"><b>On past data, a rule with one fitted number gives most of the gain in estimating Korean investors&rsquo; net buying of SOXL before the official list is out.</b><span>Technical report. 35% less error than assuming no trades with the rule, 39% with a larger model. One fund of three passed.</span></a></li>
       <li><a href="#rd"><b>Each won of public R&amp;D support withdrawn cut project budgets by 1.45 won.</b><span>When Public R&amp;D Stops, working paper. Firm-wide R&amp;D fell by at most 0.86.</span></a></li>
       <li><a href="#more"><b>An unattended pipeline has run more than 22,000 equity-signal simulations and corrects for how many signals it has tried.</b><span>WorldQuant, Research Consultant since July 2026.</span></a></li>
     </ol>
@@ -197,8 +197,8 @@
     <div class="two rev">
       <div class="body">
         <p class="lede">Korea&rsquo;s National Pension Service sells dollars forward when the won is weak but never publishes its trigger. The press reported the levels anyway, so they were public at every hour, while the fund&rsquo;s dealers trade mainly in Seoul hours.</p>
-        <p>Belief should work around the clock, and flow only when the fund can trade. I built 30-minute bars from offshore won forward trades and tested the same levels in four other Asian currencies as placebos. The won pulls back at the reported levels in the regular session and not in the evening: t = 4.06 in the first episode and 2.65 in the second.</p>
-        <p>Two desk notes take it to a trading desk. News of the fund&rsquo;s hedging moved the won by 0.26 percent on average within an hour, and offshore price impact is 0.07&ndash;0.09 percent per billion dollars over 30 minutes to four hours.</p>
+        <p>Belief should work around the clock, and flow only when the fund can trade. I built 30-minute bars from offshore won forward trades and tested matched levels in four other Asian currencies as placebos. The won pulls back at the reported levels in the regular session and not in the evening: t = 4.06 in the first episode and 2.65 in the second.</p>
+        <p>Two short notes put the numbers in desk terms. Across eight reports, news of the fund&rsquo;s hedging moved the won by 0.26 percent on average within an hour, and offshore price impact is 0.07&ndash;0.09 percent per billion dollars over 30 minutes to four hours.</p>
         <p class="limit"><b>What it does not show</b>The evidence rules out a belief that acts at every hour at which the level is known. It does not separate the fund&rsquo;s orders from a belief held by the dealers who trade in the regular session.</p>
         <ul class="docs">
           <li><a class="go" href="research.html#flow-belief">Full story</a></li>
@@ -218,7 +218,7 @@
 <section id="etf" class="etf" aria-labelledby="etf-h">
   <div class="w">
     <p class="kicker">Technical report, 2026. Sole author</p>
-    <h2 id="etf-h">Estimating cross-border ETF trades before the official data arrive</h2>
+    <h2 id="etf-h">Estimating Cross-Border ETF Trades Before the Official Data Arrive</h2>
     <p class="lede">What Korean investors buy and sell of US-listed funds is published only some days after the trade. I built a system that estimates their net buying of SOXL, a US fund that aims at three times the daily move of semiconductor stocks, on the evening after each US session, and tested it against the official list.</p>
     <ol class="tl" aria-label="One session, Korean time">
       <li><b>Mon</b><span>US session<small>23:30 to 06:00</small></span></li>
@@ -236,14 +236,14 @@
         <div class="row"><span class="lab">Larger model</span><span class="track"><i class="b2" style="width:61.2%"></i></span><span class="val num">2.11%<small>39% less</small></span></div>
       </div>
       <div class="body" style="margin-top:36px">
-        <p>One simple rule does most of the work: net buying when the fund falls, net selling when it rises. Boosted trees on twelve inputs add little, and in 2023 the rule was better.</p>
+        <p>One simple rule does most of the work: net buying when the fund falls, net selling when it rises. The larger model, boosted trees on twelve inputs, adds little, and in 2023 the rule was better.</p>
         <p>It is no forecast of prices, because the trades have already happened. Each estimate uses only what counted as known that evening, and the pass mark was written down before any error was computed.</p>
       </div>
     </div>
     <ul class="three">
       <li><b>One fund of three passed.</b>The same methods stayed below the 20% I had asked for in TQQQ and TSLL.</li>
       <li><b>Errors grow with the trading.</b>In 2026 they were about twice the full-period values.</li>
-      <li><b>All of it is past data.</b>A live record is planned from 13 January 2027 and is judged once, after 120 sessions.</li>
+      <li><b>All of it is past data.</b>The pattern was known before the models were built, and the rule for when a list is out rests on two days in December 2026. A live record is planned from 13 January 2027 and is judged once, after 120 sessions.</li>
     </ul>
     <ul class="docs">
       <li><a class="go" href="research.html#etf-trades">Full story</a></li>
@@ -278,8 +278,8 @@
       <li><b>The won result does not replicate in a 2026 episode.</b><span>At the reported level of 1,550, from June to September, the coefficient has the wrong sign (0.056, t = 0.89), and the 47 bars above the level fall on only 3 days.</span></li>
       <li><b>Two of three funds stayed below the mark I had set.</b><span>13% to 17% less error in TQQQ and 16% to 19% in TSLL, where 20% was asked for.</span></li>
       <li><b>The larger model barely beats one fitted number.</b><span>Its error is 6.2% below that of the rule, and in 2023 the rule was better.</span></li>
-      <li><b>A control removed a headline.</b><span>A control I added to a later note removed its headline result.</span></li>
-      <li><b>The data that would settle it was refused.</b><span>The fund and the Bank of Korea refused my requests for monthly hedge volumes, so the remaining test is the next reported trigger.</span></li>
+      <li><b>A control removed a headline.</b><span>The won&rsquo;s evening price impact fell after 24-hour trading began (t = &minus;3.1). Net of two currencies whose hours did not change, the fall is &minus;0.043 (t = &minus;1.3), so the data do not show an effect.</span></li>
+      <li><b>The data I asked for was refused.</b><span>The fund and the Bank of Korea refused my requests for monthly hedge volumes, so the remaining test is the next reported trigger.</span></li>
       <li><b>A simulation is not a market.</b><span>The C++ order book and market-making study run on synthetic orders and are an exercise, not market evidence.</span></li>
     </ul>
   </div>
@@ -297,7 +297,7 @@
       <div><dt>Rates and derivatives</dt><dd><a href="reports/fixers-tips-etn.pdf"><b>TIPS and a TIPS ETN proposal</b></a><span>Team report, 2023. PDF, 4 slides.</span></dd></div>
       <div><dt>Rates and derivatives</dt><dd><a href="reports/fixers-barrier-options.pdf"><b>Pricing and hedging barrier options</b></a><span>2022, simulation updated in 2026. PDF, 5 slides.</span></dd></div>
       <div><dt>Equity research</dt><dd><a href="reports/tlb-equity-research.pdf"><b>TLB equity research</b></a><span>Condensed English summary of a report of December 2024. PDF, 7 pages.</span></dd></div>
-      <div><dt>Methods</dt><dd><a href="methods.html"><b>Data &amp; methods</b></a><span>Nine kinds of work, from linking public records to estimating late official data.</span></dd></div>
+      <div><dt>Methods</dt><dd><a href="methods.html"><b>Data &amp; methods</b></a><span>Nine kinds of work, from linking public records to <a href="methods.html#late-data">estimating late official data</a>.</span></dd></div>
     </dl>
   </div>
 </section>

@@ -20,3 +20,14 @@ html.fin .intro .text p:first-child::first-letter{float:none;font-size:inherit;p
 html.fin .feature .links a{border-radius:8px;padding:.2rem .7rem;font-weight:600}
 html.fin .tl li.on{background:#0C1A24}
 html.fin .bars .b2{background:#0A6A58}
+/* Finance visitors read the markets work first. The order in the file (and for other visitors) is unchanged. */
+html.fin #research{display:flex;flex-direction:column}
+html.fin #research>.feature{order:5}
+html.fin #flow-belief{order:1;border-top:0;padding-top:0}
+html.fin #etf-trades{order:2}
+html.fin #rd-cut{order:3;border-top:1px solid var(--rule);padding-top:2.4rem}
+html.fin .jump{display:flex}
+html.fin .jump li{order:5}
+html.fin .jump li:nth-child(2){order:1}
+html.fin .jump li:nth-child(3){order:2}
+html.fin .jump li:nth-child(1){order:3}

@@ -45,7 +45,7 @@ h2{font-size:clamp(30px,7.2vw,52px);font-weight:800;margin-bottom:28px}
 .small{font-size:15px;color:var(--sub);line-height:1.55}
 
 /* the work in four lines */
-.four{list-style:none;padding:0;border-top:2px solid var(--ink);counter-reset:n}
+.four{list-style:none;padding:0;border-top:2px solid var(--ink);counter-reset:n;margin-top:24px}
 .four li{display:grid;grid-template-columns:2.2em 1fr;padding:22px 0;border-bottom:1px solid var(--rule);counter-increment:n}
 .four li::before{content:counter(n);font-weight:800;font-size:20px;color:var(--key);padding-top:4px}
 .four a{text-decoration:none;display:block}
@@ -54,11 +54,10 @@ h2{font-size:clamp(30px,7.2vw,52px);font-weight:800;margin-bottom:28px}
 .four span{display:block;font-size:16px;color:var(--sub);margin-top:6px;line-height:1.5}
 
 /* won: three numbers in a row above the text, figure beside */
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);margin:8px 0 36px}
-.stats div{padding:18px 16px 18px 0}
-.stats div+div{padding-left:16px;border-left:1px solid var(--rule)}
-.stats strong{display:block;font-size:clamp(28px,6.4vw,56px);font-weight:800;letter-spacing:-.04em;line-height:1}
-.stats span{display:block;font-size:15px;color:var(--sub);margin-top:8px;line-height:1.4}
+.stats{display:grid;grid-template-columns:1fr;gap:0;border-top:2px solid var(--ink);margin:8px 0 36px}
+.stats div{display:grid;grid-template-columns:7.2em 1fr;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--rule)}
+.stats strong{display:block;font-size:28px;font-weight:800;letter-spacing:-.04em;line-height:1;white-space:nowrap}
+.stats span{display:block;font-size:15px;color:var(--sub);line-height:1.4}
 figure{margin:0}
 figure img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--rule);border-radius:6px}
 figcaption{font-size:14.5px;line-height:1.5;color:var(--sub);margin-top:10px}
@@ -79,7 +78,7 @@ figcaption{font-size:14.5px;line-height:1.5;color:var(--sub);margin-top:10px}
 .tl li.on b,.tl li.on small{color:#4A3608}
 .bars{margin-top:36px}
 .bars .h{font-size:15px;color:#9DB1BF;margin-bottom:12px}
-.bars .row{display:grid;grid-template-columns:1fr auto;gap:4px 14px;align-items:center;margin:10px 0}
+.bars .row{display:grid;grid-template-columns:minmax(0,1fr) 9.4em;gap:4px 14px;align-items:center;margin:10px 0}
 .bars .lab{grid-column:1/-1;font-size:16px}
 .bars .track{display:block;height:30px}
 .bars .track i{display:block;height:100%;border-radius:3px}
@@ -131,6 +130,11 @@ footer{background:var(--deep);color:#8FA6B5;font-size:14px;padding:0 0 28px}
 footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.12);padding-top:20px}
 
 @media(min-width:700px){
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--rule)}
+  .stats div{display:block;padding:18px 16px 18px 0;border-bottom:0}
+  .stats div+div{padding-left:16px;border-left:1px solid var(--rule)}
+  .stats strong{font-size:clamp(34px,5vw,56px)}
+  .stats span{margin-top:8px}
   .tl{grid-template-columns:repeat(5,minmax(0,1fr));border-left:0;border-top:2px solid #3B5B6E}
   .tl li{display:block;padding:14px 12px 16px;border-bottom:0;border-right:1px solid rgba(255,255,255,.1);min-height:118px}
   .tl li:last-child{border-right:0}
