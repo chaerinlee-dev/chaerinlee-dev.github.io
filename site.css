@@ -202,3 +202,12 @@ html{scroll-behavior:smooth}
 .pagehead p a{color:var(--accent)}
 section.first{border-top:0;padding-top:2.5rem}
 .intro .text p.aside{color:var(--grey);font-size:.92em}
+
+.samples{margin:2rem 0 0;padding-top:1rem;border-top:1px solid var(--rule);font-family:var(--sans);font-size:.9rem;max-width:44rem}
+.samples-h{margin:0 0 .4rem;color:var(--grey);font-size:.78rem}
+.samples ul{list-style:none;margin:0;padding:0}
+.samples li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.2rem 1.4rem;padding:.3rem 0}
+.samples li a{color:var(--ink)}
+.samples li a:hover{color:var(--accent)}
+.samples li span{color:var(--grey)}
+@media (max-width:600px){.samples li{grid-template-columns:minmax(0,1fr)}}

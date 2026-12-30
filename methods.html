@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Data and methods, Chaerin Lee</title>
-<meta name="description" content="Chaerin Lee studies what keeps innovative firms from growing, and how public support and credit markets shape the answer.">
+<meta name="description" content="The data and methods behind Chaerin Lee&rsquo;s work: linked public records, market microdata and text, surveys, valuation, quantitative signals, C++ market microstructure and statistical inference.">
 <meta name="theme-color" content="#F3F2EE">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400-italic.css">
@@ -35,13 +35,13 @@
 
   <section id="data-sec" aria-label="Data and methods">
     <article class="feature" id="data">
-      <div class="kind"><b>Seven kinds of work</b>Plus the tools behind them</div>
+      <div class="kind"><b>Eight kinds of work</b>Plus the tools behind them</div>
       <div class="body">
         <h3>The data behind the papers</h3>
         <div class="methods">
           <div class="method">
             <h4>Linking public records</h4>
-            <p>Five annual releases of national R&amp;D project records linked into one panel of about 10,800 SME projects, each matched to one of 196 budget items and to the firm's audited statements. Where public data stopped, I read 58 audit reports by hand and filed information disclosure requests with several agencies.</p>
+            <p>Five annual releases of national R&amp;D project records linked into one panel of about 10,800 SME projects and matched to budget items (196 in the regression sample), with 1,586 externally audited firms matched to their financial statements and 999 of them in the firm-level estimates. Where public data stopped, I read 58 audit reports by hand and filed information disclosure requests with several agencies.</p>
             <ul class="chips"><li>record linkage</li><li>audited financials</li><li>disclosure requests</li></ul>
             <a class="go" href="research.html#rd-cut">When Public R&amp;D Stops</a>
           </div>
@@ -68,6 +68,11 @@
             <p>At WorldQuant, a learning research pipeline rather than a brute-force search. Signal templates and research ideas come from the empirical asset-pricing literature, from post-earnings drift and analyst revisions to limits to arbitrage and volatility management. Every result is stored and feeds the next round, and selection corrects for the number of trials and for overlap with signals already in the portfolio.</p>
             <ul class="chips"><li>cross-sectional returns</li><li>Thompson sampling</li><li>deflated Sharpe ratio</li><li>marginal contribution</li><li>correlation control</li><li>SQLite</li></ul>
           </div>
+          <div class="method" id="microstructure">
+            <h4>Market microstructure in C++</h4>
+            <p>A price-time priority limit order book in C++ and a market-making simulation, both on synthetic orders. I traced a 20 ms worst-case latency to hash-map growth (the slowest operation in 12 of 15 runs) and removed it by pre-sizing the map (20.0 to 2.2 ms); a second version cut 99.9th-percentile latency for resting orders from 34&ndash;55 &micro;s to 1.0&ndash;4.4 &micro;s, on a laptop that was not idle. In the simulation every fill looks profitable at the moment it happens; fills against traders who know the price 50 steps ahead have turned into losses by then, and a quote that leans against inventory trades far less as their share rises. An exercise on synthetic data, not market evidence.</p>
+            <ul class="chips"><li>limit order book</li><li>latency measurement</li><li>adverse selection</li><li>Avellaneda&ndash;Stoikov</li></ul>
+          </div>
           <div class="method">
             <h4>Pipelines at scale</h4>
             <p>At the OECD, a pipeline that collects metadata on more than a million Hugging Face datasets, and a job-postings workflow in R built on Arrow and DuckDB, with shared conventions for figures and code so that a team's outputs read as one report.</p>
@@ -88,7 +93,8 @@
 
 <footer>
   <span>Chaerin Lee, 2026</span>
-  <span><a href="mailto:lcrin28@snu.ac.kr">lcrin28@snu.ac.kr</a></span>
+  <span><a href="mailto:chaerinlee.mail@gmail.com">chaerinlee.mail@gmail.com</a></span>
 </footer>
+<script src="home.js"></script>
 </body>
 </html>
