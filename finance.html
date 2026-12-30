@@ -122,7 +122,7 @@
         <p class="lede">Korea&rsquo;s National Pension Service sells dollars forward when the won is weak but never publishes its trigger. The press reported the levels anyway, so they were public at every hour, while the fund&rsquo;s dealers trade mainly in Seoul hours.</p>
         <p>Belief should work around the clock, and flow only when the fund can trade. I built 30-minute bars from one-month won NDF trades disseminated by DTCC, a US-jurisdiction subset of the offshore market, and read and timed all 1,625 Korean news articles on the fund&rsquo;s hedging. The won pulled back at the reported levels in the regular session and not in the evening: t = 4.06 in the first episode and 2.65 in the second.</p>
         <p>In desk terms, a billion dollars of signed flow moves the offshore forward 0.13 percent at 5 minutes, 0.093 percent at 30 minutes and 0.07&ndash;0.08 percent at one to four hours (November 2025 to November 2026). At that impact, five won a day would need 3.7&ndash;4.7 billion dollars of sales a day, against a strategic allowance of about 54 billion in total, so the size is hard to reconcile with the fund&rsquo;s dollars alone.</p>
-        <p class="limit"><b>What the evidence rules out</b>A belief that acts at every hour at which the level is known. The pull-back appears in Seoul hours, when the fund&rsquo;s dealers trade, and not in the evening. Robustness checks and limits are set out in the desk note and the paper.</p>
+        <p class="limit"><b>What the evidence rules out</b>A belief that acts at every hour at which the level is known. The pull-back appears in Seoul hours, when the fund&rsquo;s dealers mainly trade, and not in the evening. Robustness checks and limits are set out in the desk note and the paper.</p>
         <ul class="docs">
           <li><a class="go" href="reports/WS2_desk_note_public.pdf">Desk note, 2 pages</a></li>
           <li><a href="research.html#flow-belief">Full story</a></li>
@@ -166,11 +166,12 @@
     </div>
     <ul class="three">
       <li><b>SOXL met the mark set beforehand.</b>It was the one fund put up for a verdict. Shown beside it, the same methods cut the error by 13% to 17% in TQQQ and by 16% to 19% in TSLL.</li>
-      <li><b>The dates were worked out and checked three ways.</b>The portal does not say which US session a list belongs to. I checked my date rules against the first trading days of 18 large new US listings, against the change to one-day settlement on 28 May 2024, and against weekly net buying implied by holdings (correlation 0.99 for SOXL).</li>
+      <li><b>The dates were worked out and checked three ways.</b>The portal does not say which US session a list belongs to. I checked my date rules against the first trading days of 18 large new US listings (none appears earlier than the rule gives), against the change to one-day settlement on 28 May 2024, and against weekly net buying implied by holdings (correlation 0.99 for SOXL).</li>
       <li><b>Next, a live record.</b>It is planned from 13 January 2027 and is judged once, after 120 sessions: at least 20% less error than the better benchmark with p below 0.023, a threshold set by simulation, with errors drawn again in blocks, so that chance passes in at most 5% of the draws, and a 90% range that holds on 85% to 95% of the days.</li>
     </ul>
     <ul class="docs">
-      <li><a class="go" href="reports/Estimating_ETF_trades_summary.pdf">One-page summary</a></li>
+      <li><a class="go" href="krlt/">Korea Leverage Monitor (site)</a></li>
+      <li><a href="reports/Estimating_ETF_trades_summary.pdf">One-page summary</a></li>
       <li><a href="reports/Estimating_ETF_trades_technical_report.pdf">Technical report</a></li>
       <li><a href="research.html#etf-trades">Full story</a></li>
     </ul>
