@@ -100,7 +100,7 @@
             <figcaption>The red line is the won at the reported level. The histograms show the same statistic at matched levels in four other Asian currencies and in the won's untreated periods.</figcaption>
           </figure>
           <h4>What is still open</h4>
-          <p>Brokered spot volume in Seoul does not rise near the levels, and the public swap-point and futures-by-investor data are too coarse to separate the fund's orders from dealers' belief. Monthly hedge volumes are not published, so the next test is the next reported trigger.</p>
+          <p>Brokered spot volume in Seoul does not rise near the levels, and the public swap-point and futures-by-investor data are too coarse to separate the fund's orders from dealers' belief. Monthly hedge volumes are not available, so the next test is the next reported trigger.</p>
         </details>
       </div>
     </article>
@@ -139,7 +139,7 @@
             <div class="bar"><span class="lab">Larger model</span><span class="track"><i class="b2" style="width:61.2%"></i></span><span class="val">2.11%</span></div>
           </div>
           <h4>Scope</h4>
-          <p>The verdict is for SOXL, the one fund put up for it, and it met the mark. Shown beside it, the same methods cut the error by 13% to 17% in TQQQ and by 16% to 19% in TSLL. Errors rise with the amount traded: in 2026, the heaviest year, they were 4.20% for the larger model, 4.69% for the rule and 7.07% for no trades, in the same order. The lead in the timeline follows the rule assumed in the test for when a list counts as known; on the two days checked, the list was up earlier.</p>
+          <p>The verdict is for SOXL, the one fund put up for it, and it met the mark. Shown beside it, the same methods cut the error by 13% to 17% in TQQQ and by 16% to 19% in TSLL. Errors rise with the amount traded: in 2026 they were 4.20% for the larger model, 4.69% for the rule and 7.07% for no trades, in the same order. The lead in the timeline follows the rule assumed in the test for when a list counts as known; on the two days checked, the list was up earlier.</p>
           <h4>What comes next</h4>
           <p>A live record is planned from 13 January 2027, by rules fixed before its first line. One line a day is written before the list is out and never changed, and a salted hash of each line is sent to two public OpenTimestamps calendars. The calendars fix the date by which each line existed. The record is judged once, after 120 sessions: the error of the larger model has to be at least 20% below the better benchmark with p below 0.023, a threshold set by simulation so that chance passes in at most 5% of the draws, and its 90% range has to hold on 85% to 95% of the days. No error is computed or shown before that, and estimates of single days are not published.</p>
           <p class="pending">Trades and holdings: Korea Securities Depository (SEIBro), aggregates computed by the author. Fund returns: computed from Yahoo Finance closing prices. A walk-through of the system and a code sample on simulated data are available on request.</p>
