@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research, Chaerin Lee</title>
-<meta name="description" content="Research by Chaerin Lee: working papers on a pension fund&rsquo;s hedging levels and the Korean won and on Korea&rsquo;s 2024 R&amp;D budget cut, OECD work in preparation and a senior thesis.">
+<meta name="description" content="Research by Chaerin Lee: working papers on a pension fund&rsquo;s hedging levels and the Korean won and on Korea&rsquo;s 2024 R&amp;D budget cut, a technical report on estimating cross-border ETF trades, OECD work in preparation and a senior thesis.">
 <meta name="theme-color" content="#F3F2EE">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400-italic.css">
@@ -29,8 +29,8 @@
 </header>
 <div class="pagehead">
   <h1>Research</h1>
-  <p>Working papers, work in progress at the OECD, and a senior thesis. Each entry opens into the full story.</p>
-  <ul class="jump"><li><a href="#rd-cut">When Public R&amp;D Stops</a></li><li><a href="#flow-belief">Flow or Belief?</a></li><li><a href="#value-chain">OECD work</a></li><li><a href="#envy">The Economics of Envy</a></li></ul>
+  <p>Working papers, a technical report, work in progress at the OECD, and a senior thesis. Each entry opens into the full story.</p>
+  <ul class="jump"><li><a href="#rd-cut">When Public R&amp;D Stops</a></li><li><a href="#flow-belief">Flow or Belief?</a></li><li><a href="#etf-trades">Estimating ETF trades</a></li><li><a href="#value-chain">OECD work</a></li><li><a href="#envy">The Economics of Envy</a></li></ul>
 </div>
 <main id="main">
 
@@ -99,6 +99,48 @@
           </figure>
           <h4>What is still open</h4>
           <p>Brokered spot volume in Seoul does not rise near the levels, and the public swap-point and futures-by-investor data are too coarse to separate the fund's orders from dealers' belief. The fund and the Bank of Korea refused my requests for monthly hedge volumes, so the remaining test is the next reported trigger.</p>
+        </details>
+      </div>
+    </article>
+
+    <article class="feature" id="etf-trades">
+      <div class="kind"><b>Technical report</b>Finance and data, 2026<br>Sole author</div>
+      <div class="body">
+        <h3>Estimating Cross-Border ETF Trades Before the Official Data Arrive<span>Korean investors' net buying of SOXL, estimated on the next weekday evening and tested against the official list</span></h3>
+        <p class="links"><a href="reports/Estimating_ETF_trades_summary.pdf">One-page summary</a><a href="reports/Estimating_ETF_trades_technical_report.pdf">Technical report</a></p>
+        <p>What Korean investors buy and sell of US-listed funds is published by the Korean depository only some days after the trade. I built a system that estimates their net buying of SOXL, a US fund that aims at three times the daily move of semiconductor stocks, at 19:00 Korean time on the weekday after each US session, and tested it against the official figures. One simple rule does most of the work: net buying when the fund falls, net selling when it rises. It is no forecast of prices, because the trades have already happened. All results are on past data, and the live record has not started.</p>
+        <div class="stat">
+          <span><b>39%</b>less error than assuming no trades</span>
+          <span><b>35%</b>less error with one fitted number alone</span>
+          <span><b>1 of 3</b>funds reached the mark set beforehand</span>
+        </div>
+        <figure class="lead" aria-label="Timeline of one session: the estimate comes before the official list">
+          <ol class="tl">
+            <li><b>Mon</b><span class="ev">US session<small>23:30 to 06:00</small></span></li>
+            <li class="on"><b>Tue</b><span class="ev">Estimate<small>19:00</small></span></li>
+            <li><b>Wed</b><span class="ev">Date of the list<small>of these trades</small></span></li>
+            <li><b>Thu</b><span class="ev">Trades known<small>at 19:00, latest</small></span></li>
+            <li><b>Fri</b><span class="ev">Holding known<small>at 19:00, latest</small></span></li>
+          </ol>
+          <figcaption>A Monday session in winter, Korean time, settled after one US day. &ldquo;Known&rdquo; is the hour from which a list may be used in the test. On 571 of the 644 sessions since US trades settle in one day, the estimate comes two weekdays before the list counts as known, by the rule assumed in the test.</figcaption>
+        </figure>
+        <details>
+          <summary>Read the full story</summary>
+          <h4>What I built</h4>
+          <p>The depository&rsquo;s portal does not answer requests from abroad, so a computer in Korea reads its settlement and custody lists every weekday at 19:00, and scheduled jobs on GitHub Actions run the tests. Every response is kept as received, with its time and SHA-256 hash, and never overwritten. The portal does not say which US session a list belongs to, so I worked out the date rules and checked them three ways: against the first trading days of 18 large new US listings, against the change to one-day settlement on 28 May 2024, and by comparing weekly net buying implied by holdings with settled net buying (correlation 0.99 for SOXL). Each estimate uses only what counts as known that evening. Three methods are compared with the guess of no trades: a rule with one fitted number, ridge regression, and boosted trees on twelve inputs, all fitted again each month on the last 500 known sessions. I wrote down the pass mark before any error was computed: at least 20% less error with p below 0.01, a lower error in each of the five calendar years, and a 90% range that holds on 85% to 95% of days.</p>
+          <h4>What I found</h4>
+          <p>Over 1,186 sessions from March 2022 to December 2026, the mean error is 3.45% of what Korean investors hold if no trades are assumed, 2.25% with the simple rule and 2.11% with boosted trees. The larger model adds little: its error is 6.2% below that of the rule (p = 0.006), and in 2023 the rule was better. When everything not yet known was replaced by random values, in 40 runs, no estimate changed. When prices were moved to other dates, 20 times, the gain of the rule was gone.</p>
+          <div class="bars" role="img" aria-label="Mean error of a day, percent of what Korean investors hold: 3.45 with no trades assumed, 2.25 with the simple rule, 2.11 with the larger model">
+            <p class="bars-h">Mean error of a day, % of what Korean investors hold. SOXL, 1,186 past sessions.</p>
+            <div class="bar"><span class="lab">No trades assumed</span><span class="track"><i class="b0" style="width:100%"></i></span><span class="val">3.45%</span></div>
+            <div class="bar"><span class="lab">One simple rule</span><span class="track"><i class="b1" style="width:65.2%"></i></span><span class="val">2.25%</span></div>
+            <div class="bar"><span class="lab">Larger model</span><span class="track"><i class="b2" style="width:61.2%"></i></span><span class="val">2.11%</span></div>
+          </div>
+          <h4>Where it does not hold</h4>
+          <p>Only SOXL reached the mark. The same methods cut the error by 13% to 17% in TQQQ and by 16% to 19% in TSLL, below the 20% asked for. Errors grow with the trading: in 2026 they were about twice the values above, 4.20% for the larger model, 4.69% for the rule and 7.07% for no trades. On the ten largest misses the sign was right and the size far too small. The pattern was known before the models were built, and the rule for when a list is out rests on two days in December 2026, so the past is no clean test.</p>
+          <h4>What comes next</h4>
+          <p>A live record is planned from 13 January 2027, by rules fixed before its first line. One line a day is written before the list is out and never changed, and a salted hash of each line goes to public OpenTimestamps calendars, which shows that the line existed by then. The record is judged once, after 120 sessions: the error has to be at least 20% below the better benchmark with p below 0.023, a threshold set by simulation so that chance passes in at most 5% of the draws. No error is computed or shown before that, and estimates of single days are not published. A working paper that sets these net trades against the rebalancing demand of the funds is in preparation and not yet circulated.</p>
+          <p class="pending">Trades and holdings: Korea Securities Depository (SEIBro), aggregates computed by the author. Fund returns: computed from Yahoo Finance closing prices. The repository is not public; a walk-through of the system and a code sample on simulated data are available on request.</p>
         </details>
       </div>
     </article>

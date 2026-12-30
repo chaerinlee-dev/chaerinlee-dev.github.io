@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Data and methods, Chaerin Lee</title>
-<meta name="description" content="The data and methods behind Chaerin Lee&rsquo;s work: linked public records, market microdata and text, surveys, valuation, quantitative signals, C++ market microstructure and statistical inference.">
+<meta name="description" content="The data and methods behind Chaerin Lee&rsquo;s work: linked public records, market microdata and text, surveys, valuation, quantitative signals, estimating late official data, C++ market microstructure and statistical inference.">
 <meta name="theme-color" content="#F3F2EE">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400-italic.css">
@@ -35,7 +35,7 @@
 
   <section id="data-sec" aria-label="Data and methods">
     <article class="feature" id="data">
-      <div class="kind"><b>Eight kinds of work</b>Plus the tools behind them</div>
+      <div class="kind"><b>Nine kinds of work</b>Plus the tools behind them</div>
       <div class="body">
         <h3>The data behind the papers</h3>
         <div class="methods">
@@ -67,6 +67,12 @@
             <h4>Quantitative signals</h4>
             <p>At WorldQuant, a learning research pipeline rather than a brute-force search. Signal templates and research ideas come from the empirical asset-pricing literature, from post-earnings drift and analyst revisions to limits to arbitrage and volatility management. Every result is stored and feeds the next round, and selection corrects for the number of trials and for overlap with signals already in the portfolio.</p>
             <ul class="chips"><li>cross-sectional returns</li><li>Thompson sampling</li><li>deflated Sharpe ratio</li><li>marginal contribution</li><li>correlation control</li><li>SQLite</li></ul>
+          </div>
+          <div class="method" id="late-data">
+            <h4>Estimating late official data</h4>
+            <p>A system that reads the Korea Securities Depository&rsquo;s settlement and custody lists every weekday from a computer in Korea and keeps each response as received, with its time and SHA-256 hash. A list that fails its checks (50 rows, unbroken ranks, valid security codes, sums that agree) is flagged and never corrected: 25 days so far. I worked out which US session each list belongs to and tested the estimate so that it could fail: only data that counted as known each evening, 40 runs with everything unknown replaced by noise, 20 runs on placebo dates, a pass mark written before the errors, and a threshold for the live test matched to chance by resampling in blocks, 10,000 draws.</p>
+            <ul class="chips"><li>Parquet and DuckDB</li><li>GitHub Actions</li><li>look-ahead checks</li><li>Diebold&ndash;Mariano</li><li>adaptive conformal ranges</li><li>block bootstrap</li></ul>
+            <a class="go" href="research.html#etf-trades">Estimating cross-border ETF trades</a>
           </div>
           <div class="method" id="microstructure">
             <h4>Market microstructure in C++</h4>
