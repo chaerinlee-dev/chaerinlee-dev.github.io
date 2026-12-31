@@ -32,8 +32,12 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
 .top nav a{text-decoration:none;opacity:.78;padding:9px 0}
 .top nav a:hover{opacity:1;text-decoration:underline}
 .hero .grid{display:grid;gap:36px;padding-top:44px;padding-bottom:56px}
-.eyebrow{font-size:16px;opacity:.72}
-.hero h1{font-size:clamp(40px,10.4vw,80px);font-weight:800;margin-top:16px}
+.byline{display:flex;align-items:center;gap:18px}
+.byline img{width:112px;height:112px;border-radius:50%;object-fit:cover;object-position:50% 22%;flex:none}
+.byline p{font-size:16px;line-height:1.5;color:var(--mist)}
+.byline b{display:block;font-size:19px;color:#fff}
+@media(max-width:560px){.byline{gap:14px}.byline img{width:84px;height:84px}.byline p{font-size:14.5px}.byline b{font-size:18px}}
+.hero h1{font-size:clamp(34px,8.6vw,58px);font-weight:750;margin-top:26px}
 .hero h1 em{font-style:normal;color:var(--line)}
 .hero .dek{font-size:19px;opacity:.86;max-width:30em;margin:20px 0 28px}
 .hero .cta{display:flex;flex-wrap:wrap;gap:12px}
@@ -45,7 +49,7 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
 .artcap a{color:#fff}
 
 section{padding:84px 0}
-h2{font-size:clamp(30px,7.2vw,52px);font-weight:800;margin-bottom:28px}
+h2{font-size:clamp(27px,6vw,40px);font-weight:800;margin-bottom:28px}
 .kicker{font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--key);margin-bottom:14px}
 .lede{font-size:clamp(19px,2.2vw,22px);line-height:1.55;max-width:34em}
 .body p{max-width:36em}
@@ -57,7 +61,7 @@ h2{font-size:clamp(30px,7.2vw,52px);font-weight:800;margin-bottom:28px}
 .four li{display:grid;grid-template-columns:2.2em 1fr;padding:22px 0;border-bottom:1px solid var(--rule);counter-increment:n}
 .four li::before{content:counter(n);font-weight:800;font-size:20px;color:var(--key);padding-top:4px}
 .four a{text-decoration:none;display:block}
-.four b{display:block;font-size:clamp(21px,2.5vw,27px);font-weight:700;line-height:1.3;letter-spacing:-.02em}
+.four b{display:block;font-size:clamp(19px,2vw,22px);font-weight:700;line-height:1.3;letter-spacing:-.02em}
 .four a:hover b{text-decoration:underline;text-decoration-thickness:2px}
 .four span{display:block;font-size:16px;color:var(--sub);margin-top:6px;line-height:1.5}
 .prep{margin-top:16px;max-width:34em;color:var(--ink);font-size:16px}
@@ -70,7 +74,7 @@ h2{font-size:clamp(30px,7.2vw,52px);font-weight:800;margin-bottom:28px}
 .dark .small,.dark figcaption{color:var(--mist)}
 .dark .sub{font-size:clamp(19px,2.4vw,24px);color:var(--mist);margin:-16px 0 36px;font-weight:500}
 .lead{display:grid;gap:8px 40px;margin-bottom:8px}
-.lead strong{display:block;font-size:clamp(68px,19vw,150px);line-height:.92;letter-spacing:-.055em;font-weight:800;color:var(--line);white-space:nowrap}
+.lead strong{display:block;font-size:clamp(54px,14vw,96px);line-height:.92;letter-spacing:-.055em;font-weight:800;color:var(--line);white-space:nowrap}
 .lead p{font-size:clamp(19px,2.3vw,24px);font-weight:600;line-height:1.4;letter-spacing:-.015em;max-width:21em}
 .stats{display:grid;grid-template-columns:1fr;gap:0;border-top:2px solid var(--ink);margin:32px 0 44px}
 .stats div{padding:16px 0;border-bottom:1px solid var(--rule)}
@@ -94,7 +98,7 @@ figcaption{font-size:14.5px;line-height:1.5;color:var(--sub);margin-top:10px}
 .dark .docs a.go:hover{background:var(--line);color:#1B1403;filter:brightness(1.08)}
 
 /* etf: timeline and bars on the light ground */
-#etf h2{font-size:clamp(28px,5.6vw,46px);max-width:19em}
+#etf h2{font-size:clamp(26px,5vw,38px);max-width:19em}
 .tl{list-style:none;padding:0;display:grid;border-left:2px solid var(--ink);margin:36px 0 12px}
 .tl li{display:grid;grid-template-columns:3.2em 1fr;gap:12px;padding:12px 14px;border-bottom:1px solid var(--rule)}
 .tl b{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--sub);padding-top:3px}
@@ -120,7 +124,7 @@ figcaption{font-size:14.5px;line-height:1.5;color:var(--sub);margin-top:10px}
 
 /* r&d: one number, kept small beside the markets work */
 .fact{background:var(--soft)}
-.fact strong{display:block;font-size:clamp(64px,15vw,112px);line-height:.9;letter-spacing:-.05em;font-weight:800;color:var(--key)}
+.fact strong{display:block;font-size:clamp(50px,12vw,80px);line-height:.9;letter-spacing:-.05em;font-weight:800;color:var(--key)}
 .fact .say{font-size:clamp(19px,2.4vw,24px);font-weight:700;line-height:1.35;letter-spacing:-.02em;margin-top:14px;max-width:24em}
 .fact .small{margin-top:14px;max-width:40em;font-size:16px}
 
@@ -142,7 +146,7 @@ figcaption{font-size:14.5px;line-height:1.5;color:var(--sub);margin-top:10px}
 .aside{color:var(--sub);font-size:16px}
 
 .end{background:var(--deep);color:#fff}
-.end h2{max-width:17em;font-size:clamp(28px,5.4vw,46px)}
+.end h2{max-width:17em;font-size:clamp(26px,5vw,38px)}
 .end .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
 .end .cta .btn{max-width:100%}
 @media(max-width:420px){.end .cta .btn{padding:0 18px;font-size:16px}}
@@ -171,7 +175,7 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;bor
   .stats div{padding:18px 16px 18px 0;border-bottom:0}
   .stats div+div{padding-left:16px;border-left:1px solid var(--rule)}
   .dark .stats div+div{border-left-color:rgba(255,255,255,.16)}
-  .stats strong{font-size:clamp(30px,4vw,44px)}
+  .stats strong{font-size:clamp(26px,3vw,34px)}
   .stats span{margin-top:8px}
   .tl{grid-template-columns:repeat(5,minmax(0,1fr));border-left:0;border-top:2px solid var(--ink)}
   .tl li{display:block;padding:14px 12px 16px;border-bottom:0;border-right:1px solid var(--rule);min-height:118px}
