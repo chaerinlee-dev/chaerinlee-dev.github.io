@@ -263,3 +263,8 @@ html.fin .jobs>#bok{order:4}
 html:not(.fin) .credit h3{font-weight:600;font-size:1.05rem}
 html:not(.fin) .method h4{text-transform:none;letter-spacing:0;font-size:1.05rem;font-weight:600}
 html:not(.fin) .credit p,html:not(.fin) .method p{font-size:1rem}
+
+/* phone menu: two even rows instead of one word left over (academic skin) */
+@media (max-width:640px){
+  html:not(.fin) .runhead nav{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:.2rem 1.6rem}
+}
