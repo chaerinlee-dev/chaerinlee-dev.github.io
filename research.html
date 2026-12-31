@@ -83,7 +83,7 @@
       <div class="body">
         <h3>Flow or Belief?<span>A pension fund's hedging trigger and the won</span></h3>
         <p class="links"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7782860">SSRN</a><a href="reports/WS2_desk_note_public.pdf">Desk note</a><a href="reports/Won_time_of_day_impact_note.pdf">Price impact by time of day</a></p>
-        <p>When a large investor is known to act at a price level, the price often stalls there. Traders may believe the level will be defended, or the investor's own orders may absorb the move, and the two are usually impossible to tell apart. Korea's National Pension Service sells dollars forward when the won is weak but never publishes its trigger. The press reported the levels anyway, so they were public at every hour, while the fund's dealers trade mainly in Seoul hours. Belief should work around the clock, and flow only when the fund can trade. In 2024&ndash;25 the dollar pulled back against the won at the reported levels in Seoul hours and not in the evening.</p>
+        <p>When a large investor is known to act at a price level, the price often stalls there. Traders may believe the level will be defended, or the investor's own orders may absorb the move, and the two are usually impossible to tell apart. Korea's National Pension Service sells dollars forward when the won is weak but never publishes its trigger. The press reported the levels anyway, so they were public at every hour, while the fund's counterparties trade mainly in Seoul hours. Belief should work around the clock, and flow only when the fund can trade. In 2024&ndash;25 the dollar pulled back against the won at the reported levels in Seoul hours and not in the evening.</p>
         <div class="stat">
           <span><b>0 of 759</b>placebo windows with a gap as large</span>
           <span><b>72 of 72</b>specifications with p &lt; 0.05</span>
@@ -107,7 +107,7 @@
           <p>The evidence rules out a belief that acts at every hour at which the level is known, and narrows the explanation to two: the fund's orders, or a belief held by the dealers who trade in the regular session. The 2026 episode, at the reported level of 1,550 from June to September, does not replicate the pull-back (0.056, t = 0.89, with 3 days above the level).</p>
           <figure>
             <img src="img/flow-belief-placebo.png" width="1600" height="648" alt="Histograms of the session-gap statistic in matched placebo windows, with the won's value far to the right in both episodes." loading="lazy">
-            <figcaption>The red line is the won at the reported level. The histograms show the same statistic at matched levels in four other Asian currencies and in the won's untreated periods.</figcaption>
+            <figcaption>The red line is the won at the reported level; larger values mean a stronger pull-back in Seoul hours. The histograms show the same statistic at matched levels in four other Asian currencies and in the won's untreated periods.</figcaption>
           </figure>
         </details>
       </div>
@@ -147,7 +147,7 @@
             <div class="bar"><span class="lab">Larger model</span><span class="track"><i class="b2" style="width:61.2%"></i></span><span class="val">2.11%</span></div>
           </div>
           <h4>Scope</h4>
-          <p>The verdict is for SOXL, the one fund put up for it, and it met the mark. Shown beside it, the same methods cut the error by 13% to 17% in TQQQ and by 16% to 19% in TSLL. Errors rise with the amount traded: in 2026 they were 4.20% for the larger model, 4.69% for the rule and 7.07% for no trades, with the ranking unchanged. The lead in the timeline follows the rule assumed in the test for when a list counts as known; on the two days checked, the list was up earlier.</p>
+          <p>The verdict is for SOXL, the one fund put up for it, and it met the mark. Shown beside it, the same methods cut the error by 13% to 17% in TQQQ and by 16% to 19% in TSLL. In 2026, when more was traded, the ranking held: 4.20% for the larger model, 4.69% for the rule and 7.07% for no trades. The lead in the timeline follows the rule assumed in the test for when a list counts as known; on the two days checked, the list was up earlier.</p>
           <h4>What comes next</h4>
           <p>A live record is planned from 13 January 2027, by rules fixed before its first line. One line a day is written before the list is out and never changed, and a salted hash of each line is sent to two public OpenTimestamps calendars. Each proof shows that the line existed by that date. The record is judged once, after 120 sessions: the error of the larger model has to be at least 20% below the better benchmark with p below 0.023, a threshold set by simulation so that chance passes in at most 5% of the draws, and its 90% range has to hold on 85% to 95% of the days. No error is computed or shown before that, and estimates of single days are not published.</p>
           <p class="pending">Trades and holdings: Korea Securities Depository (SEIBro), aggregates computed by the author. Fund returns: computed from Yahoo Finance closing prices. A walk-through of the system and a code sample on simulated data are available on request.</p>
@@ -161,7 +161,6 @@
         <h3>Mapping Korea's AI Value Chain</h3>
         <p>A report on where Korea stands in the AI value chain relative to other OECD economies, following the OECD's framework of suppliers, developers and adopters. Treating AI as a chain of interdependent activities rather than a single sector, it looks at how the layers depend on one another, from the chips and data that go into AI to the firms and public bodies that use it.</p>
         <p>On the supply side it measures Korean-language open datasets, semiconductor revenue and installed capacity, public cloud GPU availability, AI-related job postings and the skills they ask for, and AI venture capital flows into and out of Korea. On the adoption side it follows AI use by enterprises of different sizes and industries, public procurement of AI services, and individuals. As the only undergraduate in the division, I formulated questions across the value chain, proposed data sources and definitions, built the indicators from more than twenty datasets in R and Python, and drafted the core empirical sections.</p>
-        <p class="pending">The report is in preparation. A link will be added here if it is published.</p>
       </div>
     </article>
 
@@ -170,7 +169,6 @@
       <div class="body">
         <h3>Transformative AI and Economic Growth</h3>
         <p>Whether transformative AI could produce transformative growth, and through which channels: automating production, automating research itself, and the complementary factors that hold both back, from weak links in production to who owns the capital. I prepared the literature review, covering definitions of transformative AI, growth regimes, and AI agents and firm boundaries, proposed an analytical framework, and took part in the team's scenario analysis.</p>
-        <p class="pending">The report is in preparation. A link will be added here if it is published.</p>
       </div>
     </article>
 
