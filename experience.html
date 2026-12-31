@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Experience, Chaerin Lee</title>
-<meta name="description" content="Chaerin Lee&rsquo;s work experience at WorldQuant, the OECD, Imweb, the Bank of Korea and EBIT.">
+<meta name="description" content="Chaerin Lee&rsquo;s work experience at the OECD, the Bank of Korea, WorldQuant, Imweb and EBIT.">
 <meta name="theme-color" content="#F3F2EE">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400-italic.css">
@@ -36,23 +36,8 @@
 <main id="main">
 
   <section id="experience" aria-label="Experience" class="first">
-    <div class="credits">
-      <div class="credit">
-        <div class="meta">
-        <h3>WorldQuant</h3>
-        <p class="role">Research Consultant</p>
-        <p class="when">July 2026 to present</p>
-        </div>
-        <div class="desc">
-        <p>Selected through the 2026 International Quant Championship and a research review. I design and validate signals that predict cross-sectional equity returns on the BRAIN platform.</p>
-        <details>
-          <summary>The research pipeline</summary>
-          <p>Since November 2026 I have run an automated research pipeline on the BRAIN API that has completed more than 22,000 simulations across 11 region&ndash;delay universes in 9 regions. Each candidate is tied to a paper in empirical asset pricing, and every result is stored so that it shapes the next round. Search effort is allocated by empirical-Bayes Thompson sampling across data categories and template types, candidates are judged against a deflated Sharpe ratio that accounts for how many signals have been tried, and a signal is submitted only if it improves the existing portfolio and stays below a correlation limit with what is already there.</p>
-        <p>It runs unattended as a scheduled service, with day and night runs, locks against duplicate submissions and a watchdog for stalled jobs, and I revised it continuously by tracing each failure back through the logs and the database. The binding constraint turned out to be not the number of good signals but their overlap with signals other researchers had already found, so the next version will build expected correlation into the search itself.</p>
-        </details>
-        </div>
-      </div>
-      <div class="credit">
+    <div class="credits jobs">
+      <div class="credit" id="oecd">
         <div class="meta">
         <h3>OECD, Directorate for Science, Technology and Innovation</h3>
         <p class="role">Research Intern, Paris</p>
@@ -67,7 +52,32 @@
         </details>
       </div>
       </div>
-      <div class="credit">
+      <div class="credit" id="bok">
+        <div class="meta">
+        <h3>Bank of Korea</h3>
+        <p class="role">Research Assistant, National Balance Sheet Team</p>
+        <p class="when">June to July 2024</p>
+        </div>
+        <div class="desc">
+        <p>Built a firm-level dataset from SME audit reports for the estimation of tangible fixed assets in Korea's national balance sheet. I checked reported figures against the statements before they entered the estimates and learned the statistical methodology behind them.</p>
+        </div>
+      </div>
+      <div class="credit" id="worldquant">
+        <div class="meta">
+        <h3>WorldQuant</h3>
+        <p class="role">Research Consultant</p>
+        <p class="when">July 2026 to present</p>
+        </div>
+        <div class="desc">
+        <p>Selected through the 2026 International Quant Championship and a research review. I design and validate signals that predict cross-sectional equity returns on the BRAIN platform.</p>
+        <details>
+          <summary>The research pipeline</summary>
+          <p>Since November 2026 I have run an automated research pipeline on the BRAIN API that has completed more than 22,000 simulations across 11 region&ndash;delay universes in 9 regions. Each candidate is tied to a paper in empirical asset pricing, and every result is stored so that it shapes the next round. Search effort is allocated by empirical-Bayes Thompson sampling across data categories and template types, candidates are judged against a deflated Sharpe ratio that accounts for how many signals have been tried, and a signal is submitted only if it improves the existing portfolio and stays below a correlation limit with what is already there.</p>
+        <p>It runs unattended as a scheduled service, with day and night runs, locks against duplicate submissions and a watchdog for stalled jobs, and I revised it continuously by tracing each failure back through the logs and the database. The binding constraint turned out to be not the number of good signals but their overlap with signals other researchers had already found, so the next version will build expected correlation into the search itself.</p>
+        </details>
+        </div>
+      </div>
+      <div class="credit" id="imweb">
         <div class="meta">
         <h3>Imweb</h3>
         <p class="role">Corporate Development Intern</p>
@@ -83,17 +93,7 @@
         </details>
         </div>
       </div>
-      <div class="credit">
-        <div class="meta">
-        <h3>Bank of Korea</h3>
-        <p class="role">Research Assistant, National Balance Sheet Team</p>
-        <p class="when">June to July 2024</p>
-        </div>
-        <div class="desc">
-        <p>Built a firm-level dataset from SME audit reports for the estimation of tangible fixed assets in Korea's national balance sheet. I checked reported figures against the statements before they entered the estimates and learned the statistical methodology behind them.</p>
-        </div>
-      </div>
-      <div class="credit">
+      <div class="credit" id="ebit">
         <div class="meta">
         <h3>EBIT</h3>
         <p class="role">AI Linguist, Korean (freelance)</p>

@@ -240,3 +240,26 @@ section.first{border-top:0;padding-top:2.5rem}
   .bars .bar{grid-template-columns:1fr 3.6rem}
   .bars .lab{grid-column:1/-1}
 }
+
+/* question, data and design at a glance (research entries and home) */
+.glance{margin:1.2rem 0 1.4rem;border-top:1px solid var(--rule);max-width:44rem}
+.glance div{display:grid;grid-template-columns:7.4em 1fr;gap:1rem;padding:.65rem 0;border-bottom:1px solid var(--rule)}
+.glance dt{color:var(--grey);font-size:.92rem}
+.glance dd{margin:0;font-size:.97rem;line-height:1.5}
+@media (max-width:600px){.glance div{grid-template-columns:1fr;gap:.1rem}}
+.credit,.feature,.method{scroll-margin-top:1.5rem}
+
+/* finance visitors keep the order of roles they had */
+html.fin .jobs{display:flex;flex-direction:column}
+html.fin .jobs>.credit{order:5;border-top:1px solid var(--rule);padding-top:1.5rem}
+html.fin .jobs>#worldquant{order:1;border-top:0;padding-top:.4rem}
+html.fin .jobs>#oecd{order:2}
+html.fin .jobs>#imweb{order:3}
+html.fin .jobs>#bok{order:4}
+
+/* three figures in a row, aligned */
+.feature .stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(12rem,100%),1fr));gap:.9rem 1.6rem;max-width:44rem;line-height:1.4}
+/* academic visitors: organisations read as headings */
+html:not(.fin) .credit h3{font-weight:600;font-size:1.05rem}
+html:not(.fin) .method h4{text-transform:none;letter-spacing:0;font-size:1.05rem;font-weight:600}
+html:not(.fin) .credit p,html:not(.fin) .method p{font-size:1rem}
