@@ -200,6 +200,42 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;bor
   .fact .w{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:start}
   .split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
 }
+/* one project, one laptop screen: the rest opens on request */
+.more{margin-top:18px;border-top:1px solid var(--rule)}
+.dark .more{border-top-color:rgba(255,255,255,.16)}
+.more summary{cursor:pointer;font-weight:600;font-size:16px;padding:12px 0;min-height:44px}
+.more summary:hover{text-decoration:underline}
+.more .body{font-size:16.5px;line-height:1.6}
+.more .small{margin:6px 0 16px;max-width:62em}
+.src{margin-top:14px;font-size:13.5px}
+.proj .lede{font-size:17px;line-height:1.55}
+.proj .sub{font-size:19px;margin:-8px 0 16px}
+.proj h2{margin-bottom:14px}
+.proj .docs{margin-top:20px}
+.proj .lead{margin:20px 0 0}
+.proj .lead strong{font-size:clamp(48px,12vw,64px)}
+.proj .lead p{font-size:17px;padding-bottom:0}
+.proj .stats{margin:24px 0 0}
+.proj .stats strong{font-size:26px}
+.proj .stats span{font-size:14.5px}
+.proj .tl{margin:24px 0 0}
+.proj .bars{margin-top:28px}
+.proj .bars .track{height:24px}
+@media(min-width:900px){
+  section{padding:60px 0}
+  .proj{padding:48px 0 36px}
+  .pair{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+  .proj .bars{margin-top:0}
+  .proj .lead{gap:8px 24px;align-items:center}
+  .proj .tl li{min-height:0;padding:10px 12px 12px}
+  .proj .tl span{margin-top:4px}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px 56px;align-items:start}
+  .cols p+p{margin-top:0}
+  .four{margin-top:0}
+  .four li{padding:16px 0}
+  .four b{font-size:20px}
+  .four span{font-size:15px;margin-top:4px}
+}
 @media(prefers-reduced-motion:no-preference){
   .art,.hero h1{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
   @keyframes up{from{opacity:0;transform:translateY(22px)}}

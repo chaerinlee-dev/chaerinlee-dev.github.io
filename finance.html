@@ -103,46 +103,61 @@
   </div>
 </section>
 
-<section id="won" class="dark" aria-labelledby="won-h">
+<section id="won" class="dark proj" aria-labelledby="won-h">
   <div class="w">
-    <p class="kicker">Working paper, 2026. Sole author</p>
+    <div class="pair">
+      <div>
+        <p class="kicker">Working paper, 2026. Sole author</p>
     <h2 id="won-h">Flow or Belief?</h2>
-    <p class="sub">A pension fund&rsquo;s hedging trigger and the won</p>
-    <div class="lead">
+        <p class="sub">A pension fund&rsquo;s hedging trigger and the won</p>
+        <p class="lede">Korea&rsquo;s National Pension Service sells dollars forward when the won is weak but never publishes its trigger. The press reported the levels anyway, so they were public at every hour, while the fund&rsquo;s dealers trade mainly in Seoul hours.</p>
+        <div class="lead">
       <strong class="num">0 of 759</strong>
       <p>placebo windows, at matched levels in four other Asian currencies and in the won&rsquo;s untreated periods, show a gap between Seoul hours and the evening as large as the won&rsquo;s.</p>
     </div>
-    <div class="stats">
-      <div><strong class="num"><small class="pre">about</small>4.9 won<small>a day</small></strong><span>pull-back over the six days with regular-session bars above 1,470, the level where the fund&rsquo;s selling was reported</span></div>
-      <div><strong class="num">0.26%</strong><span>average move of the won against the Taiwanese dollar and Indian rupee within an hour of eight unscheduled first reports of the fund&rsquo;s hedging; seven of eight in the predicted direction</span></div>
-      <div><strong class="num">72 of 72</strong><span>specifications of the grid in which the regular-minus-evening gap beats matched levels in other Asian currencies (weakest p 0.046)</span></div>
-    </div>
-    <div class="two rev">
-      <div class="body">
-        <p class="lede">Korea&rsquo;s National Pension Service sells dollars forward when the won is weak but never publishes its trigger. The press reported the levels anyway, so they were public at every hour, while the fund&rsquo;s dealers trade mainly in Seoul hours.</p>
-        <p>Belief should work around the clock, and flow only when the fund can trade. I built 30-minute bars from one-month won NDF trades disseminated by DTCC, a US-jurisdiction subset of the offshore market, and a hand-coded chronology of the reported levels, drawn from all 1,625 Korean news articles on the fund&rsquo;s hedging. The won pulled back at the reported levels in the regular session and not in the evening: t = 4.06 in the first episode and 2.65 in the second.</p>
-        <p>In desk terms, a billion dollars of signed flow moves the offshore forward 0.13 percent at 5 minutes, 0.093 percent at 30 minutes and 0.07&ndash;0.08 percent at one to four hours (November 2025 to November 2026). At that impact, five won a day would need 3.7&ndash;4.7 billion dollars of sales a day, against a strategic allowance of about 54 billion in total, so the size is hard to reconcile with the fund&rsquo;s dollars alone.</p>
-        <p class="limit"><b>What the evidence rules out</b>A belief that acts at every hour at which the level is known. The pull-back appears in Seoul hours, when the fund&rsquo;s dealers mainly trade, and not in the evening. Robustness checks and limits are set out in the desk note and the paper.</p>
-        <ul class="docs">
-          <li><a class="go" href="reports/WS2_desk_note_public.pdf">Desk note, 2 pages</a></li>
-          <li><a href="research.html#flow-belief">Full story</a></li>
-          <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7782860">Paper on SSRN</a></li>
-          <li><a href="reports/Won_time_of_day_impact_note.pdf">Price impact by time of day</a></li>
-        </ul>
       </div>
       <figure>
         <a href="img/flow-belief-placebo.png"><img src="img/flow-belief-placebo.png" alt="Histograms of the session-gap statistic in matched placebo windows, with the won's value far to the right in both episodes." loading="lazy" width="1600" height="648"></a>
         <figcaption>The red line is the won at the reported level. The histograms show the same statistic at matched levels in four other Asian currencies and in the won&rsquo;s untreated periods. Open the figure to read its labels. Measured facts only; nothing here is a recommendation to trade.</figcaption>
       </figure>
     </div>
+    <div class="stats">
+      <div><strong class="num"><small class="pre">about</small>4.9 won<small>a day</small></strong><span>pull-back over the six days with regular-session bars above 1,470, the level where the fund&rsquo;s selling was reported</span></div>
+      <div><strong class="num">0.26%</strong><span>average move of the won against the Taiwanese dollar and Indian rupee within an hour of eight unscheduled first reports of the fund&rsquo;s hedging; seven of eight in the predicted direction</span></div>
+      <div><strong class="num">72 of 72</strong><span>specifications of the grid in which the regular-minus-evening gap beats matched levels in other Asian currencies (weakest p 0.046)</span></div>
+    </div>
+    <ul class="docs">
+          <li><a class="go" href="reports/WS2_desk_note_public.pdf">Desk note, 2 pages</a></li>
+          <li><a href="research.html#flow-belief">Full story</a></li>
+          <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7782860">Paper on SSRN</a></li>
+          <li><a href="reports/Won_time_of_day_impact_note.pdf">Price impact by time of day</a></li>
+        </ul>
+    <details class="more">
+      <summary>How it was measured, and what it rules out</summary>
+      <div class="cols body">
+        <p>Belief should work around the clock, and flow only when the fund can trade. I built 30-minute bars from one-month won NDF trades disseminated by DTCC, a US-jurisdiction subset of the offshore market, and a hand-coded chronology of the reported levels, drawn from all 1,625 Korean news articles on the fund&rsquo;s hedging. The won pulled back at the reported levels in the regular session and not in the evening: t = 4.06 in the first episode and 2.65 in the second.</p>
+        <p>In desk terms, a billion dollars of signed flow moves the offshore forward 0.13 percent at 5 minutes, 0.093 percent at 30 minutes and 0.07&ndash;0.08 percent at one to four hours (November 2025 to November 2026). At that impact, five won a day would need 3.7&ndash;4.7 billion dollars of sales a day, against a strategic allowance of about 54 billion in total, so the size is hard to reconcile with the fund&rsquo;s dollars alone.</p>
+        <p class="limit"><b>What the evidence rules out</b>A belief that acts at every hour at which the level is known. The pull-back appears in Seoul hours, when the fund&rsquo;s dealers mainly trade, and not in the evening. Robustness checks and limits are set out in the desk note and the paper.</p>
+      </div>
+    </details>
   </div>
 </section>
 
-<section id="etf" aria-labelledby="etf-h">
+<section id="etf" class="proj" aria-labelledby="etf-h">
   <div class="w">
-    <p class="kicker">Technical report, 2026. Sole author</p>
+    <div class="pair">
+      <div>
+        <p class="kicker">Technical report, 2026. Sole author</p>
     <h2 id="etf-h">Estimating Cross-Border ETF Trades Before the Official Data Arrive</h2>
-    <p class="lede">Official figures on what Korean investors buy and sell of US-listed funds come out only some days after the trade. I built a system that estimates their net buying of SOXL, a US fund that aims at three times the daily move of semiconductor stocks, on the evening after each US session, and tested it against the official list. The official figure shows what one national group did in one fund, and so how much money crossed the border that day.</p>
+        <p class="lede">Official figures on what Korean investors buy and sell of US-listed funds come out only some days after the trade. I built a system that estimates their net buying of SOXL, a US fund that aims at three times the daily move of semiconductor stocks, on the evening after each US session, and tested it against the official list. It met the pass mark written down before any error was computed.</p>
+      </div>
+      <div class="bars" role="img" aria-label="Mean absolute error, percent of what Korean investors hold: 3.45 with no trades assumed, 2.25 with one simple rule, 2.11 with the larger model">
+        <p class="h">Mean absolute error, % of what Korean investors hold. SOXL, 1,186 past sessions, 2022 to 2026.</p>
+        <div class="row"><span class="lab">No trades assumed</span><span class="track"><i class="b0" style="width:100%"></i></span><span class="val num">3.45%</span></div>
+        <div class="row"><span class="lab">One simple rule</span><span class="track"><i class="b1" style="width:65.2%"></i></span><span class="val num">2.25%<small>35% less</small></span></div>
+        <div class="row"><span class="lab">Larger model</span><span class="track"><i class="b2" style="width:61.2%"></i></span><span class="val num">2.11%<small>39% less</small></span></div>
+      </div>
+    </div>
     <ol class="tl" aria-label="One session, Korean time">
       <li><b>Mon</b><span>US session<small>23:30 to 06:00</small></span></li>
       <li class="on"><b>Tue</b><span>Estimate<small>19:00</small></span></li>
@@ -150,32 +165,28 @@
       <li><b>Thu</b><span>Trades known<small>at 19:00, latest</small></span></li>
       <li><b>Fri</b><span>Holding known<small>at 19:00, latest</small></span></li>
     </ol>
-    <p class="small">A Monday session in winter, Korean time, settled after one US day. &ldquo;Known&rdquo; is the hour from which a list may be used in the test. On 571 of the 644 sessions since US trades settle in one day, the estimate comes two weekdays before the list counts as known, by the rule assumed in the test.</p>
-    <div class="split">
-      <div class="bars" role="img" aria-label="Mean absolute error, percent of what Korean investors hold: 3.45 with no trades assumed, 2.25 with one simple rule, 2.11 with the larger model">
-        <p class="h">Mean absolute error, % of what Korean investors hold. SOXL, 1,186 past sessions, 2022 to 2026.</p>
-        <div class="row"><span class="lab">No trades assumed</span><span class="track"><i class="b0" style="width:100%"></i></span><span class="val num">3.45%</span></div>
-        <div class="row"><span class="lab">One simple rule</span><span class="track"><i class="b1" style="width:65.2%"></i></span><span class="val num">2.25%<small>35% less</small></span></div>
-        <div class="row"><span class="lab">Larger model</span><span class="track"><i class="b2" style="width:61.2%"></i></span><span class="val num">2.11%<small>39% less</small></span></div>
-      </div>
-      <div class="body" style="margin-top:36px">
-        <p>One fitted number does most of the work: estimated net buying = &minus;k &times; the fund&rsquo;s return that day, so buying after falls and selling after rises. The larger model, boosted trees on twelve inputs, is more accurate again: its error is 6.2% below that of the rule.</p>
-        <p>The test was built so that it could fail. Each estimate uses only what counted as known that evening: with everything not yet known replaced by random values, in 40 runs, no estimate changed, and with prices moved to other dates, 20 times, the gain of the rule was gone. The pass mark was written down before any error was computed: at least 20% less error than the better benchmark with p below 0.01 (Diebold&ndash;Mariano test, Newey&ndash;West variance), a lower error in each of five calendar years, and a 90% range (adaptive conformal) that holds on 85% to 95% of days.</p>
-        <p>It does not forecast prices, because the trades have already happened.</p>
-      </div>
-    </div>
-    <ul class="three">
-      <li><b>SOXL met the mark set beforehand.</b>It was the one fund put up for a verdict. Shown beside it, the same methods cut the error by 13% to 17% in TQQQ and by 16% to 19% in TSLL.</li>
-      <li><b>The dates were worked out and checked three ways.</b>The portal does not say which US session a list belongs to. I checked my date rules against the first trading days of 18 large new US listings (none appears earlier than the rule gives), against the change to one-day settlement on 28 May 2024, and against weekly net buying implied by holdings (correlation 0.99 for SOXL).</li>
-      <li><b>Next, a live record.</b>It is planned from 13 January 2027 and is judged once, after 120 sessions: at least 20% less error than the better benchmark with p below 0.023, a threshold set by simulation, with errors drawn again in blocks, so that chance passes in at most 5% of the draws, and a 90% range that holds on 85% to 95% of the days.</li>
-    </ul>
     <ul class="docs">
       <li><a class="go" href="krlt/">Korea Leverage Monitor (site)</a></li>
       <li><a href="reports/Estimating_ETF_trades_summary.pdf">One-page summary</a></li>
       <li><a href="reports/Estimating_ETF_trades_technical_report.pdf">Technical report</a></li>
       <li><a href="research.html#etf-trades">Full story</a></li>
     </ul>
-    <p class="small" style="margin-top:22px">A walk-through of the system and a code sample on simulated data are available on request. Trades and holdings: Korea Securities Depository (SEIBro), aggregates computed by the author. Fund returns: computed from Yahoo Finance closing prices. Estimates of single days are not published.</p>
+    <p class="small src">Trades and holdings: Korea Securities Depository (SEIBro), aggregates computed by the author. Fund returns: computed from Yahoo Finance closing prices. Estimates of single days are not published.</p>
+    <details class="more">
+      <summary>How it was tested, and what comes next</summary>
+      <p class="small">A Monday session in winter, Korean time, settled after one US day. &ldquo;Known&rdquo; is the hour from which a list may be used in the test. On 571 of the 644 sessions since US trades settle in one day, the estimate comes two weekdays before the list counts as known, by the rule assumed in the test.</p>
+      <div class="cols body">
+        <p>One fitted number does most of the work: estimated net buying = &minus;k &times; the fund&rsquo;s return that day, so buying after falls and selling after rises. The larger model, boosted trees on twelve inputs, is more accurate again: its error is 6.2% below that of the rule.</p>
+        <p>The test was built so that it could fail. Each estimate uses only what counted as known that evening: with everything not yet known replaced by random values, in 40 runs, no estimate changed, and with prices moved to other dates, 20 times, the gain of the rule was gone. The pass mark was written down before any error was computed: at least 20% less error than the better benchmark with p below 0.01 (Diebold&ndash;Mariano test, Newey&ndash;West variance), a lower error in each of five calendar years, and a 90% range (adaptive conformal) that holds on 85% to 95% of days.</p>
+        <p>It does not forecast prices, because the trades have already happened.</p>
+      </div>
+      <ul class="three">
+      <li><b>SOXL met the mark set beforehand.</b>It was the one fund put up for a verdict. Shown beside it, the same methods cut the error by 13% to 17% in TQQQ and by 16% to 19% in TSLL.</li>
+      <li><b>The dates were worked out and checked three ways.</b>The portal does not say which US session a list belongs to. I checked my date rules against the first trading days of 18 large new US listings (none appears earlier than the rule gives), against the change to one-day settlement on 28 May 2024, and against weekly net buying implied by holdings (correlation 0.99 for SOXL).</li>
+      <li><b>Next, a live record.</b>It is planned from 13 January 2027 and is judged once, after 120 sessions: at least 20% less error than the better benchmark with p below 0.023, a threshold set by simulation, with errors drawn again in blocks, so that chance passes in at most 5% of the draws, and a 90% range that holds on 85% to 95% of the days.</li>
+    </ul>
+      <p class="small">The official figure shows what one national group did in one fund, and so how much money crossed the border that day. A walk-through of the system and a code sample on simulated data are available on request.</p>
+    </details>
   </div>
 </section>
 
