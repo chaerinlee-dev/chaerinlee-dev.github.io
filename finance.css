@@ -49,7 +49,7 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
 .artcap a{color:#fff}
 
 section{padding:84px 0}
-h2{font-size:clamp(27px,6vw,40px);font-weight:800;margin-bottom:28px}
+h2{font-size:clamp(26px,5vw,33px);font-weight:800;margin-bottom:20px}
 .kicker{font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--key);margin-bottom:14px}
 .lede{font-size:clamp(19px,2.2vw,22px);line-height:1.55;max-width:34em}
 .body p{max-width:36em}
@@ -210,7 +210,12 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;bor
 .src{margin-top:14px;font-size:13.5px}
 .proj .lede{font-size:17px;line-height:1.55}
 .proj .sub{font-size:19px;margin:-8px 0 16px}
-.proj h2{margin-bottom:14px}
+.proj h2,#etf h2{font-size:clamp(26px,5vw,33px);margin-bottom:14px}
+.lead strong{font-variant-numeric:normal}
+.pair figure{margin-top:28px}
+.tint{background:var(--soft)}
+.tint .sub{color:var(--sub);font-weight:500}
+.proj:not(.dark) .lead strong{color:var(--key)}
 .proj .docs{margin-top:20px}
 .proj .lead{margin:20px 0 0}
 .proj .lead strong{font-size:clamp(48px,12vw,64px)}
@@ -231,7 +236,11 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;bor
   .proj .tl span{margin-top:4px}
   .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px 56px;align-items:start}
   .cols p+p{margin-top:0}
-  .four{margin-top:0}
+  .pair figure{margin-top:0}
+  .four{margin-top:0;display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+  .rows{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+  .rows div{grid-template-columns:9.5em 1fr;padding:14px 0;align-content:start}
+  #more .rows div:first-child{grid-column:1/-1}
   .four li{padding:16px 0}
   .four b{font-size:20px}
   .four span{font-size:15px;margin-top:4px}
