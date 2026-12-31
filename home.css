@@ -111,6 +111,9 @@ svg .t{font-size:14px;fill:#5D5F66}
   .spread{grid-template-columns:1.08fr 1fr;gap:4rem;align-items:center}
   .spread.flip>:first-child{order:2}
   .spread.top{align-items:start}
+  .home .across{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 2.2rem;margin-top:3rem;border-top:1px solid var(--ink)}
+  .home .across div{display:block;border:0;padding:1rem 0 0}
+  .home .across dd{margin-top:.35rem}
   .works li{grid-template-columns:13.5rem 1fr}
   .qs{grid-template-columns:repeat(3,minmax(0,1fr))}
   .prepgrid{display:grid;grid-template-columns:1fr 2.3fr;gap:3rem;align-items:start}
@@ -123,6 +126,7 @@ svg .t{font-size:14px;fill:#5D5F66}
   .who img{width:112px;height:140px;border-width:6px}
   .open h1{margin-top:1.6rem}
   .won .bar{height:42px}
+  .prepgrid h2{margin-bottom:1.2rem}
   .night .count{grid-template-columns:1fr;gap:.7rem}
 }
 @media (max-width:560px){
