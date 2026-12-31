@@ -35,30 +35,20 @@
 <main id="main" class="home">
 
   <div class="wrap open">
-    <div>
-      <div class="who">
-        <img src="portrait.jpg" width="148" height="185" alt="Chaerin Lee">
-        <p><span class="name">Chaerin Lee</span>B.A. Economics, minor in Statistics<br>Seoul National University<br>Coursework completed December 2026<br>Degree February 2027</p>
-      </div>
-      <h1>How do public decisions reach firms and markets?</h1>
-      <p class="dek">One working paper follows Korea&rsquo;s 2024 R&amp;D budget cut into the projects of small firms. The other asks why the won turned at the levels where the national pension fund was reported to hedge. I built the data for both. Next I want to learn which innovative firms get to grow.</p>
-      <p class="fields">Macro-finance, firm dynamics, innovation<br>Research intern, OECD (2026). Research assistant, Bank of Korea (2024)</p>
+    <img class="me" src="portrait.jpg" width="1024" height="1536" alt="Chaerin Lee">
+    <div class="hello">
+      <h1>Chaerin Lee</h1>
+      <p class="say">I study how public decisions reach firms and markets.</p>
+      <p>I am completing a B.A. in Economics with a minor in Statistics at Seoul National University (February 2027). In 2026 I was a research intern at the OECD in Paris, where I built cross-country indicators and drafted the core empirical sections of a report on Korea&rsquo;s AI value chain. In 2024 I was a research assistant at the Bank of Korea, working on the national balance sheet.</p>
+      <p>My two working papers look at Korea&rsquo;s 2024 R&amp;D budget cut and at the won around the levels where the national pension fund was reported to hedge. I built the data for both. Next I want to learn which innovative firms get to grow.</p>
+      <p class="fields">Macro-finance and international finance. Firm dynamics and innovation.</p>
       <ul class="go">
-        <li><a class="main" href="#papers">Working papers</a></li>
-        <li><a href="cv.pdf">CV</a></li>
+        <li><a class="main" href="cv.pdf">CV</a></li>
+        <li><a href="research.html">Research</a></li>
         <li><a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=14163488">SSRN</a></li>
         <li><a href="mailto:chaerinlee.mail@gmail.com">Email</a></li>
       </ul>
     </div>
-    <figure class="plate">
-      <div class="mat"><div class="sheet won">
-        <h2>Each won of support withdrawn cost projects 1.33 won, and the firm&rsquo;s R&amp;D at most 0.86</h2>
-        <div class="row"><span class="lab">Public support withdrawn</span><span class="line"><span class="bar b0" style="width:50.0%"></span><span class="val">1 won</span></span></div>
-        <div class="row"><span class="lab">Fall in the firm&rsquo;s project budgets</span><span class="line"><span class="bar b1" style="width:66.5%"></span><span class="val">1.33 won</span></span></div>
-        <div class="row"><span class="lab">Fall in the firm&rsquo;s total R&amp;D</span><span class="line"><span class="bar b2" style="width:43.0%"></span><span class="val">0.86 won <small>at most</small></span></span></div>
-      </div></div>
-      <figcaption>999 audited Korean firms after the 2024 budget cut, from <a href="#rd">When Public R&amp;D Stops</a>. The 0.47 won between project budgets and total R&amp;D (s.e. 0.22) means that matching ratios measured inside projects overstate how much research a cut removes. Employment did not fall.</figcaption>
-    </figure>
   </div>
 
   <section id="papers" class="paper" aria-labelledby="rd-h">
@@ -70,14 +60,13 @@
         <p class="sub">Matching grants and SME project budgets after Korea&rsquo;s 2024 budget cut</p>
         <p class="find">Across all the projects, each won of support withdrawn took 0.45 won of firms&rsquo; own contributions with it, most of it their own researchers&rsquo; time, so budgets fell by 1.45 won. The data reject any net replacement by firms inside the projects.</p>
       </div>
-      <figure class="lasting">
-        <h3>The cut lasted</h3>
-        <p class="axis">2026 funding against 2023, 151 budget items funded in every year</p>
-          <svg class="last26" viewBox="0 0 560 210" role="img" aria-labelledby="l26" xmlns="http://www.w3.org/2000/svg"><title id="l26">2026 funding against 2023: items slated for cuts above 10 percent, 14.6 percent lower; other items, 28.9 percent higher</title>
-          <text class="lab" x="0" y="22">Items slated for cuts above 10%</text><rect x="144.9" y="34" width="105.1" height="46" fill="#6B1F2E"/><text class="big" x="134.9" y="65" text-anchor="end">&minus;14.6%</text>
-          <text class="lab" x="0" y="116">All other items</text><rect x="250" y="128" width="208.1" height="46" fill="#B9B4A9"/><text class="big" x="468.1" y="159">+28.9%</text>
-          <line x1="250" x2="250" y1="28" y2="182" stroke="#16171B" stroke-width="1.5"/><text class="t" x="250" y="202" text-anchor="middle">2023 level</text></svg>
-        <figcaption>Korea raised its R&amp;D budget again in 2025 and 2026. The items slated for cuts did not catch up.</figcaption>
+      <figure class="lasting won">
+        <h3>Projects lost more than the support withdrawn</h3>
+        <p class="axis">Per won of support withdrawn, 999 audited firms</p>
+        <div class="row"><span class="lab">Public support withdrawn</span><span class="line"><span class="bar b0" style="width:50.0%"></span><span class="val">1 won</span></span></div>
+        <div class="row"><span class="lab">Fall in the firm&rsquo;s project budgets</span><span class="line"><span class="bar b1" style="width:66.5%"></span><span class="val">1.33 won</span></span></div>
+        <div class="row"><span class="lab">Fall in the firm&rsquo;s total R&amp;D</span><span class="line"><span class="bar b2" style="width:43.0%"></span><span class="val">0.86 won <small>at most</small></span></span></div>
+        <figcaption>The 0.47 won between project budgets and total R&amp;D (s.e. 0.22) means that matching ratios measured inside projects overstate how much research a cut removes. Employment did not fall.</figcaption>
       </figure>
       </div>
       <dl class="glance across">

@@ -1,5 +1,5 @@
 /* Academic home (index.html only). Built on site.css.
-   The page reads like an exhibition catalogue: one plate, then the works. The plate is the paper's own result, drawn to scale. */
+   The person first, then the works. */
 :root{--mat:#E7D6D1;--deep:#3B121B;--quiet:#5D5F66}
 .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(1.2rem,4vw,3rem)}
 main.home{max-width:none;padding:0}
@@ -8,33 +8,19 @@ main.home section.paper,main.home section.last{border-top:1px solid var(--rule)}
 .home h2{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,3.2vw,2.6rem);line-height:1.08;letter-spacing:-.015em}
 .eyebrow{margin:0 0 .7rem;font-size:.9rem;color:var(--accent);font-weight:600}
 
-/* opening */
-.open{padding-top:2rem;padding-bottom:4.4rem;display:grid;gap:2.6rem}
-.who{display:flex;gap:1.3rem;align-items:flex-end}
-.who img{display:block;width:148px;height:185px;object-fit:cover;object-position:50% 20%;flex:none;border:8px solid var(--mat);box-sizing:border-box}
-.who p{margin:0;font-size:1rem;line-height:1.45;color:var(--quiet)}
-.who .name{display:block;margin:0 0 .35rem;font-family:var(--serif);font-size:clamp(1.9rem,3vw,2.5rem);line-height:1;color:var(--accent);letter-spacing:-.015em}
-.open h1{margin:2.1rem 0 0;font-family:var(--serif);font-weight:400;font-size:clamp(2.35rem,4.5vw,3.5rem);line-height:1.06;letter-spacing:-.02em;text-wrap:balance}
-.open .dek{margin:1.2rem 0 0;font-size:1.18rem;line-height:1.5;max-width:34em}
-.open .fields{margin:.9rem 0 0;color:var(--quiet);font-size:1rem}
+/* opening: the person, no result */
+.open{padding-top:2.4rem;padding-bottom:4.6rem;display:grid;gap:2rem}
+.me{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border:clamp(8px,1.2vw,16px) solid var(--mat);box-sizing:border-box}
+.hello h1{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(3rem,7vw,5.4rem);line-height:.98;letter-spacing:-.03em;color:var(--accent)}
+.hello .say{margin:1.3rem 0 0;font-family:var(--serif);font-size:clamp(1.55rem,2.5vw,2.05rem);line-height:1.2;letter-spacing:-.01em;text-wrap:balance}
+.hello p:not(.say){margin:1.1rem 0 0;font-size:1.12rem;line-height:1.55;max-width:36em}
+.hello .fields{color:var(--quiet);font-size:1rem}
 .go{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.6rem 0 0;padding:0;list-style:none}
 .go a{display:inline-flex;align-items:center;min-height:44px;padding:0 1.05rem;border:1px solid var(--accent);color:var(--accent);text-decoration:none;font-size:1rem}
 .go a:hover,.go a.main{background:var(--accent);color:#fff}
 .go a.main:hover{background:var(--deep)}
 
-.plate{margin:0}
-.plate .mat{background:var(--mat);padding:clamp(.7rem,1.5vw,1.2rem)}
-.plate .sheet{background:#fff;padding:1.1rem 1.1rem .7rem}
-.plate h2{font-family:var(--text);font-weight:600;font-size:1.16rem;line-height:1.3;letter-spacing:0;margin:0}
-.plate .axis{margin:.25rem 0 .3rem;font-size:.88rem;color:var(--quiet);line-height:1.4}
-.plate svg{display:block;width:100%;height:auto;font-family:var(--text)}
-.plate figcaption{margin-top:.8rem;font-size:.9rem;line-height:1.5;color:var(--quiet)}
-.plate figcaption a{color:var(--accent)}
-.sheet.won h2{font-size:1.3rem;margin-bottom:1.3rem;text-wrap:balance}
-.sheet.won .row:last-child{margin-bottom:.8rem}
 svg .t{font-size:14px;fill:#5D5F66}
-.last26 .lab{font-size:17px;fill:#16171B}
-.last26 .big{font-size:24px;font-weight:600;fill:#16171B}
 
 /* the two papers */
 .spread{display:grid;gap:2.4rem}
@@ -107,7 +93,7 @@ svg .t{font-size:14px;fill:#5D5F66}
 .last .mail{font-size:clamp(1.25rem,2.2vw,1.6rem);margin:0}
 
 @media (min-width:900px){
-  .open{grid-template-columns:1fr 1.02fr;gap:3.6rem;align-items:center}
+  .open{grid-template-columns:minmax(0,25rem) minmax(0,1fr);gap:4.2rem;align-items:center}
   .spread{grid-template-columns:1.08fr 1fr;gap:4rem;align-items:center}
   .spread.flip>:first-child{order:2}
   .spread.top{align-items:start}
@@ -123,19 +109,14 @@ svg .t{font-size:14px;fill:#5D5F66}
 @media (max-width:899px){
   main.home section{padding:3.4rem 0}
   .open{padding-top:.8rem;padding-bottom:3rem}
-  .who img{width:112px;height:140px;border-width:6px}
-  .open h1{margin-top:1.6rem}
+  .me{width:min(15rem,62vw)}
   .won .bar{height:42px}
   .prepgrid h2{margin-bottom:1.2rem}
   .night .count{grid-template-columns:1fr;gap:.7rem}
 }
 @media (max-width:560px){
-  .plate .sheet{padding:1rem .9rem .5rem}
   .won .val{font-size:1.35rem}
   .hist .t{font-size:19px}
   .hist .cap,.hist .won-t{font-size:20px}
-  .last26 .t{font-size:20px}
-  .last26 .lab{font-size:22px}
-  .last26 .big{font-size:27px}
 }
-@media print{.night,.agenda,.plate .mat,.won .bar{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@media print{.night,.agenda,.won .bar{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
