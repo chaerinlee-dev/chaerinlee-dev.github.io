@@ -41,6 +41,11 @@
       <div class="body">
         <h3>The data behind the papers</h3>
         <div class="methods">
+          <div class="method" id="inference">
+            <h4>Identification and inference</h4>
+            <p>Instruments built from plans made before a policy was carried out, with weak-instrument-robust confidence sets. Event studies around the policy year. Placebo tests at matched levels in other currencies, and a grid of specifications fixed before running it, so that a result is judged against what chance alone produces.</p>
+            <ul class="chips"><li>instrumental variables</li><li>Anderson&ndash;Rubin sets</li><li>event studies</li><li>placebo and permutation</li><li>specification curves</li></ul>
+          </div>
           <div class="method">
             <h4>Linking public records</h4>
             <p>Five annual releases of national R&amp;D project records linked into one panel of about 10,800 SME projects and matched to budget items (196 in the regression sample), with 1,586 externally audited firms matched to their financial statements and 999 of them in the firm-level estimates. Where public data stopped, I read the audit or annual reports of 58 firms by hand and filed information disclosure requests with several agencies.</p>
@@ -49,7 +54,7 @@
           </div>
           <div class="method">
             <h4>Market microdata and text</h4>
-            <p>Offshore won forward trades from the DTCC swap data repository turned into 30-minute bars measured against other Asian currencies, and a hand-coded chronology of the pension fund's reported hedging levels, drawn from all 1,625 Korean news articles on its hedging.</p>
+            <p>Offshore won forward trades from the DTCC swap data repository turned into 30-minute bars measured against other Asian currencies, and a hand-coded chronology of the pension fund's reported hedging levels, drawn from 1,625 Korean news articles on its hedging.</p>
             <ul class="chips"><li>DTCC SDR</li><li>intraday bars</li><li>hand-coded chronology</li></ul>
             <a class="go" href="research.html#flow-belief">Flow or Belief?</a>
           </div>
@@ -61,7 +66,7 @@
           </div>
           <div class="method">
             <h4>Valuation and derivatives</h4>
-            <p>Equity research models for two PCB makers that forecast quarterly revenue and costs from backlog, product mix, exchange rates and copper prices for a forward P/E valuation. Pricing of step-down ELS with Black and Scholes and barrier-option models, with delta hedging. At Imweb, the company's monthly three-statement projections and variance analysis against plan.</p>
+            <p>Equity research models for two PCB makers that forecast quarterly revenue and costs from backlog, product mix, exchange rates and copper prices for a forward P/E valuation. Pricing of step-down ELS with Black&ndash;Scholes and barrier-option models, with delta hedging. At Imweb, the company's monthly three-statement projections and variance analysis against plan.</p>
             <ul class="chips"><li>three-statement models</li><li>forward P/E</li><li>Black&ndash;Scholes</li><li>barrier options</li><li>delta hedging</li></ul>
             <a class="go" href="education.html#activities">Activities</a>
           </div>
@@ -72,24 +77,19 @@
           </div>
           <div class="method" id="late-data">
             <h4>Estimating late official data</h4>
-            <p>A system that reads the Korea Securities Depository&rsquo;s settlement and custody lists every weekday from a computer in Korea and, since 24 December 2026, keeps each response as received, with its time and SHA-256 hash. A list that fails its checks (50 rows, unbroken ranks, valid security codes, sums that agree) is flagged and never corrected: 25 days so far. I worked out which US session each list belongs to and tested the estimate so that it could fail: only data that counted as known each evening, 40 runs with everything unknown replaced by noise, 20 runs on placebo dates, a pass mark written before the errors, and a threshold for the planned live test matched to chance by resampling in blocks, 10,000 draws.</p>
+            <p>A system that reads the Korea Securities Depository&rsquo;s settlement and custody lists every weekday from a computer in Korea and, since 24 December 2026, keeps each response as received, with its time and SHA-256 hash. A list that fails its checks (50 rows, unbroken ranks, valid security codes, sums that agree) is flagged and kept as received. I worked out which US session each list belongs to and tested the estimate so that it could fail: only data that counted as known each evening, 40 runs with everything unknown replaced by noise, 20 runs on placebo dates, a pass mark written before the errors, and a threshold for the planned live test matched to chance by resampling in blocks, 10,000 draws.</p>
             <ul class="chips"><li>Parquet and DuckDB</li><li>GitHub Actions</li><li>look-ahead checks</li><li>Diebold&ndash;Mariano</li><li>adaptive conformal ranges</li><li>block bootstrap</li></ul>
             <a class="go" href="research.html#etf-trades">Estimating cross-border ETF trades</a>
           </div>
           <div class="method" id="microstructure">
             <h4>Market microstructure in C++</h4>
-            <p>A price-time priority limit order book in C++ and a market-making simulation, both on synthetic orders. I traced a 20 ms worst-case latency to hash-map growth (the slowest operation in 12 of 15 runs) and removed it by pre-sizing the map (20.0 to 2.2 ms); a second version cut 99.9th-percentile latency for resting orders from 34&ndash;55 &micro;s to 1.0&ndash;4.4 &micro;s, on a laptop that was not idle. In the simulation every fill looks profitable at the moment it happens; fills against traders who know the price 50 steps ahead have turned into losses by then, and a quote that leans against inventory trades far less as their share rises. Built and tested on synthetic data.</p>
+            <p>A price-time priority limit order book in C++ and a market-making simulation, both on synthetic orders. I traced a 20 ms worst-case latency to hash-map growth (the slowest operation in 12 of 15 runs) and removed it by pre-sizing the map (20.0 to 2.2 ms); a second version cut 99.9th-percentile latency for resting orders from 34&ndash;55 &micro;s to 1.0&ndash;4.4 &micro;s. In the simulation every fill looks profitable at the moment it happens; 50 steps later, fills against traders who knew that price have turned into losses, and a quote that leans against inventory trades far less as their share rises.</p>
             <ul class="chips"><li>limit order book</li><li>latency measurement</li><li>adverse selection</li><li>Avellaneda&ndash;Stoikov</li></ul>
           </div>
           <div class="method">
             <h4>Pipelines at scale</h4>
             <p>At the OECD, a pipeline that collects metadata on more than a million Hugging Face datasets, and a job-postings workflow in R built on Arrow and DuckDB, with shared conventions for figures and code so that a team's outputs read as one report.</p>
             <ul class="chips"><li>web data collection</li><li>Arrow</li><li>DuckDB</li><li>reproducible figures</li></ul>
-          </div>
-          <div class="method" id="inference">
-            <h4>Identification and inference</h4>
-            <p>Instruments built from plans made before a policy was carried out, with weak-instrument-robust confidence sets. Event studies around the policy year. Placebo tests at matched levels in other currencies, and a grid of specifications fixed before running it, so that a result is judged against what chance alone produces.</p>
-            <ul class="chips"><li>instrumental variables</li><li>Anderson&ndash;Rubin sets</li><li>event studies</li><li>placebo and permutation</li><li>specification curves</li></ul>
           </div>
 
         </div>

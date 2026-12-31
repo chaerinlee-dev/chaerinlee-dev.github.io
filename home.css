@@ -1,0 +1,141 @@
+/* Academic home (index.html only). Built on site.css.
+   The page reads like an exhibition catalogue: one plate, then the works. The plate is the paper's own result, drawn to scale. */
+:root{--mat:#E7D6D1;--deep:#3B121B;--quiet:#5D5F66}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(1.2rem,4vw,3rem)}
+main.home{max-width:none;padding:0}
+main.home section{padding:4.6rem 0;border-top:0}
+main.home section.paper,main.home section.last{border-top:1px solid var(--rule)}
+.home h2{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,3.2vw,2.6rem);line-height:1.08;letter-spacing:-.015em}
+.eyebrow{margin:0 0 .7rem;font-size:.9rem;color:var(--accent);font-weight:600}
+
+/* opening */
+.open{padding-top:2rem;padding-bottom:4.4rem;display:grid;gap:2.6rem}
+.who{display:flex;gap:1.3rem;align-items:flex-end}
+.who img{display:block;width:148px;height:185px;object-fit:cover;object-position:50% 20%;flex:none;border:8px solid var(--mat);box-sizing:border-box}
+.who p{margin:0;font-size:1rem;line-height:1.45;color:var(--quiet)}
+.who .name{display:block;margin:0 0 .35rem;font-family:var(--serif);font-size:clamp(1.9rem,3vw,2.5rem);line-height:1;color:var(--accent);letter-spacing:-.015em}
+.open h1{margin:2.1rem 0 0;font-family:var(--serif);font-weight:400;font-size:clamp(2.35rem,4.5vw,3.5rem);line-height:1.06;letter-spacing:-.02em;text-wrap:balance}
+.open .dek{margin:1.2rem 0 0;font-size:1.18rem;line-height:1.5;max-width:34em}
+.open .fields{margin:.9rem 0 0;color:var(--quiet);font-size:1rem}
+.go{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.6rem 0 0;padding:0;list-style:none}
+.go a{display:inline-flex;align-items:center;min-height:44px;padding:0 1.05rem;border:1px solid var(--accent);color:var(--accent);text-decoration:none;font-size:1rem}
+.go a:hover,.go a.main{background:var(--accent);color:#fff}
+.go a.main:hover{background:var(--deep)}
+
+.plate{margin:0}
+.plate .mat{background:var(--mat);padding:clamp(.7rem,1.5vw,1.2rem)}
+.plate .sheet{background:#fff;padding:1.1rem 1.1rem .7rem}
+.plate h2{font-family:var(--text);font-weight:600;font-size:1.16rem;line-height:1.3;letter-spacing:0;margin:0}
+.plate .axis{margin:.25rem 0 .3rem;font-size:.88rem;color:var(--quiet);line-height:1.4}
+.plate svg{display:block;width:100%;height:auto;font-family:var(--text)}
+.plate figcaption{margin-top:.8rem;font-size:.9rem;line-height:1.5;color:var(--quiet)}
+.plate figcaption a{color:var(--accent)}
+.sheet.won h2{font-size:1.3rem;margin-bottom:1.3rem;text-wrap:balance}
+.sheet.won .row:last-child{margin-bottom:.8rem}
+svg .t{font-size:14px;fill:#5D5F66}
+.last26 .lab{font-size:17px;fill:#16171B}
+.last26 .big{font-size:24px;font-weight:600;fill:#16171B}
+
+/* the two papers */
+.spread{display:grid;gap:2.4rem}
+.paper h2 a,.night h2 a{text-decoration:none}
+.paper h2 a:hover,.night h2 a:hover{text-decoration:underline;text-decoration-thickness:1px}
+.sub{margin:.45rem 0 0;font-size:1.05rem;color:var(--quiet)}
+.find{margin:1.4rem 0 0;font-size:clamp(1.22rem,1.9vw,1.42rem);line-height:1.42;max-width:30em}
+.home .glance{margin:1.6rem 0 0;max-width:none}
+
+.won{margin:0}
+.won .row{margin:0 0 1.5rem}
+.won .lab{display:block;font-size:1rem;line-height:1.35;margin-bottom:.45rem}
+.won .line{display:flex;align-items:center;gap:.9rem}
+.won .bar{height:52px;flex:none}
+.won .b0{background:repeating-linear-gradient(90deg,#fff 0 6px,#EDEBE4 6px 7px);border:1px solid var(--ink)}
+.won .b1{background:var(--accent)}
+.won .b2{background:#B98A8F}
+.won .val{font-size:1.75rem;font-weight:600;white-space:nowrap;font-variant-numeric:lining-nums}
+.lasting h3{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(1.5rem,2.3vw,1.9rem);line-height:1.15}
+.lasting{margin:0}
+.lasting .axis{margin:.35rem 0 1.4rem;font-size:.95rem;color:var(--quiet)}
+.lasting svg,.hist{display:block;width:100%;height:auto;font-family:var(--text)}
+.lasting figcaption{margin-top:1rem;border-top:1px solid var(--rule);padding-top:.8rem;font-size:.95rem;line-height:1.5;color:var(--quiet)}
+.won .val small{font-size:.92rem;font-weight:400;color:var(--quiet)}
+.won figcaption{font-size:.92rem;line-height:1.5;color:var(--quiet);border-top:1px solid var(--rule);padding-top:.8rem}
+
+/* second paper: the night plate */
+.night{background:var(--deep);color:#F6EFEA}
+.night .eyebrow{color:#E6B7AE}
+.night .sub,.night .glance dt,.night figcaption{color:#D3B9B5}
+.night .glance,.night .glance div{border-color:rgba(246,239,234,.24)}
+.night figure{margin:0}
+.night .hist{margin-top:1rem}
+.hist .t{fill:#D3B9B5}
+.hist .cap{font-size:16px;font-weight:600;fill:#F6EFEA}
+.hist .won-t{font-size:16px;font-weight:600;fill:#F2C14E}
+.night figcaption{font-size:.92rem;line-height:1.5;margin-top:.8rem}
+.night .count{margin:0 0 1.5rem;display:grid;grid-template-columns:auto 1fr;gap:1.2rem;align-items:center}
+.night .count b{font-family:var(--serif);font-weight:400;font-size:clamp(3.2rem,6vw,4.8rem);line-height:.9;letter-spacing:-.03em;white-space:nowrap}
+.night .count span{font-size:1.05rem;line-height:1.4;max-width:21em}
+.night .go a{border-color:#E6B7AE;color:#F6EFEA}
+.night .go a:hover,.night .go a.main{background:#F6EFEA;color:var(--deep)}
+.night :focus-visible{outline-color:#E6B7AE}
+
+/* data and policy work */
+.works{list-style:none;margin:2.2rem 0 0;padding:0;border-top:1px solid var(--ink)}
+.works li{display:grid;gap:.35rem 2.4rem;padding:1.35rem 0;border-bottom:1px solid var(--rule)}
+.works .k{margin:0;font-size:.95rem;line-height:1.45;color:var(--quiet)}
+.works h3{margin:0;font-weight:600;font-size:1.2rem;line-height:1.3}
+.works h3 a{text-decoration-color:var(--rule)}
+.works p{margin:.35rem 0 0;font-size:1.02rem;line-height:1.52;max-width:44em}
+
+.home h2.second{margin-top:4rem}
+
+/* agenda */
+.agenda{background:#EAE6DF}
+.agenda .lead{margin:1rem 0 0;font-size:1.1rem;max-width:34em}
+.qs{margin:2.2rem 0 0;padding:0;list-style:none;display:grid;gap:1.8rem 2.6rem}
+.qs h3{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(1.35rem,2vw,1.6rem);line-height:1.2;letter-spacing:-.01em;color:var(--accent);text-wrap:balance}
+.qs p{margin:.6rem 0 0;font-size:1rem;line-height:1.55}
+
+/* preparation */
+.prep{margin:0}
+.prep div{display:grid;gap:.2rem 2.4rem;padding:1.05rem 0;border-bottom:1px solid var(--rule)}
+.prep div:first-child{border-top:1px solid var(--ink)}
+.prep dt{font-weight:600;font-size:1.02rem}
+.prep dd{margin:0;font-size:1.02rem;line-height:1.55;max-width:46em}
+
+.last .aside{color:var(--quiet);max-width:34em;margin:1rem 0 0}
+.last .mail{font-size:clamp(1.25rem,2.2vw,1.6rem);margin:0}
+
+@media (min-width:900px){
+  .open{grid-template-columns:1fr 1.02fr;gap:3.6rem;align-items:center}
+  .spread{grid-template-columns:1.08fr 1fr;gap:4rem;align-items:center}
+  .spread.flip>:first-child{order:2}
+  .spread.top{align-items:start}
+  .home .across{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 2.2rem;margin-top:3rem;border-top:1px solid var(--ink)}
+  .home .across div{display:block;border:0;padding:1rem 0 0}
+  .home .across dd{margin-top:.35rem}
+  .works li{grid-template-columns:13.5rem 1fr}
+  .qs{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .prepgrid{display:grid;grid-template-columns:1fr 2.3fr;gap:3rem;align-items:start}
+  .prep div{grid-template-columns:10.5rem 1fr}
+  .lastgrid{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem;align-items:end}
+}
+@media (max-width:899px){
+  main.home section{padding:3.4rem 0}
+  .open{padding-top:.8rem;padding-bottom:3rem}
+  .who img{width:112px;height:140px;border-width:6px}
+  .open h1{margin-top:1.6rem}
+  .won .bar{height:42px}
+  .prepgrid h2{margin-bottom:1.2rem}
+  .night .count{grid-template-columns:1fr;gap:.7rem}
+}
+@media (max-width:560px){
+  .plate .sheet{padding:1rem .9rem .5rem}
+  .won .val{font-size:1.35rem}
+  .hist .t{font-size:19px}
+  .hist .cap,.hist .won-t{font-size:20px}
+  .last26 .t{font-size:20px}
+  .last26 .lab{font-size:22px}
+  .last26 .big{font-size:27px}
+}
+@media print{.night,.agenda,.plate .mat,.won .bar{-webkit-print-color-adjust:exact;print-color-adjust:exact}}

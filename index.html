@@ -4,7 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chaerin Lee, Economics</title>
-<meta name="description" content="Chaerin Lee studies what keeps innovative firms from growing, and how public support and credit markets shape the answer.">
+<meta name="description" content="Chaerin Lee, economics at Seoul National University. Research on public R&amp;D support and firm innovation, institutional flows and exchange rates, and social comparison.">
+<meta property="og:title" content="Chaerin Lee, Economics">
+<meta property="og:description" content="Chaerin Lee, economics at Seoul National University. Research on public R&amp;D support and firm innovation, institutional flows and exchange rates, and social comparison.">
+<meta property="og:type" content="website">
 <meta name="theme-color" content="#F3F2EE">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400-italic.css">
@@ -13,6 +16,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/400-italic.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/600.css">
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -27,87 +31,222 @@
     <a href="cv.pdf">CV</a>
   </nav>
 </header>
-<div class="cover">
-  <div class="coverline">
-    <h1 class="masthead">Chaerin Lee</h1>
-    <p class="big">What keeps innovative firms from growing?</p>
-    <p class="dek">Macro-finance, firm dynamics and innovation.</p>
-    <ul class="themes">
-      <li><a href="research.html#rd-cut">Public R&amp;D and firm innovation</a></li>
-      <li><a href="research.html#flow-belief">Institutional flows and exchange rates</a></li>
-      <li><a href="research.html#envy">Social comparison and choice</a></li>
-    </ul>
-    <p class="issue">
-      Economics, minor in Statistics<br>
-      Seoul National University, class of 2027<br>
-      <a href="mailto:chaerinlee.mail@gmail.com">chaerinlee.mail@gmail.com</a>
-    </p>
-    <p class="quicklinks"><a href="cv.pdf">CV</a><a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=14163488">SSRN</a><a href="https://www.linkedin.com/in/chaerin-lee-1632ba397">LinkedIn</a></p>
+
+<main id="main" class="home">
+
+  <div class="wrap open">
+    <div>
+      <div class="who">
+        <img src="portrait.jpg" width="148" height="185" alt="Chaerin Lee">
+        <p><span class="name">Chaerin Lee</span>B.A. Economics, minor in Statistics<br>Seoul National University<br>Coursework completed December 2026<br>Degree February 2027</p>
+      </div>
+      <h1>How do public decisions reach firms and markets?</h1>
+      <p class="dek">One working paper follows Korea&rsquo;s 2024 R&amp;D budget cut into the projects of small firms. The other asks why the won turned at the levels where the national pension fund was reported to hedge. I built the data for both. Next I want to learn which innovative firms get to grow.</p>
+      <p class="fields">Macro-finance, firm dynamics, innovation<br>Research intern, OECD (2026). Research assistant, Bank of Korea (2024)</p>
+      <ul class="go">
+        <li><a class="main" href="#papers">Working papers</a></li>
+        <li><a href="cv.pdf">CV</a></li>
+        <li><a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=14163488">SSRN</a></li>
+        <li><a href="mailto:chaerinlee.mail@gmail.com">Email</a></li>
+      </ul>
+    </div>
+    <figure class="plate">
+      <div class="mat"><div class="sheet won">
+        <h2>Each won of support withdrawn cost projects 1.33 won, and the firm&rsquo;s R&amp;D at most 0.86</h2>
+        <div class="row"><span class="lab">Public support withdrawn</span><span class="line"><span class="bar b0" style="width:50.0%"></span><span class="val">1 won</span></span></div>
+        <div class="row"><span class="lab">Fall in the firm&rsquo;s project budgets</span><span class="line"><span class="bar b1" style="width:66.5%"></span><span class="val">1.33 won</span></span></div>
+        <div class="row"><span class="lab">Fall in the firm&rsquo;s total R&amp;D</span><span class="line"><span class="bar b2" style="width:43.0%"></span><span class="val">0.86 won <small>at most</small></span></span></div>
+      </div></div>
+      <figcaption>999 audited Korean firms after the 2024 budget cut, from <a href="#rd">When Public R&amp;D Stops</a>. The 0.47 won between project budgets and total R&amp;D (s.e. 0.22) means that matching ratios measured inside projects overstate how much research a cut removes. Employment did not fall.</figcaption>
+    </figure>
   </div>
 
-  <figure class="photo">
-    <img src="https://chaerinlee-dev.github.io/portrait.jpg" alt="Chaerin Lee outdoors holding a bouquet">
-  </figure>
-
-</div>
-
-<main id="main">
-
-  <section aria-labelledby="about-h">
-    <div class="sechead">
-      <h2 id="about-h">About</h2>
-    </div>
-    <div class="intro">
-      <div class="text">
-        <p>I am completing a B.A. in Economics with a minor in Statistics at Seoul National University. Korea, where a handful of large firms lead and most small firms stay small even when they invest in research, is where I first met this question.</p>
-        <p>I care about the unseen work behind a result: linking records, reading audit reports by hand, checking what a number actually counts. That is often where the answer turns out to be.</p>
-        <p class="aside">Outside work, I visit art museums, write reviews of the exhibitions I see and collect their catalogues. I also played floorball on my high school team for two years and have studied composition as a hobby.</p>
+  <section id="papers" class="paper" aria-labelledby="rd-h">
+    <div class="wrap" id="rd">
+      <div class="spread">
+      <div>
+        <p class="eyebrow">Working paper, 2026. Sole author</p>
+        <h2 id="rd-h"><a href="research.html#rd-cut">When Public R&amp;D Stops</a></h2>
+        <p class="sub">Matching grants and SME project budgets after Korea&rsquo;s 2024 budget cut</p>
+        <p class="find">Across all the projects, for each won of support withdrawn firms also cut 0.45 won of their own contributions, most of it their own researchers&rsquo; time, so budgets fell by 1.45 won. The data reject any net replacement by firms inside the projects.</p>
       </div>
+      <figure class="lasting">
+        <h3>The cut lasted</h3>
+        <p class="axis">2026 funding against 2023, 151 budget items funded in every year</p>
+          <svg class="last26" viewBox="0 0 560 210" role="img" aria-labelledby="l26" xmlns="http://www.w3.org/2000/svg"><title id="l26">2026 funding against 2023: items slated for cuts above 10 percent, 14.6 percent lower; other items, 28.9 percent higher</title>
+          <text class="lab" x="0" y="22">Items slated for cuts above 10%</text><rect x="144.9" y="34" width="105.1" height="46" fill="#6B1F2E"/><text class="big" x="134.9" y="65" text-anchor="end">&minus;14.6%</text>
+          <text class="lab" x="0" y="116">All other items</text><rect x="250" y="128" width="208.1" height="46" fill="#B9B4A9"/><text class="big" x="468.1" y="159">+28.9%</text>
+          <line x1="250" x2="250" y1="28" y2="182" stroke="#16171B" stroke-width="1.5"/><text class="t" x="250" y="202" text-anchor="middle">2023 level</text></svg>
+        <figcaption>Korea raised its R&amp;D budget again in 2025 and 2026. The items slated for cuts did not catch up.</figcaption>
+      </figure>
+      </div>
+      <dl class="glance across">
+        <div><dt>Data</dt><dd>Five annual releases of national R&amp;D records linked into about 10,800 continuing SME projects, matched to budget items and to audited financial statements.</dd></div>
+        <div><dt>Identification</dt><dd>Realized cuts instrumented with the cuts planned for 196 budget items in the August 2023 budget proposal. Anderson&ndash;Rubin 95% set 1.31 to 1.79; randomization inference rejects 0 and 1 (p&nbsp;=&nbsp;0.001).</dd></div>
+        <div><dt>Model</dt><dd>A cost-sharing model sets two benchmarks: below 1 if firms replace lost support, 1.37 if their contributions fall in proportion. The data reject the first and match the second.</dd></div>
+        <div><dt>Next</dt><dd>Firm-wide R&amp;D by source of funds, in the Ministry of Science and ICT&rsquo;s survey microdata. Access is approved.</dd></div>
+      </dl>
+      <ul class="go"><li><a class="main" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7782878">Paper on SSRN</a></li><li><a href="research.html#rd-cut">Full summary</a></li></ul>
     </div>
   </section>
 
-  <section aria-labelledby="work-h">
-    <div class="sechead">
-      <h2 id="work-h">Selected work</h2>
-      <p>Two working papers and work at the OECD and WorldQuant.</p>
+  <section id="fx" class="night" aria-labelledby="fx-h">
+    <div class="wrap spread flip">
+      <div>
+        <p class="eyebrow">Working paper, 2026. Sole author</p>
+        <h2 id="fx-h"><a href="research.html#flow-belief">Flow or Belief?</a></h2>
+        <p class="sub">A pension fund&rsquo;s hedging trigger and the won</p>
+        <p class="find">In 2024&ndash;25, in Seoul trading hours and not in the evening, the dollar pulled back against the won at the levels where Korea&rsquo;s National Pension Service, one of the world&rsquo;s largest pension funds, was reported to hedge. That rules out a belief that acts at every hour.</p>
+        <dl class="glance">
+          <div><dt>Data</dt><dd>Offshore won forward trades turned into 30-minute bars, and a hand-coded chronology drawn from 1,625 Korean news articles on the fund&rsquo;s hedging.</dd></div>
+          <div><dt>Identification</dt><dd>The reported levels were public around the clock, while the fund&rsquo;s counterparties trade mainly in Seoul hours.</dd></div>
+          <div><dt>Model</dt><dd>Adapts Gabaix and Maggiori (2015) to a hedger that acts at its discretion, and fixes the shape of the effect before estimation.</dd></div>
+          <div><dt>Robustness</dt><dd>The gap between that session and the evening is larger than at matched levels in other Asian currencies in all 72 specifications.</dd></div>
+        </dl>
+        <ul class="go"><li><a class="main" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7782860">Paper on SSRN</a></li><li><a href="research.html#flow-belief">Full summary</a></li></ul>
+      </div>
+      <figure>
+        <p class="count"><b>0 of 759</b><span>placebo windows show a gap between Seoul hours and the evening as large as the won&rsquo;s.</span></p>
+        <svg class="hist" viewBox="0 0 580 250" role="img" aria-labelledby="h1t" xmlns="http://www.w3.org/2000/svg"><title id="h1t">2024&ndash;25, 1,470 won: histogram of the session gap in 439 matched placebo windows. The won, at t = 4.06, lies beyond all of them.</title>
+          <line x1="40" x2="560" y1="200.0" y2="200.0" stroke="#F6EFEA" stroke-opacity="0.7"/><text class="t" x="33" y="204.5" text-anchor="end">0</text>
+          <line x1="40" x2="560" y1="150.0" y2="150.0" stroke="#F6EFEA" stroke-opacity="0.16"/><text class="t" x="33" y="154.5" text-anchor="end">20</text>
+          <line x1="40" x2="560" y1="100.0" y2="100.0" stroke="#F6EFEA" stroke-opacity="0.16"/><text class="t" x="33" y="104.5" text-anchor="end">40</text>
+          <line x1="40" x2="560" y1="50.0" y2="50.0" stroke="#F6EFEA" stroke-opacity="0.16"/><text class="t" x="33" y="54.5" text-anchor="end">60</text>
+          <rect x="55.1" y="197.5" width="13.0" height="2.5" fill="#C98F87"/>
+          <rect x="69.6" y="192.5" width="13.0" height="7.5" fill="#C98F87"/>
+          <rect x="84.0" y="197.5" width="13.0" height="2.5" fill="#C98F87"/>
+          <rect x="98.5" y="195.0" width="13.0" height="5.0" fill="#C98F87"/>
+          <rect x="112.9" y="195.0" width="13.0" height="5.0" fill="#C98F87"/>
+          <rect x="127.4" y="197.5" width="13.0" height="2.5" fill="#C98F87"/>
+          <rect x="141.8" y="190.0" width="13.0" height="10.0" fill="#C98F87"/>
+          <rect x="170.7" y="192.5" width="13.0" height="7.5" fill="#C98F87"/>
+          <rect x="185.1" y="190.0" width="13.0" height="10.0" fill="#C98F87"/>
+          <rect x="185.1" y="187.5" width="13.0" height="2.5" fill="#F6EFEA"/>
+          <rect x="199.6" y="185.0" width="13.0" height="15.0" fill="#C98F87"/>
+          <rect x="214.0" y="172.5" width="13.0" height="27.5" fill="#C98F87"/>
+          <rect x="228.5" y="175.0" width="13.0" height="25.0" fill="#C98F87"/>
+          <rect x="228.5" y="167.5" width="13.0" height="7.5" fill="#F6EFEA"/>
+          <rect x="242.9" y="137.5" width="13.0" height="62.5" fill="#C98F87"/>
+          <rect x="242.9" y="132.5" width="13.0" height="5.0" fill="#F6EFEA"/>
+          <rect x="257.4" y="112.5" width="13.0" height="87.5" fill="#C98F87"/>
+          <rect x="257.4" y="100.0" width="13.0" height="12.5" fill="#F6EFEA"/>
+          <rect x="271.8" y="150.0" width="13.0" height="50.0" fill="#C98F87"/>
+          <rect x="271.8" y="147.5" width="13.0" height="2.5" fill="#F6EFEA"/>
+          <rect x="286.3" y="82.5" width="13.0" height="117.5" fill="#C98F87"/>
+          <rect x="286.3" y="77.5" width="13.0" height="5.0" fill="#F6EFEA"/>
+          <rect x="300.7" y="90.0" width="13.0" height="110.0" fill="#C98F87"/>
+          <rect x="300.7" y="85.0" width="13.0" height="5.0" fill="#F6EFEA"/>
+          <rect x="315.1" y="97.5" width="13.0" height="102.5" fill="#C98F87"/>
+          <rect x="329.6" y="127.5" width="13.0" height="72.5" fill="#C98F87"/>
+          <rect x="344.0" y="117.5" width="13.0" height="82.5" fill="#C98F87"/>
+          <rect x="358.5" y="125.0" width="13.0" height="75.0" fill="#C98F87"/>
+          <rect x="358.5" y="122.5" width="13.0" height="2.5" fill="#F6EFEA"/>
+          <rect x="372.9" y="152.5" width="13.0" height="47.5" fill="#C98F87"/>
+          <rect x="372.9" y="150.0" width="13.0" height="2.5" fill="#F6EFEA"/>
+          <rect x="387.4" y="152.5" width="13.0" height="47.5" fill="#C98F87"/>
+          <rect x="387.4" y="150.0" width="13.0" height="2.5" fill="#F6EFEA"/>
+          <rect x="401.8" y="187.5" width="13.0" height="12.5" fill="#C98F87"/>
+          <rect x="416.3" y="175.0" width="13.0" height="25.0" fill="#C98F87"/>
+          <rect x="430.7" y="185.0" width="13.0" height="15.0" fill="#C98F87"/>
+          <rect x="445.1" y="197.5" width="13.0" height="2.5" fill="#C98F87"/>
+          <rect x="459.6" y="192.5" width="13.0" height="7.5" fill="#C98F87"/>
+          <rect x="474.0" y="192.5" width="13.0" height="7.5" fill="#C98F87"/>
+          <rect x="488.5" y="195.0" width="13.0" height="5.0" fill="#C98F87"/>
+          <text class="t" x="68.9" y="221" text-anchor="middle">&minus;4</text>
+          <text class="t" x="184.4" y="221" text-anchor="middle">&minus;2</text>
+          <text class="t" x="300.0" y="221" text-anchor="middle">0</text>
+          <text class="t" x="415.6" y="221" text-anchor="middle">2</text>
+          <text class="t" x="531.1" y="221" text-anchor="middle">4</text>
+          <line x1="534.6" x2="534.6" y1="42" y2="200" stroke="#F2C14E" stroke-width="3"/><text class="won-t" x="540.6" y="32" text-anchor="end">The won, t = 4.06</text>
+          <text class="cap" x="40" y="32">2024&ndash;25, 1,470 won</text><text class="t" x="300" y="243" text-anchor="middle">Pull-back, Seoul hours minus evening, t statistic</text></svg>
+        <svg class="hist" viewBox="0 0 580 250" role="img" aria-labelledby="h2t" xmlns="http://www.w3.org/2000/svg"><title id="h2t">2025, 1,450 won: histogram of the session gap in 320 matched placebo windows. The won, at t = 2.65, lies beyond all of them.</title>
+          <line x1="40" x2="560" y1="200.0" y2="200.0" stroke="#F6EFEA" stroke-opacity="0.7"/><text class="t" x="33" y="204.5" text-anchor="end">0</text>
+          <line x1="40" x2="560" y1="150.0" y2="150.0" stroke="#F6EFEA" stroke-opacity="0.16"/><text class="t" x="33" y="154.5" text-anchor="end">20</text>
+          <line x1="40" x2="560" y1="100.0" y2="100.0" stroke="#F6EFEA" stroke-opacity="0.16"/><text class="t" x="33" y="104.5" text-anchor="end">40</text>
+          <line x1="40" x2="560" y1="50.0" y2="50.0" stroke="#F6EFEA" stroke-opacity="0.16"/><text class="t" x="33" y="54.5" text-anchor="end">60</text>
+          <rect x="112.9" y="197.5" width="13.0" height="2.5" fill="#C98F87"/>
+          <rect x="170.7" y="192.5" width="13.0" height="7.5" fill="#C98F87"/>
+          <rect x="185.1" y="190.0" width="13.0" height="10.0" fill="#C98F87"/>
+          <rect x="199.6" y="195.0" width="13.0" height="5.0" fill="#C98F87"/>
+          <rect x="214.0" y="172.5" width="13.0" height="27.5" fill="#C98F87"/>
+          <rect x="228.5" y="170.0" width="13.0" height="30.0" fill="#C98F87"/>
+          <rect x="242.9" y="132.5" width="13.0" height="67.5" fill="#C98F87"/>
+          <rect x="257.4" y="117.5" width="13.0" height="82.5" fill="#C98F87"/>
+          <rect x="271.8" y="100.0" width="13.0" height="100.0" fill="#C98F87"/>
+          <rect x="286.3" y="110.0" width="13.0" height="90.0" fill="#C98F87"/>
+          <rect x="300.7" y="107.5" width="13.0" height="92.5" fill="#C98F87"/>
+          <rect x="315.1" y="145.0" width="13.0" height="55.0" fill="#C98F87"/>
+          <rect x="329.6" y="145.0" width="13.0" height="55.0" fill="#C98F87"/>
+          <rect x="344.0" y="160.0" width="13.0" height="40.0" fill="#C98F87"/>
+          <rect x="358.5" y="160.0" width="13.0" height="40.0" fill="#C98F87"/>
+          <rect x="372.9" y="165.0" width="13.0" height="35.0" fill="#C98F87"/>
+          <rect x="387.4" y="172.5" width="13.0" height="27.5" fill="#C98F87"/>
+          <rect x="401.8" y="192.5" width="13.0" height="7.5" fill="#C98F87"/>
+          <rect x="416.3" y="175.0" width="13.0" height="25.0" fill="#C98F87"/>
+          <text class="t" x="68.9" y="221" text-anchor="middle">&minus;4</text>
+          <text class="t" x="184.4" y="221" text-anchor="middle">&minus;2</text>
+          <text class="t" x="300.0" y="221" text-anchor="middle">0</text>
+          <text class="t" x="415.6" y="221" text-anchor="middle">2</text>
+          <text class="t" x="531.1" y="221" text-anchor="middle">4</text>
+          <line x1="453.1" x2="453.1" y1="42" y2="200" stroke="#F2C14E" stroke-width="3"/><text class="won-t" x="459.1" y="32" text-anchor="end">The won, t = 2.65</text>
+          <text class="cap" x="40" y="32">2025, 1,450 won</text><text class="t" x="300" y="243" text-anchor="middle">Pull-back, Seoul hours minus evening, t statistic</text></svg>
+        <figcaption>Two reported levels: 1,470 won per dollar from December 2024 to March 2025, and 1,450 from March to November 2025. Bars: number of matched windows in four other Asian currencies (rose) and in the won&rsquo;s own untreated periods (white). Yellow: the won at the reported level.</figcaption>
+      </figure>
     </div>
-    <div class="picks">
-      <article class="pick">
-        <p class="k">Working paper, 2026</p>
-        <h3><a href="research.html#rd-cut">When Public R&amp;D Stops</a></h3>
-        <p>What firms did when Korea cut public funding for R&amp;D projects already under way.</p>
-      </article>
-      <article class="pick">
-        <p class="k">Working paper, 2026</p>
-        <h3><a href="research.html#flow-belief">Flow or Belief?</a></h3>
-        <p>Whether a price level a pension fund is known to defend holds through beliefs or through orders.</p>
-      </article>
-      <article class="pick">
-        <p class="k">OECD, in preparation</p>
-        <h3><a href="research.html#value-chain">Korea's AI Value Chain</a></h3>
-        <p>Where Korea stands from chips and data to the firms that adopt AI, against other OECD economies.</p>
-      </article>
-      <article class="pick">
-        <p class="k">WorldQuant, 2026</p>
-        <h3><a href="experience.html#experience">A learning alpha pipeline</a></h3>
-        <p>An unattended research system that allocates its own search and corrects for repeated testing.</p>
-      </article>
-    </div>
-    <p class="more"><a href="research.html">All research</a><a href="methods.html">Data &amp; methods</a><a href="education.html">Education</a><a href="experience.html">Experience</a></p>
   </section>
 
-  <section id="contact" aria-labelledby="contact-h">
-    <div class="sechead">
-      <h2 id="contact-h">Contact</h2>
-    </div>
-    <div class="corr">
-      <p class="lede">I am happy to hear about research, data or collaboration.</p>
-      <ul>
-        <li><span>Email</span><a href="mailto:chaerinlee.mail@gmail.com">chaerinlee.mail@gmail.com</a></li>
-        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/chaerin-lee-1632ba397">chaerin-lee</a></li>
-        <li><span>CV</span><a href="cv.pdf">Download (PDF)</a></li>
-        <li><span>Based in</span>Seoul, South Korea</li>
+  <section id="policy" aria-labelledby="pol-h">
+    <div class="wrap">
+      <h2 id="pol-h">At policy institutions</h2>
+      <ul class="works">
+        <li><p class="k">OECD, Paris, 2026<br>Report in preparation</p><div><h3><a href="research.html#value-chain">Mapping Korea&rsquo;s AI value chain</a></h3><p>As the only undergraduate in the division, I built cross-country indicators from more than twenty datasets and drafted the core empirical sections. When job postings suggested that demand for AI skills in Korea was falling, I found that two part-time job platforms had entered the data midway. Once I corrected for their entry, the fall became a rise.</p></div></li>
+        <li><p class="k">OECD, Paris, 2026<br>Report in preparation</p><div><h3><a href="research.html#transformative-ai">Transformative AI and economic growth</a></h3><p>Literature review and a proposed framework for whether AI could change the growth rate itself, and what holds it back.</p></div></li>
+        <li><p class="k">Bank of Korea, 2024<br>National Balance Sheet Team</p><div><h3><a href="experience.html#bok">Fixed assets of small firms</a></h3><p>I built the firm-level dataset from SME audit reports behind estimates of tangible fixed assets in Korea&rsquo;s national balance sheet, and checked reported figures against the statements before they entered the estimates.</p></div></li>
       </ul>
+      <h2 class="second">Further research</h2>
+      <ul class="works">
+        <li><p class="k">Technical report, 2026<br>Sole author</p><div><h3><a href="research.html#etf-trades">Estimating cross-border ETF trades before the official data arrive</a></h3><p>A system that collects Korea&rsquo;s settlement and custody lists every weekday into my own database, 3,905 days of settlement lists so far, and checks each one. It estimates net buying of a leveraged US fund on the next weekday evening, tested against the official list: 39% less error than assuming no trades over 1,186 past sessions.</p></div></li>
+        <li><p class="k">Senior thesis, 2025<br>Extended 2026</p><div><h3><a href="research.html#envy">The Economics of Envy</a></h3><p>Does other people&rsquo;s income shape what we own? Holding a household&rsquo;s own income fixed, a reference group that earns 10% more goes with 0.014 more cars, against 0.018 when the household itself earns 10% more.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="agenda" class="agenda" aria-labelledby="ag-h">
+    <div class="wrap">
+      <h2 id="ag-h">Questions I want to take up next</h2>
+      <p class="lead">Three questions that follow from the two papers. The first two start from the project records and firm accounts I have already linked, the third from the news chronology I coded.</p>
+      <ul class="qs">
+        <li><h3>Do firms stop growing to keep their support?</h3><p>Korean firms lose SME status once sales pass a threshold set by industry, and the thresholds were revised in 2025. Bunching below the old and new ones would show how much growth firms give up to stay eligible, and whether the most innovative give up more.</p></li>
+        <li><h3>Does credit reach firms whose main asset is an idea?</h3><p>Innovation builds intangible capital that lenders cannot easily take as collateral. Linking project records, firm accounts and lending data would show whether credit follows real estate or productivity, and which firms keep investing when money is tight.</p></li>
+        <li><h3>When do a public investor&rsquo;s words move a market, and when do only its trades?</h3><p>Dated indices of what authorities and public investors say, set against what they trade, would help distinguish changes in belief from market pressure.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="preparation" aria-labelledby="prep-h">
+    <div class="wrap prepgrid">
+      <h2 id="prep-h">Preparation</h2>
+      <dl class="prep">
+        <div><dt>Mathematics and statistics</dt><dd>Real analysis, linear algebra, probability, mathematical statistics I and II, regression analysis, sampling design, experimental design.</dd></div>
+        <div><dt>Economics</dt><dd>Applied econometrics (graduate), where the R&amp;D paper began as my final project with Prof. Bonggeun Kim. Econometrics, dynamic macroeconomics and public finance. Thesis advised by Prof. Sang-Seung Yi.</dd></div>
+        <div><dt>Methods in use</dt><dd>Instrumental variables with weak-instrument-robust sets, event studies, placebo tests and randomization inference, maximum likelihood, forecast comparison. <a href="methods.html">Data &amp; methods</a></dd></div>
+        <div><dt>Programming</dt><dd>R, Python, Stata, SQL and C++.</dd></div>
+        <div><dt>Languages</dt><dd>Korean (native), English (fluent, IELTS 7.5), French (B1), Mandarin Chinese (basic).</dd></div>
+        <div><dt>Scholarship</dt><dd>Hanwha Investment &amp; Securities Scholarship, full tuition for four years.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="contact" class="last" aria-labelledby="contact-h">
+    <div class="wrap lastgrid">
+      <div>
+        <h2 id="contact-h">Contact</h2>
+        <p class="aside">Based in Seoul. Outside work I visit art museums, write reviews of the exhibitions I see and collect their catalogues.</p>
+      </div>
+      <div>
+        <p class="mail"><a href="mailto:chaerinlee.mail@gmail.com">chaerinlee.mail@gmail.com</a></p>
+        <ul class="go"><li><a href="cv.pdf">CV (PDF)</a></li><li><a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=14163488">SSRN</a></li><li><a href="https://www.linkedin.com/in/chaerin-lee-1632ba397">LinkedIn</a></li></ul>
+      </div>
     </div>
   </section>
 </main>
